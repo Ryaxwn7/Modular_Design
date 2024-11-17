@@ -71,15 +71,15 @@ class SwarmBotEnv(Env):
         spawn_site.attach(unit2.model).add('freejoint')
         model.equality.add(
             'weld',
-            body1=f'unnamed_model/unnamed_model/{unit1.name}-leg0-foot',
-            body2=f'unnamed_model_1/unnamed_model/{unit2.name}-leg0-foot',
+            body1=f'unnamed_model/unnamed_model/{unit1.unit_id}-leg0-foot',
+            body2=f'unnamed_model_1/unnamed_model/{unit2.unit_id}-leg0-foot',
             torquescale=10_000
         )
 
         cam = model.worldbody.add(
             'camera',
             mode='targetbody',
-            target=f'unnamed_model_1/unnamed_model/{unit2.name}-leg0',
+            target=f'unnamed_model_1/unnamed_model/{unit2.unit_id}-leg0',
             pos=[0, 1.5, 1]
         )
 
