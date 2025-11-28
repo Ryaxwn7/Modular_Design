@@ -52,7 +52,8 @@ class FlattenMultiAgentWrapper(gym.Wrapper):
         return obs.flatten(), reward, terminated, truncated, info
 
 def make_env():
-    swarm = SimpleSwarm(42)
+    rng = np.random.default_rng(42)
+    swarm = SimpleSwarm(rng.integers(0, 10000000))
     scenario = ObstacleDungeonScenario(swarm=swarm, payload_type=None)
     env = SwarmBotsEnv(scenario=scenario, render_mode=None)
     env = FlattenMultiAgentWrapper(env)
@@ -63,7 +64,14 @@ def train():
     vec_env = SubprocVecEnv([make_env] * 6)
 
     policy_kwargs = dict(net_arch=dict(pi=[256, 256], vf=[256, 256]))
-    model = PPO("MlpPolicy", vec_env, policy_kwargs=policy_kwargs, verbose=1, n_steps=64 * 31, device="cpu")
+    model = PPO(
+        "MlpPolicy",
+        vec_env,
+        policy_kwargs=policy_kwargs,
+        verbose=1,
+        n_steps=64 * 31,
+        device="cpu"
+    )
 
     print("Starting training...")
     model.learn(total_timesteps=10_000_000)
