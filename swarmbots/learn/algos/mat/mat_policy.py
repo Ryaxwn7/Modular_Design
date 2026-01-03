@@ -30,7 +30,10 @@ class MATPolicy(BasePPOPolicy):
             dropout: float = 0.0,
             n_critic_local_projection_hidden_layers: int = 1,
             n_critic_value_regressor_hidden_layers: int = 2,
+            act_fn_cls=nn.ReLU,
             continuous_config: ContinuousActionDistConfig | list[ContinuousActionDistConfig | None] | None = None,
+            add_agent_embeddings_encoder: bool = True,
+            add_agent_embeddings_decoder: bool = True,
     ):
         BasePolicy.__init__(self)
 
@@ -39,16 +42,25 @@ class MATPolicy(BasePPOPolicy):
         self.global_obs_dim: int = env.global_obs_dim
         self.has_global_obs = env.global_obs_dim > 0
         self.d_model = d_model
+        self.add_agent_embeddings_encoder: bool = add_agent_embeddings_encoder
+        self.add_agent_embeddings_decoder: bool = add_agent_embeddings_decoder
 
-        self.agent_embeddings = nn.Parameter(torch.zeros(1, env.n_agents, d_model), requires_grad=True)
-        nn.init.orthogonal_(self.agent_embeddings)
+        self.agent_embeddings_encoder: nn.Parameter | None = None
+        if self.add_agent_embeddings_encoder:
+            self.agent_embeddings_encoder = nn.Parameter(torch.zeros(1, env.n_agents, d_model), requires_grad=True)
+            nn.init.orthogonal_(self.agent_embeddings_encoder)
+
+        self.agent_embeddings_decoder: nn.Parameter | None = None
+        if self.add_agent_embeddings_decoder:
+            self.agent_embeddings_decoder = nn.Parameter(torch.zeros(1, env.n_agents - 1, d_model), requires_grad=True)
+            nn.init.orthogonal_(self.agent_embeddings_decoder)
 
         self.local_obs_encoder = MLP(
             input_dim=self.local_obs_dim,
             hidden_dims=[d_model],
             end_with_act_fn=False,
             linear_init=init_linear_orthogonal,
-            act_fn_cls=nn.ReLU
+            act_fn_cls=act_fn_cls
         )
         
         if self.has_global_obs:
@@ -57,7 +69,7 @@ class MATPolicy(BasePPOPolicy):
                 hidden_dims=[d_model],
                 end_with_act_fn=False,
                 linear_init=init_linear_orthogonal,
-                act_fn_cls=nn.ReLU
+                act_fn_cls=act_fn_cls
             )
         else:
             self.global_obs_encoder = None
@@ -67,7 +79,7 @@ class MATPolicy(BasePPOPolicy):
             hidden_dims=[d_model],
             end_with_act_fn=False,
             linear_init=init_linear_orthogonal,
-            act_fn_cls=nn.ReLU
+            act_fn_cls=act_fn_cls
         )
 
         self.sos_token = nn.Parameter(torch.zeros(1, 1, d_model), requires_grad=True)
@@ -77,23 +89,24 @@ class MATPolicy(BasePPOPolicy):
             n_agents=env.n_agents,
             num_layers=num_layers_encoder,
             bias=True,
-            norm_first=False,
+            norm_first=True,
             layer_norm_eps=1e-5,
-            activation=nn.ReLU(),
+            activation=act_fn_cls(),
             dropout=dropout,
             dim_feedforward=dim_feedforward_encoder,
             nhead=nhead_encoder,
             d_model=d_model,
-            output_norm=nn.LayerNorm(d_model)
+            output_norm=nn.LayerNorm(d_model),
+            enable_nested_tensor=False,
         )
 
         self.decoder = MATDecoder(
             n_agents=env.n_agents,
             num_layers=num_layers_decoder,
             bias=True,
-            norm_first=False,
+            norm_first=True,
             layer_norm_eps=1e-5,
-            activation=nn.ReLU(),
+            activation=act_fn_cls(),
             dropout=dropout,
             dim_feedforward=dim_feedforward_decoder,
             nhead=nhead_decoder,
@@ -112,10 +125,13 @@ class MATPolicy(BasePPOPolicy):
             augmented_observations_dim=d_model,
             local_projection_hidden_dims=[d_model] * n_critic_local_projection_hidden_layers,
             value_regressor_hidden_dims=[d_model] * n_critic_value_regressor_hidden_layers,
+            act_fn_class=act_fn_cls,
         )
 
     def _encode_obs(self, local_obs: torch.Tensor, global_obs: torch.Tensor) -> torch.Tensor:
-        local_embeddings = self.local_obs_encoder(local_obs) + self.agent_embeddings
+        local_embeddings = self.local_obs_encoder(local_obs)
+        if self.agent_embeddings_encoder is not None:
+            local_embeddings = local_embeddings + self.agent_embeddings_encoder
 
         if self.has_global_obs:
             global_embeddings = self.global_obs_encoder(global_obs)
@@ -162,6 +178,8 @@ class MATPolicy(BasePPOPolicy):
 
             if i < self.n_agents - 1:
                 action_emb = self.action_encoder(action)
+                if self.agent_embeddings_decoder is not None:
+                    action_emb = action_emb + self.agent_embeddings_decoder[:, i, :]
                 decoder_input = torch.cat([decoder_input, action_emb], dim=AGENTS_DIM)
 
         actions = torch.cat(actions_list, dim=AGENTS_DIM)
@@ -195,10 +213,12 @@ class MATPolicy(BasePPOPolicy):
     ) -> tuple[torch.Tensor, torch.Tensor, torch.Tensor]:
         augmented_observations = self._encode_obs(local_obs, global_obs)
         
-        action_embeddings = self.action_encoder(actions)
+        action_embeddings = self.action_encoder(actions[:, :-1, :])
+        if self.agent_embeddings_decoder is not None:
+            action_embeddings = action_embeddings + self.agent_embeddings_decoder
         sos_expanded = self.sos_token.expand(actions.shape[0], 1, -1)
         
-        shifted_actions = torch.cat([sos_expanded, action_embeddings[:, :-1, :]], dim=1)
+        shifted_actions = torch.cat([sos_expanded, action_embeddings], dim=1)
         
         latent_pi = self.decoder(shifted_actions, augmented_observations)
 
