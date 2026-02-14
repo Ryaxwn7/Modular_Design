@@ -24,7 +24,7 @@ from swarmbots.learn.summary_statistics import SummaryStatisticsFormat, SummaryS
 from swarmbots.learn.obs_indices import ObsIndices
 from swarmbots.learn.swarmbots_obs_indices import build_obs_indices
 from swarmbots.mj_env.scenarios.scenario_presets import default_bridge
-from swarmbots.mj_env.swarm.homogeneous_swarm import HomogeneousSwarm, RandomLatticeUnitLocationsConfig
+from swarmbots.mj_env.swarm.homogeneous_swarm import HomogeneousSwarm, PoissonDiscUnitLocationsConfig
 from swarmbots.mj_env.swarm_bots_env import SwarmBotsEnv
 
 
@@ -32,6 +32,7 @@ def make_env_fn(
     episode_length: int,
     scenario_kwargs: dict[str, Any] | None = None,
     render_mode: str | None = None,
+    first_episode_length: int | None = None
 ) -> Callable[[], SwarmBotsEnv]:
     if scenario_kwargs is None:
         scenario_kwargs = {}
@@ -39,7 +40,7 @@ def make_env_fn(
     def _init() -> SwarmBotsEnv:
         scenario = default_bridge(
             swarm=HomogeneousSwarm(
-                unit_start_locations=RandomLatticeUnitLocationsConfig(
+                unit_start_locations=PoissonDiscUnitLocationsConfig(
                     num_units=4,
                     pairwise_distance=0.605,
                     max_radius=1.5,
@@ -124,7 +125,7 @@ def main() -> None:
 
     # ===== LOAD =====
     load_path: str | None = None
-    # load_path = "runs/mat_nop_swarm_bots_bridge/2026-02-12_14-14-10/models/model_37515077_steps_stopped.pt"
+    # load_path = "runs/mat_nop_swarm_bots_bridge/2026-02-12_14-14-10/models/model_55513104_steps_stopped.pt"
 
     # ===== DEVICE =====
     use_cuda = True and torch.cuda.is_available()
@@ -151,9 +152,10 @@ def main() -> None:
         make_env_fn(
             episode_length=episode_length,
             scenario_kwargs=scenario_kwargs,
-            render_mode=None
+            render_mode=None,
+            first_episode_length=int(i * episode_length / n_envs)
         )
-        for _ in range(n_envs)
+        for i in range(1, n_envs + 1)
     ]
 
     print("Creating dummy env for capturing settings...")
