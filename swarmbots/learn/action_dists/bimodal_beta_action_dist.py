@@ -16,6 +16,8 @@ class BimodalBetaActionDist(ActionDist):
             action_dim: int,
             action_net_initialization: ActionNetInitialization | None,
             epsilon: float = 1e-6,
+            alphas: tuple[float, float] = (1.0 + math.log(2.0), 1.0 + math.log(2.0)),
+            betas: tuple[float, float] = (1.0 + math.log(2.0), 1.0 + math.log(2.0)),
     ):
         super().__init__(
             latent_dim=latent_dim,
@@ -24,6 +26,13 @@ class BimodalBetaActionDist(ActionDist):
             init_action_net=False,
         )
         self.epsilon = epsilon
+
+        for parameter_name, parameter_values in (("alphas", alphas), ("betas", betas)):
+            for parameter_value in parameter_values:
+                if parameter_value <= 1.0:
+                    raise ValueError(
+                        f"All {parameter_name} values must be > 1.0, got {parameter_values}."
+                    )
 
         self.weight_logits_net = nn.Linear(latent_dim, action_dim)
         self.alpha1_net = nn.Linear(latent_dim, action_dim)
@@ -40,6 +49,11 @@ class BimodalBetaActionDist(ActionDist):
                     self.beta2_net,
             ):
                 action_net_initialization(layer)
+        with torch.no_grad():
+            self.alpha1_net.bias.fill_(_inverse_softplus(alphas[0] - 1.0))
+            self.beta1_net.bias.fill_(_inverse_softplus(betas[0] - 1.0))
+            self.alpha2_net.bias.fill_(_inverse_softplus(alphas[1] - 1.0))
+            self.beta2_net.bias.fill_(_inverse_softplus(betas[1] - 1.0))
 
         self.weight_logits: Optional[torch.Tensor] = None
         self.component1: Optional[torchdist.Beta] = None
@@ -90,3 +104,7 @@ class BimodalBetaActionDist(ActionDist):
 
     def entropy(self) -> Optional[torch.Tensor]:
         return None
+
+
+def _inverse_softplus(value: float) -> float:
+    return value + math.log(-math.expm1(-value))
