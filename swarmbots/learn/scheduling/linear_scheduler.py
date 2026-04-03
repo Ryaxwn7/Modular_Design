@@ -1,7 +1,15 @@
+from dataclasses import dataclass
 from typing import Optional, Any
 
-from swarmbots.learn.scheduling.chainable_scheduler import ChainableScheduler
+from swarmbots.learn.scheduling.chainable_scheduler import ChainableScheduler, SchedulerConfig
 from swarmbots.learn.scheduling.schedulers import ScheduleResult, ScheduleUnit
+
+
+@dataclass(frozen=True)
+class LinearSchedulerConfig(SchedulerConfig):
+    duration: int
+    start_value: float
+    final_value: float
 
 
 class LinearScheduler(ChainableScheduler):
