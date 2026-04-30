@@ -84,6 +84,7 @@ class MJWObstacleStreetScenario(BaseMJWScenario):
         self.ramp_angles = [math.asin(float(wh) / self.ramp_length) + math.pi / 64.0 for wh in self.wall_heights]
         self.ramp_distances_to_wall = [self.ramp_length * math.cos(angle) for angle in self.ramp_angles]
         self.total_thresholds = self.num_walls * len(self.wall_pass_thresholds)
+        self.inactive_area_location = (self.street_width * 2.0, 0.0, 0.1)
 
     def get_settings(self) -> dict[str, Any]:
         return {
@@ -249,7 +250,15 @@ class MJWObstacleStreetScenario(BaseMJWScenario):
     def get_batched_action_space(self, num_envs: int) -> spaces.Dict:
         return batch_space(self.get_single_action_space(), n=num_envs)
 
-    def create_runtime(self, *, bindings: MJWRuntimeBindings) -> Any:
+    def build_runtime_metadata(self, *, host_model: mujoco.MjModel) -> None:
+        _ = host_model
+        return None
+
+    def create_runtime(self, *, bindings: MJWRuntimeBindings, runtime_metadata: Any) -> Any:
         from swarmbots.mjw_env.scenarios.mjw_obstacle_street_runtime import ObstacleStreetMJWScenarioRuntime
 
-        return ObstacleStreetMJWScenarioRuntime(scenario=self, bindings=bindings)
+        return ObstacleStreetMJWScenarioRuntime(
+            scenario=self,
+            bindings=bindings,
+            runtime_metadata=runtime_metadata,
+        )
