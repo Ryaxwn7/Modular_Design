@@ -8,7 +8,6 @@ from typing import Any, Callable
 
 import swarmbots.mj_env.scenarios.scenario_presets as mj_scenario_presets
 from swarmbots.mj_env.scenarios.scenario_presets import default_wall
-from swarmbots.mj_env.swarm.homogeneous_swarm import PreConnectedUnitLocationsConfig
 from swarmbots.mj_env.swarm_bots_env import SwarmBotsEnv
 
 
@@ -21,7 +20,6 @@ def configure_float32_matmul_precision() -> None:
 
 def make_env_fn(
         episode_length: int,
-        unit_start_locations: PreConnectedUnitLocationsConfig | None = None,
         render_mode: str | None = None,
         first_episode_length: int | None = None,
         timestep: float = mj_scenario_presets.DEFAULT_KWARGS["timestep"],
@@ -30,8 +28,6 @@ def make_env_fn(
 
     def _init() -> SwarmBotsEnv:
         scenario = default_wall(
-            first_wall_distance=1.0, # UniformDistParams(1.5, 2.5),
-            unit_start_locations=unit_start_locations,
             quantize_connection_twist=8,
             timestep=timestep,
             action_repeat=action_repeat,
@@ -45,24 +41,6 @@ def make_env_fn(
         )
 
     return _init
-
-
-def make_preconnected_unit_start_locations(pool_seeds: tuple[int, ...] | None) -> PreConnectedUnitLocationsConfig:
-    return PreConnectedUnitLocationsConfig(
-        num_units=5,
-        num_unit_probs={
-            # 2: 0.5,
-            # 3: 0.5,
-            4: 1.0,
-            5: 1.0,
-            # 6: 1.0,
-        },
-        max_radius=1.5,
-        unconnected_prob=0.02,
-        z_pos=0.5,
-        pool_seeds=pool_seeds,
-    )
-
 
 def wrap_vec_env(
         vector_env: Any,
@@ -186,8 +164,8 @@ def main() -> None:
     n_envs = n_workers * 12
 
     episode_length = 512
-    total_timesteps = 100_000_000
-    save_interval = 5000
+    total_timesteps = 200_000_000
+    save_interval = 10000
 
     use_popart = True
     popart_beta = 5e-4
@@ -200,7 +178,7 @@ def main() -> None:
 
     initial_stickiness = 0.25
     final_stickiness = 0.0
-    stickiness_anneal_steps = int(total_timesteps * 0.15)
+    stickiness_anneal_steps = 15_000_000
     compile_policy_modules = True
     policy_compile_mode = "default"
     compile_world_model_modules = True
@@ -237,14 +215,9 @@ def main() -> None:
     run_dir = f"../runs/mat_nop_swarm_bots_wall/{run_id}/"
     save_optimizer = True
 
-    swarm_seed_pool = tuple(range(42_000, 42_005))
-    unit_start_locations = make_preconnected_unit_start_locations(swarm_seed_pool)
-    logger.info(f"swarm_seed_pool: {len(swarm_seed_pool)} ")
-
     env_fns = [
         make_env_fn(
             episode_length=episode_length,
-            unit_start_locations=unit_start_locations,
             render_mode=None,
             first_episode_length=int(i * episode_length / n_envs)
         )
@@ -275,7 +248,6 @@ def main() -> None:
         record_env = SyncVectorEnv([
             make_env_fn(
                 episode_length=episode_length,
-                unit_start_locations=unit_start_locations,
                 render_mode='rgb_array'
             )
         ], autoreset_mode=AutoresetMode.SAME_STEP)
@@ -402,8 +374,12 @@ def main() -> None:
                 ),
             ),
             bernoulli_config=BernoulliConfig(
-                initial_prob=0.7,
+                initial_prob=0.8,
                 ent_loss_coef=1e-3,
+                ent_loss_config=EntropyLossConfig(
+                    agent_actions_reduction=AgentActionsReduction.SUM,
+                    metrics_reduction=AgentActionsReduction.MEAN,
+                ),
             ),
             max_agents=20,
             compile_modules=compile_policy_modules,
@@ -496,7 +472,7 @@ def main() -> None:
             f"Skipping act0_stickiness scheduler: action dist[0] is {act0_dist_type}"
         )
 
-    rollout_samples = int(4048 * 0.75)
+    rollout_samples = int(4048 * 1.0)
     ppo = PPO(
         policy=policy,
         env=env,
@@ -506,8 +482,9 @@ def main() -> None:
         sampler_config=PPOWMSamplerConfig(
             batch_size=rollout_samples,
             num_next_steps=world_model_num_next_steps,
+            compile_wm_window_helper=True,
         ),
-        n_epochs=6,
+        n_epochs=8,
         gamma=gamma,
         gae_lambda=0.95,
         clip_range=0.07,
