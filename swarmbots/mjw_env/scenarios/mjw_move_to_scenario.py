@@ -56,6 +56,7 @@ class MJWMoveToScenario(BaseMJWScenario):
     plane_size: float
     goal: MoveToGoalConfig
     goal_radius: float
+    visualize_goal: bool = False
     seed: int | None = None
     compile_reward_kernel: bool = False
     reward_kernel_compile_mode: str = "default"
@@ -104,6 +105,7 @@ class MJWMoveToScenario(BaseMJWScenario):
             "plane_size": self.plane_size,
             "goal": self.goal,
             "goal_radius": self.goal_radius,
+            "visualize_goal": self.visualize_goal,
             "forward_reward_weight": self.forward_reward_weight,
             "compile_reward_kernel": self.compile_reward_kernel,
             "reward_kernel_compile_mode": self.reward_kernel_compile_mode,
@@ -151,14 +153,15 @@ class MJWMoveToScenario(BaseMJWScenario):
         spec.attach(self.swarm.create_swarm_spec(seed=self.seed), "", site=swarm_site)
 
         goal_body = worldbody.add_body(name="Goal", mocap=True, pos=[0, 0, 0])
-        goal_body.add_geom(
-            type=mujoco.mjtGeom.mjGEOM_CYLINDER,
-            fromto=[0, 0, 0.005, 0, 0, 0.025],
-            size=[max(self.goal_radius, 0.01), 0, 0],
-            rgba=[0.1, 0.9, 0.35, 0.35],
-            contype=0,
-            conaffinity=0,
-        )
+        if self.visualize_goal:
+            goal_body.add_geom(
+                type=mujoco.mjtGeom.mjGEOM_CYLINDER,
+                fromto=[0, 0, 0.005, 0, 0, 0.035],
+                size=[max(self.goal_radius, 0.01), 0, 0],
+                rgba=[0.1, 0.95, 0.35, 0.8],
+                contype=0,
+                conaffinity=0,
+            )
 
         model = spec.compile()
         model.opt.timestep = float(self.timestep)
