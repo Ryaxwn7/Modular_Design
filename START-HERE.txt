@@ -1,0 +1,2 @@
+Read swarm-bots/docs/mechanical_design/windows_handoff.md first.
+Continue with GOAL.md and CODEX_TASK.md in this directory.

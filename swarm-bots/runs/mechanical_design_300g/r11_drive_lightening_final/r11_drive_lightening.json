@@ -1,0 +1,220 @@
+{
+  "r10_sha256": "cfdc9538f683f01004dad57987559f1d7fe851cff7e28ef31ea6b637ac56e2db",
+  "yaw_to_pitch_mm": [
+    20.600000000000005,
+    20.599999999999994,
+    20.599999999999998,
+    20.599999999999998
+  ],
+  "r10_step_sha256": {
+    "pinion_blank": "9cca4ba09f2eff385c7776587f9ecee8f6c6dabd103b46f59a0bf7ad9f5fec6c",
+    "pitch_yoke": "c3270196eaa65bd2ad9774e8d9ca7859c35bbfee46c0aee7db519f45129b1d95"
+  },
+  "rotating_envelope_contained_in_r10": true,
+  "yaw_connection": {
+    "added_outside_r10_envelope_mm3": {
+      "spindle": 0.0,
+      "yoke": 0.0,
+      "pin": 0.0
+    },
+    "installed_overlap_mm3": {
+      "shaft_yoke": 0.0,
+      "pin_yoke": 0.0,
+      "pin_shaft": 0.0
+    },
+    "wire_lumen_overlap_mm3": {
+      "spindle": 0.0,
+      "yoke": 0.0,
+      "pin": 0.0
+    },
+    "wire_bore_min_pin_clearance_mm": 0.8999999999999999,
+    "axial_insertion_envelope_overlap_mm3": 0.0,
+    "pin_tool_corridor_overlap_mm3": {
+      "spindle": 0.0,
+      "yoke": 0.0
+    },
+    "axial_retaining_stops": [
+      {
+        "shift_mm": -0.1,
+        "pin_overlap_mm3": 0.056459159479813455
+      },
+      {
+        "shift_mm": -0.05,
+        "pin_overlap_mm3": 0.0
+      },
+      {
+        "shift_mm": 0.0,
+        "pin_overlap_mm3": 0.0
+      },
+      {
+        "shift_mm": 0.05,
+        "pin_overlap_mm3": 0.0
+      },
+      {
+        "shift_mm": 0.1,
+        "pin_overlap_mm3": 0.05645983280608241
+      }
+    ]
+  },
+  "pinion_outside_r10_mm3": 0.0,
+  "load_screen": {
+    "yaw_7075_material": {
+      "elastic_modulus_mpa": 71000.0,
+      "density_g_cm3": 2.8,
+      "typical_yield_mpa": 503.0
+    },
+    "yaw_balance_assumptions": {
+      "tip_lateral_n": 10.0,
+      "tip_bending_nmm": 350.0,
+      "shaft_torque_nmm": 350.0
+    },
+    "yaw_beam": [
+      {
+        "elastic_modulus_mpa": 200000.0,
+        "signed_mesh_force_n": -26.6044443118978,
+        "signed_reactions_n": [
+          -57.484040337767084,
+          40.87959602586928
+        ],
+        "gear_plane_deflection_mm": 0.00012950563837667173,
+        "tip_deflection_mm": -0.001987422250943829,
+        "nominal_upper_bearing_bend_mpa": 11.40963491773048
+      },
+      {
+        "elastic_modulus_mpa": 200000.0,
+        "signed_mesh_force_n": 26.6044443118978,
+        "signed_reactions_n": [
+          -30.87959602586927,
+          67.48404033776707
+        ],
+        "gear_plane_deflection_mm": 8.620777178667019e-05,
+        "tip_deflection_mm": -0.0018268265275918232,
+        "nominal_upper_bearing_bend_mpa": 11.40963491773048
+      },
+      {
+        "elastic_modulus_mpa": 71000.0,
+        "signed_mesh_force_n": -26.6044443118978,
+        "signed_reactions_n": [
+          -57.484040337767084,
+          40.87959602586928
+        ],
+        "gear_plane_deflection_mm": 0.00036480461514555416,
+        "tip_deflection_mm": -0.005598372537869941,
+        "nominal_upper_bearing_bend_mpa": 11.40963491773048
+      },
+      {
+        "elastic_modulus_mpa": 71000.0,
+        "signed_mesh_force_n": 26.6044443118978,
+        "signed_reactions_n": [
+          -30.87959602586927,
+          67.48404033776707
+        ],
+        "gear_plane_deflection_mm": 0.00024283879376526814,
+        "tip_deflection_mm": -0.005145990218568516,
+        "nominal_upper_bearing_bend_mpa": 11.40963491773048
+      }
+    ],
+    "yaw_nominal_key_pressure_mpa_two_faces": 18.190653642158654,
+    "yaw_ideal_key_peak_to_peak_play_deg": 0.6701426289329696,
+    "yaw_nominal_tube_twist_deg_at_20_mm": 0.04409501069652005,
+    "yaw_axial_pin_screen": {
+      "load_n": 20.0,
+      "assumed_clear_span_mm": 4.252105360877127,
+      "pin_center_point_load_nominal_bending_mpa": 216.55794775396552
+    },
+    "yaw_shaft_section_mm2": {
+      "round_tip": 30.3793244906438,
+      "keyed": 28.571844283301143,
+      "at_notch": 26.69052896639072
+    },
+    "wire_lumen_to_notch_wall_mm": 0.8499999999999996,
+    "pitch_dowel_ligament_mm": 0.8,
+    "pitch_dowel_shear_out_mpa_two_pins": 23.395721925133696,
+    "pitch_dowel_shear_out_mpa_one_pin": 46.79144385026739,
+    "scope": "Nominal beam and key screens. Fits, local stress concentrations, fatigue and gear wear require prototype checks."
+  },
+  "mass": {
+    "part_changes": [
+      {
+        "part": "yaw_spindle",
+        "before_g_per_leg": 7.617074917365441,
+        "after_g_per_leg": 2.6749622369151407,
+        "local_center_mm": [
+          1.0213258132296373e-08,
+          -0.005977471088212896,
+          2.2068786774064693
+        ],
+        "frame": "yaw"
+      },
+      {
+        "part": "pitch_yoke",
+        "before_g_per_leg": 5.957555188480039,
+        "after_g_per_leg": 5.970502069242447,
+        "local_center_mm": [
+          2.591645140008674e-09,
+          7.255386055104579,
+          4.38660976040683
+        ],
+        "frame": "pitch"
+      },
+      {
+        "part": "yaw_socket_retaining_pin",
+        "before_g_per_leg": 0.0,
+        "after_g_per_leg": 0.049323004661359734,
+        "local_center_mm": [
+          -1.41357985842823e-16,
+          3.9,
+          -6.750000000000001
+        ],
+        "frame": "pitch"
+      },
+      {
+        "part": "pitch_pinion",
+        "before_g_per_leg": 1.8284401160447539,
+        "after_g_per_leg": 1.482918631338281,
+        "local_center_mm": [
+          4.7397535367496745e-15,
+          16.91449516521317,
+          8.999999999999977
+        ],
+        "frame": "pitch"
+      }
+    ],
+    "delta_g": -20.90145711893203,
+    "subtotal_g": 242.7346561760514,
+    "known_neutral_com_mm": [
+      -0.05024970052285008,
+      0.7820792239889719,
+      0.09278571458195414
+    ],
+    "folded_delta_mass_moment_g_mm": [
+      1.0741011131856473,
+      -6.024095049670237,
+      -3.449558217411239
+    ],
+    "after_bearing_reserves_g": 259.92893259868606,
+    "left_to_300_g": 40.07106740131394
+  },
+  "single_leg_yaw_parts_vs_pin_installation_corridor_mm3": {
+    "cradle_inner": 0.0,
+    "cradle_outer": 0.0,
+    "motor_face_plate": 0.0,
+    "outboard_bearing_plate": 0.0,
+    "pinion_support_post_1": 0.0,
+    "pinion_support_post_2": 0.0,
+    "pinion": 0.0,
+    "inner_bearing": 0.0,
+    "outer_bearing": 0.0,
+    "outboard_pinion_bearing": 0.0,
+    "yaw_motor": 0.0,
+    "toothed_ring": 0.0,
+    "aluminum_hub": 0.0,
+    "lower_rim_retainer": 0.0,
+    "upper_rim_retainer": 0.0,
+    "lower_tube": 0.0,
+    "dock_reservation": 0.0,
+    "mmc118_body": 0.0,
+    "mmc118_rotor_nose": 0.0,
+    "stator_lead_reservation": 0.0
+  }
+}

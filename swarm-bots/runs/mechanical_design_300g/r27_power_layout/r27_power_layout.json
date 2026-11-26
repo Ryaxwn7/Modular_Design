@@ -1,0 +1,123 @@
+{
+  "r8_report_sha256": "625b552b136bfa185ad27b33bf66b1fd41c2f51f7803296f9f03b8b0cc5cd998",
+  "cad_inventory_size": 394,
+  "required_clearance_mm": 0.5,
+  "sites": [
+    {
+      "site": 1,
+      "center_mm": [
+        -8.000000000000002,
+        0.0,
+        -28.0
+      ],
+      "axes": [
+        [
+          -6.123233995736766e-17,
+          1.0,
+          -5.0288218101083703e-17
+        ],
+        [
+          1.0,
+          6.123233995736766e-17,
+          0.0
+        ],
+        [
+          3.0792652666158072e-33,
+          -5.0288218101083703e-17,
+          -1.0
+        ]
+      ],
+      "trials": [
+        {
+          "dimensions_mm": [
+            16.0,
+            12.0,
+            5.0
+          ],
+          "certified": true,
+          "floor_margin_mm": 2.8033332815889267,
+          "fixed_gap_lower_mm": 1.0927558545033964,
+          "full_travel_gap_lower_mm": 0.5707385675710336,
+          "moving_parts_checked": 292
+        }
+      ]
+    },
+    {
+      "site": 2,
+      "center_mm": [
+        11.4309521421599,
+        -19.798989881515272,
+        -16.16580752066862
+      ],
+      "axes": [
+        [
+          0.0,
+          0.408248290791425,
+          -0.9128709290287869
+        ],
+        [
+          0.6324555314841245,
+          -0.7071067814826882,
+          -0.31622776645375017
+        ],
+        [
+          -0.7745966696901903,
+          -0.5773502685953078,
+          -0.2581988897299761
+        ]
+      ],
+      "trials": [
+        {
+          "dimensions_mm": [
+            16.0,
+            12.0,
+            5.0
+          ],
+          "certified": true,
+          "floor_margin_mm": 6.831153567502,
+          "fixed_gap_lower_mm": 1.2297242696109234,
+          "full_travel_gap_lower_mm": 0.5279718920471375,
+          "moving_parts_checked": 292
+        }
+      ]
+    }
+  ],
+  "certified_pocket_pair_gap_lower_mm": 10.541648296237925,
+  "rail_loads_excluding_controller": [
+    {
+      "case": "one_leg_bench",
+      "yaw_rail_current_a_at_6v": 0.292,
+      "pitch_rail_current_a_at_7p4v": 0.9,
+      "input_power_w_assuming_90pct_yaw_conversion": 8.606666666666666,
+      "input_current_a_at_7p4v": 1.163063063063063
+    },
+    {
+      "case": "four_leg_screen",
+      "yaw_rail_current_a_at_6v": 1.168,
+      "pitch_rail_current_a_at_7p4v": 3.6,
+      "input_power_w_assuming_90pct_yaw_conversion": 34.42666666666666,
+      "input_current_a_at_7p4v": 4.652252252252252
+    },
+    {
+      "case": "one_pitch_stall_fault",
+      "yaw_rail_current_a_at_6v": 1.436,
+      "pitch_rail_current_a_at_7p4v": 4.7,
+      "input_power_w_assuming_90pct_yaw_conversion": 44.35333333333333,
+      "input_current_a_at_7p4v": 5.993693693693693
+    },
+    {
+      "case": "four_leg_pitch_1p5_a_electronic_load_screen",
+      "yaw_rail_current_a_at_6v": 1.436,
+      "pitch_rail_current_a_at_7p4v": 6.0,
+      "input_power_w_assuming_90pct_yaw_conversion": 53.973333333333336,
+      "input_current_a_at_7p4v": 7.293693693693694
+    },
+    {
+      "case": "four_pitch_stall_fault",
+      "yaw_rail_current_a_at_6v": 1.436,
+      "pitch_rail_current_a_at_7p4v": 8.0,
+      "input_power_w_assuming_90pct_yaw_conversion": 68.77333333333334,
+      "input_current_a_at_7p4v": 9.293693693693694
+    }
+  ]
+}

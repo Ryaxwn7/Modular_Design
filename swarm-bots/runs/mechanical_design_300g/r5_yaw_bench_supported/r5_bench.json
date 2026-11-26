@@ -1,0 +1,116 @@
+{
+  "source_motor_sha256": "203cec51bb3c7537266c230459960bd4a061e18f3619b9e0358805bf63a08652",
+  "source_r3_report_sha256": "e91e5c05a6386265292d80992c67f2ecc4c472418a0fa512f298104eccc4b721",
+  "fixture_against_mechanism_intersections": [],
+  "pinion_interface": {
+    "pololu_to_pinion_mm3": 0.0,
+    "pinion_to_outboard_bearing_mm3": 0.0
+  },
+  "tooth_mesh": [
+    {
+      "axis_mm": 16.77,
+      "driven_phase_offset_deg": -0.05,
+      "samples": 145,
+      "maximum_polygon_intersection_area_mm2": 0.0,
+      "minimum_gap_mm": 0.006522039245237921
+    },
+    {
+      "axis_mm": 16.77,
+      "driven_phase_offset_deg": 0,
+      "samples": 145,
+      "maximum_polygon_intersection_area_mm2": 0.0,
+      "minimum_gap_mm": 0.018002722500803682
+    },
+    {
+      "axis_mm": 16.77,
+      "driven_phase_offset_deg": 0.05,
+      "samples": 145,
+      "maximum_polygon_intersection_area_mm2": 0.0,
+      "minimum_gap_mm": 0.006522039245239266
+    },
+    {
+      "axis_mm": 16.8,
+      "driven_phase_offset_deg": -0.05,
+      "samples": 145,
+      "maximum_polygon_intersection_area_mm2": 0.0,
+      "minimum_gap_mm": 0.016711050540660063
+    },
+    {
+      "axis_mm": 16.8,
+      "driven_phase_offset_deg": 0,
+      "samples": 145,
+      "maximum_polygon_intersection_area_mm2": 0.0,
+      "minimum_gap_mm": 0.02821214339646107
+    },
+    {
+      "axis_mm": 16.8,
+      "driven_phase_offset_deg": 0.05,
+      "samples": 145,
+      "maximum_polygon_intersection_area_mm2": 0.0,
+      "minimum_gap_mm": 0.01671105054066189
+    },
+    {
+      "axis_mm": 16.830000000000002,
+      "driven_phase_offset_deg": -0.05,
+      "samples": 145,
+      "maximum_polygon_intersection_area_mm2": 0.0,
+      "minimum_gap_mm": 0.02705757175176128
+    },
+    {
+      "axis_mm": 16.830000000000002,
+      "driven_phase_offset_deg": 0,
+      "samples": 145,
+      "maximum_polygon_intersection_area_mm2": 0.0,
+      "minimum_gap_mm": 0.038522328121897674
+    },
+    {
+      "axis_mm": 16.830000000000002,
+      "driven_phase_offset_deg": 0.05,
+      "samples": 145,
+      "maximum_polygon_intersection_area_mm2": 0.0,
+      "minimum_gap_mm": 0.027057571751762582
+    }
+  ],
+  "tooth_model": {
+    "module_mm": 0.4,
+    "backlash_target_mm": 0.06,
+    "face_width_mm": 3.5,
+    "scope": "Ideal profile polygons. Nominal D-pocket and outboard journal; cutter fillets and fits open."
+  },
+  "mount_reference": {
+    "cradle_post_xy_mm": [
+      [
+        -14.55484441926058,
+        12.21296458404425
+      ],
+      [
+        -3.4729635533386065,
+        -19.69615506024416
+      ]
+    ],
+    "lever_radius_mm": 50
+  },
+  "torque_force_points": [
+    {
+      "target_nm": 0.05,
+      "tangent_force_n": 1.0
+    },
+    {
+      "target_nm": 0.1,
+      "tangent_force_n": 2.0
+    },
+    {
+      "target_nm": 0.18,
+      "tangent_force_n": 3.5999999999999996
+    },
+    {
+      "target_nm": 0.26,
+      "tangent_force_n": 5.2
+    },
+    {
+      "target_nm": 0.35,
+      "tangent_force_n": 6.999999999999999
+    }
+  ],
+  "scope": "Tethered single-Yaw prototype with outboard pinion support. Fasteners, encoder, shaft retention, fits and endurance tests are still open."
+}

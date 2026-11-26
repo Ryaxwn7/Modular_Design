@@ -1,0 +1,141 @@
+{
+  "adapter_sha256": {
+    "yaw": "bdd96967ce6207b2db810ea64c9767b82e1ed43ec906d8f958e7bf3b22cdf298",
+    "pitch": "a9730036d1b1aebdd9b192ab3babbad2021ee65745790fe052a81d41c917fb68"
+  },
+  "gear_center_tolerance_mm": 0.03,
+  "axes": {
+    "yaw": {
+      "design": {
+        "tip_radius_mm": 73.5,
+        "journal_length_mm": 14.0,
+        "gear_center_mm": 16.8,
+        "gear_pitch_radius_mm": 14.0
+      },
+      "stiffness_screen": [
+        {
+          "unloaded_center_error_mm": 0.0,
+          "measurement_uncertainty_mm": 0.005,
+          "tooth_separating_force_n_at_0p35_nm": 9.09925585665506,
+          "minimum_effective_radial_stiffness_n_per_mm": 363.9702342662024
+        },
+        {
+          "unloaded_center_error_mm": 0.01,
+          "measurement_uncertainty_mm": 0.005,
+          "tooth_separating_force_n_at_0p35_nm": 9.09925585665506,
+          "minimum_effective_radial_stiffness_n_per_mm": 606.6170571103374
+        },
+        {
+          "unloaded_center_error_mm": 0.02,
+          "measurement_uncertainty_mm": 0.005,
+          "tooth_separating_force_n_at_0p35_nm": 9.09925585665506,
+          "minimum_effective_radial_stiffness_n_per_mm": 1819.8511713310124
+        },
+        {
+          "unloaded_center_error_mm": 0.025,
+          "measurement_uncertainty_mm": 0.005,
+          "tooth_separating_force_n_at_0p35_nm": 9.09925585665506,
+          "minimum_effective_radial_stiffness_n_per_mm": null
+        }
+      ],
+      "status": "pending",
+      "coupling": {
+        "status": "pending"
+      },
+      "axial_float": {
+        "status": "pending"
+      },
+      "gear_center_distance": {
+        "measurements": [
+          {
+            "torque_nm": 0.0,
+            "status": "pending"
+          },
+          {
+            "torque_nm": 0.26,
+            "status": "pending"
+          },
+          {
+            "torque_nm": -0.26,
+            "status": "pending"
+          },
+          {
+            "torque_nm": 0.35,
+            "status": "pending"
+          },
+          {
+            "torque_nm": -0.35,
+            "status": "pending"
+          }
+        ],
+        "status": "pending"
+      }
+    },
+    "pitch": {
+      "design": {
+        "tip_radius_mm": 42.0,
+        "journal_length_mm": 14.0,
+        "gear_center_mm": 9.0,
+        "gear_pitch_radius_mm": 4.5
+      },
+      "stiffness_screen": [
+        {
+          "unloaded_center_error_mm": 0.0,
+          "measurement_uncertainty_mm": 0.005,
+          "tooth_separating_force_n_at_0p35_nm": 28.308795998482402,
+          "minimum_effective_radial_stiffness_n_per_mm": 1132.3518399392963
+        },
+        {
+          "unloaded_center_error_mm": 0.01,
+          "measurement_uncertainty_mm": 0.005,
+          "tooth_separating_force_n_at_0p35_nm": 28.308795998482402,
+          "minimum_effective_radial_stiffness_n_per_mm": 1887.253066565494
+        },
+        {
+          "unloaded_center_error_mm": 0.02,
+          "measurement_uncertainty_mm": 0.005,
+          "tooth_separating_force_n_at_0p35_nm": 28.308795998482402,
+          "minimum_effective_radial_stiffness_n_per_mm": 5661.759199696482
+        },
+        {
+          "unloaded_center_error_mm": 0.025,
+          "measurement_uncertainty_mm": 0.005,
+          "tooth_separating_force_n_at_0p35_nm": 28.308795998482402,
+          "minimum_effective_radial_stiffness_n_per_mm": null
+        }
+      ],
+      "status": "pending",
+      "coupling": {
+        "status": "pending"
+      },
+      "axial_float": {
+        "status": "pending"
+      },
+      "gear_center_distance": {
+        "measurements": [
+          {
+            "torque_nm": 0.0,
+            "status": "pending"
+          },
+          {
+            "torque_nm": 0.26,
+            "status": "pending"
+          },
+          {
+            "torque_nm": -0.26,
+            "status": "pending"
+          },
+          {
+            "torque_nm": 0.35,
+            "status": "pending"
+          },
+          {
+            "torque_nm": -0.35,
+            "status": "pending"
+          }
+        ],
+        "status": "pending"
+      }
+    }
+  }
+}

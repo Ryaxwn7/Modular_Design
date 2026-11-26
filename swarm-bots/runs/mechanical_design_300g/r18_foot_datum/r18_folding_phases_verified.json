@@ -1,0 +1,138 @@
+{
+  "trials": [
+    {
+      "yaw_deg": [
+        -45.0,
+        135.0,
+        -75.0,
+        165.0
+      ],
+      "segments": [
+        {
+          "index": 0,
+          "ok": true,
+          "pairs": 54,
+          "exact_distance_calls": 3,
+          "gap_lower_bound_mm": 8.63615353695171
+        },
+        {
+          "index": 1,
+          "ok": true,
+          "pairs": 54,
+          "exact_distance_calls": 77,
+          "gap_lower_bound_mm": 0.05958582858463757
+        },
+        {
+          "index": 2,
+          "ok": true,
+          "pairs": 54,
+          "exact_distance_calls": 62,
+          "gap_lower_bound_mm": 0.059585832297109675
+        },
+        {
+          "index": 3,
+          "ok": true,
+          "pairs": 54,
+          "exact_distance_calls": 62,
+          "gap_lower_bound_mm": 0.05958582858463757
+        },
+        {
+          "index": 4,
+          "ok": true,
+          "pairs": 54,
+          "exact_distance_calls": 54,
+          "gap_lower_bound_mm": 0.22059509681804457
+        },
+        {
+          "index": 5,
+          "ok": true,
+          "pairs": 54,
+          "exact_distance_calls": 59,
+          "gap_lower_bound_mm": 0.059585832297109675
+        },
+        {
+          "index": 6,
+          "ok": true,
+          "pairs": 54,
+          "exact_distance_calls": 57,
+          "gap_lower_bound_mm": 0.059585832297109675
+        },
+        {
+          "index": 7,
+          "ok": true,
+          "pairs": 54,
+          "exact_distance_calls": 56,
+          "gap_lower_bound_mm": 0.3321739667766792
+        },
+        {
+          "index": 8,
+          "ok": true,
+          "pairs": 54,
+          "exact_distance_calls": 61,
+          "gap_lower_bound_mm": 0.22059509874478778
+        },
+        {
+          "index": 9,
+          "ok": true,
+          "pairs": 54,
+          "exact_distance_calls": 59,
+          "gap_lower_bound_mm": 0.05958582858463757
+        },
+        {
+          "index": 10,
+          "ok": true,
+          "pairs": 54,
+          "exact_distance_calls": 56,
+          "gap_lower_bound_mm": 0.3321739858839692
+        },
+        {
+          "index": 11,
+          "ok": true,
+          "pairs": 54,
+          "exact_distance_calls": 57,
+          "gap_lower_bound_mm": 0.05958582858463757
+        },
+        {
+          "index": 12,
+          "ok": true,
+          "pairs": 54,
+          "exact_distance_calls": 61,
+          "gap_lower_bound_mm": 0.22059509681804457
+        },
+        {
+          "index": 13,
+          "ok": true,
+          "pairs": 54,
+          "exact_distance_calls": 48,
+          "gap_lower_bound_mm": 0.2774913792641982
+        },
+        {
+          "index": 14,
+          "ok": true,
+          "pairs": 54,
+          "exact_distance_calls": 58,
+          "gap_lower_bound_mm": 0.332174004607964
+        },
+        {
+          "index": 15,
+          "ok": true,
+          "pairs": 54,
+          "exact_distance_calls": 58,
+          "gap_lower_bound_mm": 0.3321739984835972
+        },
+        {
+          "index": 16,
+          "ok": true,
+          "pairs": 54,
+          "exact_distance_calls": 75,
+          "gap_lower_bound_mm": 0.494801228397872
+        }
+      ]
+    }
+  ],
+  "scope": [
+    "pitch_fork",
+    "lower_tube",
+    "datum_foot"
+  ]
+}

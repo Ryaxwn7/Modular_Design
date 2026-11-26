@@ -1,0 +1,12 @@
+[
+  {
+    "name": "aligned_leg_1",
+    "a": {},
+    "b": {"position": [0, 0, 0.19982], "quaternion": [0, 1, 0, 0]}
+  },
+  {
+    "name": "separated_leg_1",
+    "a": {},
+    "b": {"position": [0, 0, 0.25], "quaternion": [0, 1, 0, 0]}
+  }
+]

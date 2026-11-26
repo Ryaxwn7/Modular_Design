@@ -1,0 +1,310 @@
+<?xml version='1.0' encoding='utf-8'?>
+<robot name="tetrahedral_4leg_20cm_2cm_300g">
+  
+  <link name="base_link">
+    <visual>
+      <origin xyz="0.0 0.0 0.0" rpy="0 0 0" />
+      <geometry>
+        <sphere radius="0.02575" />
+      </geometry>
+      <material name="base_link_mat">
+        <color rgba="1.00000000 1.00000000 1.00000000 1.00000000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.0 0.0 0.0" rpy="0 0 0" />
+      <geometry>
+        <sphere radius="0.02575" />
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="0.0066666666666666645" />
+      <inertia ixx="1.7681666666666656e-06" ixy="0.0" ixz="0.0" iyy="1.7681666666666656e-06" iyz="0.0" izz="1.7681666666666656e-06" />
+    </inertial>
+  </link>
+  <link name="leg_1_upper">
+    <visual>
+      <origin xyz="0.0 0.0 0.0103" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.01" length="0.0206" />
+      </geometry>
+      <material name="leg_1_upper_material">
+        <color rgba="1.00000000 1.00000000 1.00000000 1.00000000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.0 0.0 0.0103" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.01" length="0.0206" />
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="0 0 0.001872727272727272" rpy="0 0 0" />
+      <mass value="0.03666666666666667" />
+      <inertia ixx="9.81094925919394e-07" ixy="0.0" ixz="0.0" iyy="9.81094925919394e-07" iyz="0.0" izz="3.3333333333333325e-07" />
+    </inertial>
+  </link>
+  <link name="leg_1_lower">
+    <visual>
+      <origin xyz="0.0 0.0 0.02575" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.01" length="0.0515" />
+      </geometry>
+      <material name="leg_1_lower_material">
+        <color rgba="1.00000000 1.00000000 1.00000000 1.00000000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.0 0.0 0.02575" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.01" length="0.0515" />
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="0 0 0.00468181818181818" rpy="0 0 0" />
+      <mass value="0.03666666666666667" />
+      <inertia ixx="5.256843410767878e-06" ixy="0.0" ixz="0.0" iyy="5.256843410767878e-06" iyz="0.0" izz="3.3333333333333325e-07" />
+    </inertial>
+  </link>
+  <joint name="leg_1_joint_1" type="continuous">
+    <parent link="base_link" />
+    <child link="leg_1_upper" />
+    <origin xyz="0.0 0.0 0.02575" rpy="0.000000000 0.000000000 0.000000000" />
+    <axis xyz="0 0 1" />
+    <limit effort="100" velocity="10" />
+  </joint>
+  <joint name="leg_1_joint_2" type="revolute">
+    <parent link="leg_1_upper" />
+    <child link="leg_1_lower" />
+    <origin xyz="0.0 0.0 0.0206" rpy="0 0 0" />
+    <axis xyz="0 1 0" />
+    <limit lower="-2.094395102393195" upper="2.094395102393195" effort="100" velocity="10" />
+    <hardware>
+      <brand>Unitree</brand>
+      <motorType>Go1-M8010-6</motorType>
+      <motorId>0</motorId>
+      <motorDirection>1</motorDirection>
+      <armature>0</armature>
+    </hardware>
+  </joint>
+  <link name="leg_2_upper">
+    <visual>
+      <origin xyz="0.0 0.0 0.0103" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.01" length="0.0206" />
+      </geometry>
+      <material name="leg_2_upper_material">
+        <color rgba="1.00000000 1.00000000 1.00000000 1.00000000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.0 0.0 0.0103" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.01" length="0.0206" />
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="0 0 0.001872727272727272" rpy="0 0 0" />
+      <mass value="0.03666666666666667" />
+      <inertia ixx="9.81094925919394e-07" ixy="0.0" ixz="0.0" iyy="9.81094925919394e-07" iyz="0.0" izz="3.3333333333333325e-07" />
+    </inertial>
+  </link>
+  <link name="leg_2_lower">
+    <visual>
+      <origin xyz="0.0 0.0 0.02575" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.01" length="0.0515" />
+      </geometry>
+      <material name="leg_2_lower_material">
+        <color rgba="1.00000000 1.00000000 1.00000000 1.00000000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.0 0.0 0.02575" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.01" length="0.0515" />
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="0 0 0.00468181818181818" rpy="0 0 0" />
+      <mass value="0.03666666666666667" />
+      <inertia ixx="5.256843410767878e-06" ixy="0.0" ixz="0.0" iyy="5.256843410767878e-06" iyz="0.0" izz="3.3333333333333325e-07" />
+    </inertial>
+  </link>
+  <joint name="leg_2_joint_1" type="continuous">
+    <parent link="base_link" />
+    <child link="leg_2_upper" />
+    <origin xyz="0.024277332779999997 0.0 -0.008583333298999999" rpy="0.000000000 1.910633236 0.000000000" />
+    <axis xyz="0 0 1" />
+    <limit effort="100" velocity="10" />
+  </joint>
+  <joint name="leg_2_joint_2" type="revolute">
+    <parent link="leg_2_upper" />
+    <child link="leg_2_lower" />
+    <origin xyz="0.0 0.0 0.0206" rpy="0 0 0" />
+    <axis xyz="0 1 0" />
+    <limit lower="-2.094395102393195" upper="2.094395102393195" effort="100" velocity="10" />
+    <hardware>
+      <brand>Unitree</brand>
+      <motorType>Go1-M8010-6</motorType>
+      <motorId>1</motorId>
+      <motorDirection>1</motorDirection>
+      <armature>0</armature>
+    </hardware>
+  </joint>
+  <link name="leg_3_upper">
+    <visual>
+      <origin xyz="0.0 0.0 0.0103" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.01" length="0.0206" />
+      </geometry>
+      <material name="leg_3_upper_material">
+        <color rgba="1.00000000 1.00000000 1.00000000 1.00000000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.0 0.0 0.0103" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.01" length="0.0206" />
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="0 0 0.001872727272727272" rpy="0 0 0" />
+      <mass value="0.03666666666666667" />
+      <inertia ixx="9.81094925919394e-07" ixy="0.0" ixz="0.0" iyy="9.81094925919394e-07" iyz="0.0" izz="3.3333333333333325e-07" />
+    </inertial>
+  </link>
+  <link name="leg_3_lower">
+    <visual>
+      <origin xyz="0.0 0.0 0.02575" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.01" length="0.0515" />
+      </geometry>
+      <material name="leg_3_lower_material">
+        <color rgba="1.00000000 1.00000000 1.00000000 1.00000000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.0 0.0 0.02575" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.01" length="0.0515" />
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="0 0 0.00468181818181818" rpy="0 0 0" />
+      <mass value="0.03666666666666667" />
+      <inertia ixx="5.256843410767878e-06" ixy="0.0" ixz="0.0" iyy="5.256843410767878e-06" iyz="0.0" izz="3.3333333333333325e-07" />
+    </inertial>
+  </link>
+  <joint name="leg_3_joint_1" type="continuous">
+    <parent link="base_link" />
+    <child link="leg_3_upper" />
+    <origin xyz="-0.012138666389999999 0.021024786935 -0.008583333298999999" rpy="0.000000000 1.910633236 2.094395102" />
+    <axis xyz="0 0 1" />
+    <limit effort="100" velocity="10" />
+  </joint>
+  <joint name="leg_3_joint_2" type="revolute">
+    <parent link="leg_3_upper" />
+    <child link="leg_3_lower" />
+    <origin xyz="0.0 0.0 0.0206" rpy="0 0 0" />
+    <axis xyz="0 1 0" />
+    <limit lower="-2.094395102393195" upper="2.094395102393195" effort="100" velocity="10" />
+    <hardware>
+      <brand>Unitree</brand>
+      <motorType>Go1-M8010-6</motorType>
+      <motorId>2</motorId>
+      <motorDirection>1</motorDirection>
+      <armature>0</armature>
+    </hardware>
+  </joint>
+  <link name="leg_4_upper">
+    <visual>
+      <origin xyz="0.0 0.0 0.0103" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.01" length="0.0206" />
+      </geometry>
+      <material name="leg_4_upper_material">
+        <color rgba="1.00000000 1.00000000 1.00000000 1.00000000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.0 0.0 0.0103" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.01" length="0.0206" />
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="0 0 0.001872727272727272" rpy="0 0 0" />
+      <mass value="0.03666666666666667" />
+      <inertia ixx="9.81094925919394e-07" ixy="0.0" ixz="0.0" iyy="9.81094925919394e-07" iyz="0.0" izz="3.3333333333333325e-07" />
+    </inertial>
+  </link>
+  <link name="leg_4_lower">
+    <visual>
+      <origin xyz="0.0 0.0 0.02575" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.01" length="0.0515" />
+      </geometry>
+      <material name="leg_4_lower_material">
+        <color rgba="1.00000000 1.00000000 1.00000000 1.00000000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.0 0.0 0.02575" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.01" length="0.0515" />
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="0 0 0.00468181818181818" rpy="0 0 0" />
+      <mass value="0.03666666666666667" />
+      <inertia ixx="5.256843410767878e-06" ixy="0.0" ixz="0.0" iyy="5.256843410767878e-06" iyz="0.0" izz="3.3333333333333325e-07" />
+    </inertial>
+  </link>
+  <joint name="leg_4_joint_1" type="continuous">
+    <parent link="base_link" />
+    <child link="leg_4_upper" />
+    <origin xyz="-0.012138666389999999 -0.021024786935 -0.008583333298999999" rpy="0.000000000 1.910633236 -2.094395102" />
+    <axis xyz="0 0 1" />
+    <limit effort="100" velocity="10" />
+  </joint>
+  <joint name="leg_4_joint_2" type="revolute">
+    <parent link="leg_4_upper" />
+    <child link="leg_4_lower" />
+    <origin xyz="0.0 0.0 0.0206" rpy="0 0 0" />
+    <axis xyz="0 1 0" />
+    <limit lower="-2.094395102393195" upper="2.094395102393195" effort="100" velocity="10" />
+    <hardware>
+      <brand>Unitree</brand>
+      <motorType>Go1-M8010-6</motorType>
+      <motorId>3</motorId>
+      <motorDirection>1</motorDirection>
+      <armature>0</armature>
+    </hardware>
+  </joint>
+  <link name="leg_1_dock_frame" />
+  <joint name="leg_1_dock_frame_joint" type="fixed">
+    <parent link="leg_1_lower" />
+    <child link="leg_1_dock_frame" />
+    <origin xyz="0.0 0.0 0.053559999999999997" rpy="0 0 0" />
+  </joint>
+  <link name="leg_2_dock_frame" />
+  <joint name="leg_2_dock_frame_joint" type="fixed">
+    <parent link="leg_2_lower" />
+    <child link="leg_2_dock_frame" />
+    <origin xyz="0.0 0.0 0.053559999999999997" rpy="0 0 0" />
+  </joint>
+  <link name="leg_3_dock_frame" />
+  <joint name="leg_3_dock_frame_joint" type="fixed">
+    <parent link="leg_3_lower" />
+    <child link="leg_3_dock_frame" />
+    <origin xyz="0.0 0.0 0.053559999999999997" rpy="0 0 0" />
+  </joint>
+  <link name="leg_4_dock_frame" />
+  <joint name="leg_4_dock_frame_joint" type="fixed">
+    <parent link="leg_4_lower" />
+    <child link="leg_4_dock_frame" />
+    <origin xyz="0.0 0.0 0.053559999999999997" rpy="0 0 0" />
+  </joint>
+</robot>

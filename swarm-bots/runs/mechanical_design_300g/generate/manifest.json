@@ -1,0 +1,53 @@
+{
+  "command": "generate",
+  "source": "/home/bsrl/Modular_robot/swarm-bots/assets/robots/tetrahedral/tetrahedral_4leg_20cm_2cm_700g.urdf",
+  "config": "configs/robots/tetrahedral.toml",
+  "template_sha256": "ebaf87ca1dc59354c806384df59fe59a7a2fd16f4579b825717d5003d689286b",
+  "urdf_sha256": "5818e46b08b7881e29219ec020ccb662e5dd8852d67f89e318c0e9242de2866e",
+  "unit_system": "SI; docking tolerances and angles labeled deg are in degrees",
+  "parameters": {
+    "body_radius_m": 0.02575,
+    "body_mass_kg": 0.0066666666666666645,
+    "motor_mass_kg": 0.030000000000000006,
+    "yaw_axis": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "pitch_axis": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "yaw_limits_rad": null,
+    "pitch_limits_rad": [
+      -2.094395102393195,
+      2.094395102393195
+    ],
+    "upper_length_m": 0.0206,
+    "upper_radius_m": 0.01,
+    "upper_structure_mass_kg": 0.006666666666666663,
+    "lower_length_m": 0.0515,
+    "lower_radius_m": 0.01,
+    "lower_structure_mass_kg": 0.006666666666666663,
+    "dock_offset_m": 0.0020599999999999993,
+    "target_mass_kg": 0.3
+  },
+  "parameter_overrides": {
+    "target_mass_kg": 0.3
+  },
+  "assumptions": {
+    "baseline_motor_mass_kg": 0.07,
+    "target_envelope_m": 0.2,
+    "geometry": "concept sphere and cylinders",
+    "motor_mass_model": "point mass at proximal hinge",
+    "hardware_status": "unselected",
+    "connector_geometry_status": "reference frames only"
+  },
+  "versions": {
+    "numpy": "2.5.0",
+    "mujoco": "3.10.0"
+  },
+  "python": "3.13.18",
+  "penetration_tolerance_m": 1e-07
+}

@@ -1,0 +1,70 @@
+benchmark = "SwarmBots-MoveToGoal-v0"
+
+[robot]
+type = "custom_urdf"
+urdf_path = "../../tetrahedral_4leg_continuous_yaw_pitch_120deg.urdf"
+length_scale = 0.103
+leg_diameter_m = 0.02
+mass_kg = 0.7
+motor_mass_fraction = 0.8
+
+[control]
+mode = "torque"
+actuator_strength = 1.545
+
+[control.yaw]
+damping = 0.0033
+armature = 0.000106
+
+[control.pitch]
+damping = 0.0033
+armature = 0.000106
+
+[connector]
+type = "weld"
+distance_threshold = 0.00206
+connection_torquescale = 0.103
+normal_angle_tolerance_deg = 15.0
+twist_count = 8
+require_mutual_request = true
+
+[swarm]
+max_agents = 4
+initialization = "separate"
+spawn_spacing = 0.2472
+
+[swarm.locations]
+ground_clearance = 0.000103
+
+[swarm.pool_seeds]
+start = 10000
+count = 100
+
+[simulation]
+device = "cuda"
+num_envs = 128
+timestep = 0.001
+action_repeat = 10
+
+[training]
+algorithm = "mappo__deepset_critic"
+total_timesteps = 10000000
+seed = 42
+use_nop = false
+
+[observation]
+mode = "simulator_full"
+
+[mechanical_analysis]
+template = "../../assets/robots/tetrahedral/tetrahedral_4leg_20cm_2cm_700g.urdf"
+
+[mechanical_analysis.assumptions]
+baseline_motor_mass_kg = 0.070
+target_envelope_m = 0.200
+geometry = "concept sphere and cylinders"
+motor_mass_model = "point mass at proximal hinge"
+hardware_status = "unselected"
+connector_geometry_status = "reference frames only"
+
+[mechanical_analysis.parameters]
+target_mass_kg = 0.300

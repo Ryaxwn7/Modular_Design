@@ -1,0 +1,170 @@
+{
+  "yaw_deg": [
+    -45.0,
+    135.0,
+    -75.0,
+    165.0
+  ],
+  "margin_mm": 0.1,
+  "part_count": 394,
+  "urdf_sha256": "5818e46b08b7881e29219ec020ccb662e5dd8852d67f89e318c0e9242de2866e",
+  "stages": [
+    {
+      "stage": 0,
+      "from_deg": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "to_deg": [
+        -45.0,
+        0.0,
+        135.0,
+        0.0,
+        -75.0,
+        0.0,
+        165.0,
+        0.0
+      ],
+      "motion_pairs": 54385,
+      "reused_pairs": 0,
+      "exact_boolean_calls": 59,
+      "witnesses": [
+        {
+          "reason": "clearance not proven",
+          "parts": [
+            [
+              0,
+              "chassis",
+              "base_link"
+            ],
+            [
+              2,
+              "flanged_spindle",
+              "leg_2_upper"
+            ]
+          ],
+          "interval": [
+            0.99951171875,
+            1.0
+          ],
+          "fraction": 0.999755859375,
+          "angles_deg": [
+            -44.989013671875,
+            0.0,
+            134.967041015625,
+            0.0,
+            -74.981689453125,
+            0.0,
+            164.959716796875,
+            0.0
+          ],
+          "gap_mm": 0.0,
+          "motion_allowance_mm": 0.005922398398448096
+        },
+        {
+          "reason": "clearance not proven",
+          "parts": [
+            [
+              1,
+              "yaw_motor",
+              "leg_1_joint_1"
+            ],
+            [
+              2,
+              "flanged_spindle",
+              "leg_2_upper"
+            ]
+          ],
+          "interval": [
+            0.99951171875,
+            1.0
+          ],
+          "fraction": 0.999755859375,
+          "angles_deg": [
+            -44.989013671875,
+            0.0,
+            134.967041015625,
+            0.0,
+            -74.981689453125,
+            0.0,
+            164.959716796875,
+            0.0
+          ],
+          "gap_mm": 0.0,
+          "motion_allowance_mm": 0.005922398398448096
+        },
+        {
+          "reason": "clearance not proven",
+          "parts": [
+            [
+              1,
+              "flanged_spindle",
+              "leg_1_upper"
+            ],
+            [
+              3,
+              "yaw_motor",
+              "leg_3_joint_1"
+            ]
+          ],
+          "interval": [
+            0.99951171875,
+            1.0
+          ],
+          "fraction": 0.999755859375,
+          "angles_deg": [
+            -44.989013671875,
+            0.0,
+            134.967041015625,
+            0.0,
+            -74.981689453125,
+            0.0,
+            164.959716796875,
+            0.0
+          ],
+          "gap_mm": 0.0,
+          "motion_allowance_mm": 0.0019741328236771057
+        },
+        {
+          "reason": "clearance not proven",
+          "parts": [
+            [
+              1,
+              "flanged_spindle",
+              "leg_1_upper"
+            ],
+            [
+              4,
+              "yaw_motor",
+              "leg_4_joint_1"
+            ]
+          ],
+          "interval": [
+            0.99951171875,
+            1.0
+          ],
+          "fraction": 0.999755859375,
+          "angles_deg": [
+            -44.989013671875,
+            0.0,
+            134.967041015625,
+            0.0,
+            -74.981689453125,
+            0.0,
+            164.959716796875,
+            0.0
+          ],
+          "gap_mm": 0.0,
+          "motion_allowance_mm": 0.0019741328236771057
+        }
+      ],
+      "verified": false
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+# Preserve bytes used for robot model and CAD input digests across checkouts.
+*.urdf text eol=lf
+*.step -text
+*.stp -text

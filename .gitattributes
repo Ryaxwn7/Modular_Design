@@ -1,3 +1,13 @@
+*.step binary
+*.stp binary
+*.STEP binary
+*.STP binary
+*.SLDASM binary
+*.SLDPRT binary
+*.SLDDRW binary
+# CAD reports hash upstream inputs, including reports generated on another platform.
+swarm-bots/runs/** -text
+swarm-bots/runs/mechanical_design_300g/generate/robot.urdf -whitespace
 *.step filter=lfs diff=lfs merge=lfs -text
 *.STEP filter=lfs diff=lfs merge=lfs -text
 *.stp filter=lfs diff=lfs merge=lfs -text

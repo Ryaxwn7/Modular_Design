@@ -1,0 +1,611 @@
+{
+  "algorithm": "PPO",
+  "benchmark_id": "SwarmBots-WallEasy-v0",
+  "env_repr": "<TorchFeatureWiseObsNormWrapper, <TorchFeatureWiseObsNormWrapper, <TorchFeatureWiseObsNormWrapper, <TorchFeatureWiseObsNormWrapper, <TorchTaskEpisodeStatsWrapper, <TorchRecordEpisodeStatisticsWrapper, <SwarmBotsLearnEnvWrapper, MJWSwarmBotsVectorEnv(num_envs=256)>>>>>>>",
+  "environment_settings": {
+    "action_repeat": 5,
+    "autoreset_mode": "SameStep",
+    "compile_tensor_operations": false,
+    "episode_length": 800,
+    "physics_options": {
+      "ccd_iterations": 35
+    },
+    "physics_workspace_caps": {
+      "nconmax": 32,
+      "njmax": 200
+    },
+    "scenario": {
+      "action_repeat": 5,
+      "actuator_strength": 0.2575,
+      "compile_reward_kernel": false,
+      "connection_angle_threshold": -0.9659258262890683,
+      "connection_dist_threshold": 0.00206,
+      "continuous_connector_actions": true,
+      "cooperative_dock_reward": 1.0,
+      "disconnect_potential_threshold": 5.0,
+      "forward_reward_wall_boost_distance": null,
+      "forward_reward_wall_boost_factor": 1.0,
+      "forward_reward_wall_boost_height_margin": null,
+      "forward_reward_weight": 9.7087,
+      "friction": [
+        1.25,
+        0.007,
+        0.000125
+      ],
+      "include_connectors_xpos_in_obs": true,
+      "include_connectors_xquat_in_obs": false,
+      "potential_reward_discount_factor": 1.0,
+      "quat_rot6d_representation": true,
+      "randomize_initial_swarm_z_rotation": false,
+      "require_cooperative_crossing": true,
+      "reset_settle_time": 0.0,
+      "reset_settle_timestep_scale": 1.0,
+      "reward_kernel_compile_mode": "default",
+      "reward_weights": {
+        "progress_reward_weight": 1.0
+      },
+      "seed": 42,
+      "street_width": 1.03,
+      "swarm": {
+        "actuator_names": [
+          "leg_1_joint_1-motor",
+          "leg_1_joint_2-motor",
+          "leg_2_joint_1-motor",
+          "leg_2_joint_2-motor",
+          "leg_3_joint_1-motor",
+          "leg_3_joint_2-motor",
+          "leg_4_joint_1-motor",
+          "leg_4_joint_2-motor"
+        ],
+        "attitude_noise_deg": 0.0,
+        "body_name_mapping": {
+          "base_link": "-main_body",
+          "leg_1_dock_frame": "-0-connector",
+          "leg_2_dock_frame": "-1-connector",
+          "leg_3_dock_frame": "-2-connector",
+          "leg_4_dock_frame": "-3-connector"
+        },
+        "config": {
+          "connection_torquescale": 0.103,
+          "num_units": 2,
+          "quantize_connection_twist": 8,
+          "unit_config": [
+            {
+              "name": "leg_1_dock_frame",
+              "rgba": [
+                1,
+                1,
+                1,
+                1
+              ],
+              "type": "LimbType.zx",
+              "vec": [
+                0.0,
+                0.0,
+                1.0
+              ]
+            },
+            {
+              "name": "leg_2_dock_frame",
+              "rgba": [
+                1,
+                1,
+                1,
+                1
+              ],
+              "type": "LimbType.zx",
+              "vec": [
+                0.9428090416650695,
+                0.0,
+                -0.33333333309855634
+              ]
+            },
+            {
+              "name": "leg_3_dock_frame",
+              "rgba": [
+                1,
+                1,
+                1,
+                1
+              ],
+              "type": "LimbType.zx",
+              "vec": [
+                -0.471404520511492,
+                0.8164965811849655,
+                -0.3333333330985563
+              ]
+            },
+            {
+              "name": "leg_4_dock_frame",
+              "rgba": [
+                1,
+                1,
+                1,
+                1
+              ],
+              "type": "LimbType.zx",
+              "vec": [
+                -0.471404520511492,
+                -0.8164965811849655,
+                -0.3333333330985563
+              ]
+            }
+          ]
+        },
+        "connected_units": 2,
+        "connector": {
+          "connection_torquescale": 0.103,
+          "distance_threshold": 0.00206,
+          "normal_angle_tolerance_deg": 15.0,
+          "require_mutual_request": true,
+          "twist_count": 8,
+          "twist_tolerance_deg": null,
+          "type": "weld"
+        },
+        "connector_distance": 0.09991,
+        "dock_spawn_gap": 0.000824,
+        "dock_spawn_pair": [
+          0,
+          0
+        ],
+        "gear_ratios": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "hardware": {
+          "leg_1_joint_1": {},
+          "leg_1_joint_2": {
+            "armature": "0",
+            "brand": "Unitree",
+            "motorDirection": "1",
+            "motorId": "0",
+            "motorType": "Go1-M8010-6"
+          },
+          "leg_2_joint_1": {},
+          "leg_2_joint_2": {
+            "armature": "0",
+            "brand": "Unitree",
+            "motorDirection": "1",
+            "motorId": "1",
+            "motorType": "Go1-M8010-6"
+          },
+          "leg_3_joint_1": {},
+          "leg_3_joint_2": {
+            "armature": "0",
+            "brand": "Unitree",
+            "motorDirection": "1",
+            "motorId": "2",
+            "motorType": "Go1-M8010-6"
+          },
+          "leg_4_joint_1": {},
+          "leg_4_joint_2": {
+            "armature": "0",
+            "brand": "Unitree",
+            "motorDirection": "1",
+            "motorId": "3",
+            "motorType": "Go1-M8010-6"
+          }
+        },
+        "initialization": "separate",
+        "joint_names": [
+          "leg_1_joint_1",
+          "leg_1_joint_2",
+          "leg_2_joint_1",
+          "leg_2_joint_2",
+          "leg_3_joint_1",
+          "leg_3_joint_2",
+          "leg_4_joint_1",
+          "leg_4_joint_2"
+        ],
+        "length_scale": 0.103,
+        "mass_kg": 0.7,
+        "mass_override": {
+          "mass_kg": 0.7,
+          "motor_mass_fraction": 0.8
+        },
+        "pitch": {
+          "armature": 0.000106,
+          "control_mode": "torque",
+          "damping": 0.0033,
+          "frictionloss": 0.0,
+          "gear_ratio": 1.0,
+          "torque_limit": 0.2575,
+          "velocity_limit": 5.0
+        },
+        "random_yaw": false,
+        "robot_model": "custom_urdf",
+        "root_link": "base_link",
+        "spawn_spacing": 0.2472,
+        "topology": "chain",
+        "unit_start_locations": {
+          "active_pool_size": 64,
+          "center": true,
+          "ground_clearance": 0.000103,
+          "max_radius": 100000000.0,
+          "num_unit_probs": null,
+          "num_units": 2,
+          "pool_seeds": [
+            10000,
+            10001,
+            10002,
+            10003,
+            10004,
+            10005,
+            10006,
+            10007,
+            10008,
+            10009,
+            10010,
+            10011,
+            10012,
+            10013,
+            10014,
+            10015,
+            10016,
+            10017,
+            10018,
+            10019,
+            10020,
+            10021,
+            10022,
+            10023,
+            10024,
+            10025,
+            10026,
+            10027,
+            10028,
+            10029,
+            10030,
+            10031,
+            10032,
+            10033,
+            10034,
+            10035,
+            10036,
+            10037,
+            10038,
+            10039,
+            10040,
+            10041,
+            10042,
+            10043,
+            10044,
+            10045,
+            10046,
+            10047,
+            10048,
+            10049,
+            10050,
+            10051,
+            10052,
+            10053,
+            10054,
+            10055,
+            10056,
+            10057,
+            10058,
+            10059,
+            10060,
+            10061,
+            10062,
+            10063
+          ],
+          "unconnected_prob": 0.0,
+          "z_pos": null
+        },
+        "urdf_path": "/home/bsrl/Modular_robot/swarm-bots/tetrahedral_4leg_continuous_yaw_pitch_120deg.urdf",
+        "urdf_sha256": "f518e933d236768224a2498446673bdbd3f39a72dadb821f7572fabf6530fce5",
+        "velocity_limits": [
+          5.0,
+          5.0,
+          5.0,
+          5.0,
+          5.0,
+          5.0,
+          5.0,
+          5.0
+        ],
+        "yaw": {
+          "armature": 0.000106,
+          "control_mode": "torque",
+          "damping": 0.0033,
+          "frictionloss": 0.0,
+          "gear_ratio": 1.0,
+          "torque_limit": 0.2575,
+          "velocity_limit": 5.0
+        }
+      },
+      "swarm_start_x": 0.0,
+      "swarm_start_y": 0.0,
+      "timestep": 0.001,
+      "wall_climb_reward_distance": 0.1236,
+      "wall_climb_reward_weight": 4.0,
+      "wall_distance": 0.12875,
+      "wall_height": 0.21115,
+      "wall_pass_reward_skew": 0.0,
+      "wall_pass_reward_weight": 10.0,
+      "wall_pass_thresholds": [
+        -0.0103,
+        0.0103,
+        0.0309,
+        0.0515
+      ],
+      "wall_success_reward": 5.0,
+      "wall_success_threshold": 0.103,
+      "wall_thickness": 0.0206
+    },
+    "settled_reset_buffer": null,
+    "simulation_unstable_reward": -1.0,
+    "swarm_pool": {
+      "active_pool_size": 64,
+      "pool_size": 64
+    },
+    "tensor_operations_compile_mode": "default"
+  },
+  "hyper_parameters": {
+    "agent_logprob_reduction": null,
+    "automatic_learning_rate": null,
+    "clip_range": 0.05,
+    "clip_range_vf": null,
+    "gae_lambda": 0.95,
+    "gamma": 0.995,
+    "gsde_reset_mode": {
+      "mode": "probability",
+      "probability": 0.16666666666666666
+    },
+    "learning_rate": 0.0003,
+    "max_episode_length": 800,
+    "max_grad_norm": 2.0,
+    "mc_ent_coef": 0.001,
+    "n_epochs": 4,
+    "normalize_advantage": true,
+    "parameter_lr_multipliers": {},
+    "policy_num_params": 2584521,
+    "policy_num_trainable_params": 2584521,
+    "record_device": "cuda:0",
+    "rollout_buffer_max_episode_length": 16,
+    "rollout_device": "cuda:0",
+    "rollout_mode": {
+      "mode": "steps",
+      "n_steps_per_rollout": 4096
+    },
+    "rollout_warmup_steps_per_env": 0,
+    "sampler_config": {
+      "batch_size": 4096
+    },
+    "schedulers": null,
+    "target_kl": 0.025,
+    "train_device": "cuda:0",
+    "use_popart": true,
+    "value_loss_fn": "MSELoss()",
+    "vf_coef": 2.0
+  },
+  "iterations": 0,
+  "learning_variant": "mappo__deepset_critic",
+  "machine_specs": {
+    "cpu": {
+      "logical_cores": 24,
+      "max_clock_mhz": 5100,
+      "name": "13th Gen Intel(R) Core(TM) i7-13700"
+    },
+    "fqdn": "bsrl-P3",
+    "gpus": [
+      {
+        "compute_capability": "8.9",
+        "driver_version": "580.178.04",
+        "index": 0,
+        "max_graphics_clock_mhz": 3105,
+        "max_memory_clock_mhz": 11201,
+        "multiprocessor_count": 76,
+        "name": "NVIDIA GeForce RTX 4080",
+        "total_memory_bytes": 17171480576,
+        "total_memory_gib": 15.99,
+        "total_memory_mib": 16376
+      }
+    ],
+    "machine_name": "bsrl-P3",
+    "memory": {
+      "total_bytes": 67027464192,
+      "total_gib": 62.42
+    },
+    "platform": {
+      "machine": "x86_64",
+      "processor": "x86_64",
+      "release": "6.2.0-34-generic",
+      "system": "Linux",
+      "version": "#34~22.04.1-Ubuntu SMP PREEMPT_DYNAMIC Thu Sep  7 13:12:03 UTC 2"
+    },
+    "python": {
+      "executable": "/home/bsrl/Modular_robot/swarm-bots/.venv/bin/python",
+      "implementation": "CPython",
+      "version": "3.13.18 (main, Nov 11 2026, 00:17:48) [Clang 23.1.3 ]"
+    },
+    "torch": {
+      "available": true,
+      "cuda_available": true,
+      "cuda_version": "13.2",
+      "cudnn_version": 92000,
+      "version": "2.12.1+cu132"
+    }
+  },
+  "model_scale": null,
+  "policy_hyper_parameters": {
+    "mappo_policy_config": {
+      "action_net_init_gain": 0.01,
+      "actor_config": {
+        "act_fun_class": "torch.nn.modules.activation.GELU",
+        "actor_head_hidden_dims": [
+          128
+        ],
+        "actor_head_init_gain": 1.0,
+        "hidden_dims": [
+          768,
+          512,
+          512,
+          384
+        ],
+        "latent_dim": 256,
+        "latent_pi_dim": 128,
+        "layer_norm": true,
+        "residual_mlp_config": null
+      },
+      "actor_encoder_config": null,
+      "bernoulli_config": {
+        "initial_prob": 0.8
+      },
+      "compile_mode": "default",
+      "compile_modules": false,
+      "continuous_config": [
+        {
+          "epsilon": 1e-06,
+          "initial_positive_prob": null,
+          "negative_alpha": 1.6931471805599454,
+          "negative_beta": 1.6931471805599454,
+          "positive_alpha": 1.6931471805599454,
+          "positive_beta": 1.6931471805599454
+        },
+        {
+          "epsilon": 1e-06,
+          "initial_positive_prob": null,
+          "negative_alpha": 1.6931471805599454,
+          "negative_beta": 1.6931471805599454,
+          "positive_alpha": 1.6931471805599454,
+          "positive_beta": 1.6931471805599454
+        }
+      ],
+      "critic_config": {
+        "interaction_config": {
+          "gate_hidden_dim": null,
+          "gate_input_dim_cap": null,
+          "gated": false,
+          "hidden_dims": null,
+          "local_update": "residual_mlp",
+          "message_dim": null,
+          "normalize": true,
+          "num_layers": 2
+        },
+        "local_projection_hidden_dims": [
+          128
+        ],
+        "local_projection_init_gain": 1.0,
+        "n_local_projection_hidden_layers": 1,
+        "n_value_regressor_hidden_layers": 2,
+        "popart_config": {
+          "beta": 0.0005,
+          "eps": 1e-05,
+          "init_sigma": 0.65,
+          "min_std": 0.0001
+        },
+        "use_popart": true,
+        "value_head_init_gain": 0.01,
+        "value_regressor_hidden_dims": [
+          256,
+          128
+        ],
+        "value_regressor_init_gain": 1.0
+      },
+      "critic_encoder_config": {
+        "act_fn_cls": "torch.nn.modules.activation.GELU",
+        "add_agent_embeddings": false,
+        "attention_replacement_config": null,
+        "bias": true,
+        "d_model": 256,
+        "dim_feedforward": 512,
+        "dropout": 0.0,
+        "global_obs_encoder_config": {
+          "hidden_dims": [
+            256
+          ]
+        },
+        "joint_obs_embedding": false,
+        "layer_norm_eps": 1e-05,
+        "linear_init_gain": 1.0,
+        "linear_projection_init_gain": 1.0,
+        "local_obs_encoder_config": {
+          "hidden_dims": [
+            256
+          ]
+        },
+        "nhead": 4,
+        "norm_first": true,
+        "normalize_tokens": false,
+        "num_layers": 2,
+        "transformer_ff_config": null,
+        "transformer_ff_init_gain": 1.0,
+        "use_agent_attention": false
+      },
+      "critic_interaction_config": {
+        "gate_hidden_dim": null,
+        "gate_input_dim_cap": null,
+        "gated": false,
+        "hidden_dims": null,
+        "local_update": "residual_mlp",
+        "message_dim": null,
+        "normalize": true,
+        "num_layers": 2
+      }
+    }
+  },
+  "policy_repr": "MAPPOPolicy(\n  (actor_encoder): MAPPOEncoder(\n    (mlp): MLP(\n      (0): Linear(in_features=71, out_features=768, bias=True)\n      (1): GELU(approximate='none')\n      (2): LayerNorm((768,), eps=1e-05, elementwise_affine=True, bias=True)\n      (3): Linear(in_features=768, out_features=512, bias=True)\n      (4): GELU(approximate='none')\n      (5): LayerNorm((512,), eps=1e-05, elementwise_affine=True, bias=True)\n      (6): Linear(in_features=512, out_features=512, bias=True)\n      (7): GELU(approximate='none')\n      (8): LayerNorm((512,), eps=1e-05, elementwise_affine=True, bias=True)\n      (9): Linear(in_features=512, out_features=384, bias=True)\n      (10): GELU(approximate='none')\n      (11): LayerNorm((384,), eps=1e-05, elementwise_affine=True, bias=True)\n      (12): Linear(in_features=384, out_features=256, bias=True)\n      (13): GELU(approximate='none')\n      (14): LayerNorm((256,), eps=1e-05, elementwise_affine=True, bias=True)\n    )\n  )\n  (actor): MAPPOActor(\n    (mlp): MLP(\n      (0): Linear(in_features=256, out_features=128, bias=True)\n      (1): GELU(approximate='none')\n      (2): Linear(in_features=128, out_features=128, bias=True)\n      (3): GELU(approximate='none')\n    )\n  )\n  (action_dist): HybridActionDistribution(\n    (distributions): ModuleList(\n      (0): SignMagnitudeBetaActionDist(\n        (output_net): Linear(in_features=128, out_features=48, bias=True)\n      )\n      (1): SignMagnitudeBetaActionDist(\n        (output_net): Linear(in_features=128, out_features=24, bias=True)\n      )\n    )\n  )\n  (critic_encoder): DeepSetEncoder(\n    (token_norm): Identity()\n    (local_obs_encoder): MLP(\n      (0): Linear(in_features=75, out_features=256, bias=True)\n      (1): GELU(approximate='none')\n      (2): Linear(in_features=256, out_features=256, bias=True)\n    )\n    (global_obs_encoder): MLP(\n      (0): Linear(in_features=2, out_features=256, bias=True)\n      (1): GELU(approximate='none')\n      (2): Linear(in_features=256, out_features=256, bias=True)\n    )\n    (layers): ModuleList(\n      (0-1): 2 x DeepSetEncoderLayer(\n        (norm1): LayerNorm((256,), eps=1e-05, elementwise_affine=True, bias=True)\n        (norm2): LayerNorm((256,), eps=1e-05, elementwise_affine=True, bias=True)\n        (dropout1): Dropout(p=0.0, inplace=False)\n        (dropout2): Dropout(p=0.0, inplace=False)\n        (feedforward): MLP(\n          (0): Linear(in_features=256, out_features=512, bias=True)\n          (1): GELU(approximate='none')\n          (2): Linear(in_features=512, out_features=256, bias=True)\n        )\n        (interaction): DeepSetInteraction(\n          (global_norm): Identity()\n          (local_norm): Identity()\n          (message_encoder): MLP(\n            (0): Linear(in_features=256, out_features=320, bias=True)\n            (1): GELU(approximate='none')\n          )\n          (global_update): MLP(\n            (0): Linear(in_features=320, out_features=320, bias=True)\n            (1): GELU(approximate='none')\n          )\n          (message_projection): Linear(in_features=320, out_features=256, bias=False)\n          (local_encoder): Identity()\n        )\n      )\n    )\n    (norm): LayerNorm((256,), eps=1e-05, elementwise_affine=True, bias=True)\n  )\n  (critic): DeepSetCritic(\n    (popart_head): PopArtLinear()\n    (deepset): DeepSet(\n      (element_encoder): MLP(\n        (0): Linear(in_features=256, out_features=128, bias=True)\n        (1): GELU(approximate='none')\n      )\n      (set_decoder): Sequential(\n        (0): MLP(\n          (0): Linear(in_features=128, out_features=256, bias=True)\n          (1): GELU(approximate='none')\n          (2): Linear(in_features=256, out_features=128, bias=True)\n          (3): GELU(approximate='none')\n        )\n        (1): PopArtLinear()\n      )\n      (interactions): ModuleList(\n        (0-1): 2 x DeepSetInteraction(\n          (global_norm): LayerNorm((128,), eps=1e-05, elementwise_affine=True, bias=True)\n          (local_norm): LayerNorm((128,), eps=1e-05, elementwise_affine=True, bias=True)\n          (message_encoder): MLP(\n            (0): Linear(in_features=128, out_features=160, bias=True)\n            (1): GELU(approximate='none')\n          )\n          (global_update): MLP(\n            (0): Linear(in_features=160, out_features=160, bias=True)\n            (1): GELU(approximate='none')\n          )\n          (message_projection): Linear(in_features=160, out_features=128, bias=False)\n          (local_encoder): MLP(\n            (0): Linear(in_features=128, out_features=128, bias=True)\n            (1): GELU(approximate='none')\n            (2): Linear(in_features=128, out_features=128, bias=True)\n          )\n        )\n      )\n    )\n  )\n)",
+  "source_revision": {
+    "commit": "6e9ead449713fdc359f520bf7c2953175ffb8ae0",
+    "dirty": true,
+    "working_tree_sha256": "a532864795b37600d66628003731fc0277537cb20c18553b5bef3b255a7f01e3"
+  },
+  "timesteps": 0,
+  "training_configuration": {
+    "algorithm_kwargs": {
+      "learning_rate": 0.0003,
+      "n_epochs": 4,
+      "target_kl": 0.025
+    },
+    "compile_modules": false,
+    "continuous_action_dist": "sign_magnitude_beta",
+    "device": "cuda",
+    "env_kwargs": {
+      "compile_tensor_operations": false,
+      "settled_reset_buffer_size": 64
+    },
+    "episode_length": 800,
+    "model_scale": null,
+    "num_envs": 256,
+    "policy_kwargs": {},
+    "rollout_steps_per_env": 16,
+    "scenario_kwargs": {
+      "action_repeat": 5,
+      "actuator_strength": 0.2575,
+      "compile_reward_kernel": false,
+      "forward_reward_weight": 9.7087,
+      "require_cooperative_crossing": true,
+      "reset_settle_time": 0.0,
+      "reset_settle_timestep_scale": 1.0,
+      "street_width": 1.03,
+      "swarm": "<swarmbots.mjw_env.swarm.custom_urdf_swarm.URDFTetraSwarm object at 0x7f243113d7f0>",
+      "swarm_start_x": 0.0,
+      "swarm_start_y": 0.0,
+      "timestep": 0.001,
+      "wall_climb_reward_distance": 0.1236,
+      "wall_climb_reward_weight": 4.0,
+      "wall_distance": 0.12875,
+      "wall_height": 0.21115,
+      "wall_pass_thresholds": [
+        -0.0103,
+        0.0103,
+        0.0309,
+        0.0515
+      ],
+      "wall_success_threshold": 0.103,
+      "wall_thickness": 0.0206
+    },
+    "seed": 42,
+    "use_nop": false
+  },
+  "training_seed": 42,
+  "updates": 0
+}

@@ -1,0 +1,59 @@
+{
+  "sources_sha256": {
+    "bench": "a868c906a9c583423f273057dad345c16d48f42376cc7367db3cf656de1e800c",
+    "standard_shaft": "359365554f9a4f0cbabe86af6848c5aae698f7fdeceeaa696a77f9310c327fa1",
+    "drive_sleeve": "814556bbc28a2a7c34f325dd4769b3b05484f6c3b53ca741b85761b979baea8e",
+    "driven_gear": "b717657ee19db1cb9a2910f470561344a5e50eef545a4e25b257c80230f36532"
+  },
+  "geometry": {
+    "bench_solids": 105,
+    "original_shaft_volume_mm3": 173.2388940316473,
+    "new_shaft_volume_mm3": 634.3314608402465,
+    "extension_has_no_positive_intersections_for_any_pitch_angle": true,
+    "yaw_alignment_deg": 0.0,
+    "shaft_installation_pitch_deg": 0.0,
+    "shaft_installation_travel_mm": 12.0,
+    "shaft_installation_samples": 49,
+    "hardware_removed_for_shaft_swap": [
+      "drive_pin",
+      "gear_retaining_ring"
+    ],
+    "extension_axial_clearance_to_pin_center_mm": 1.125
+  },
+  "load_screen": {
+    "torque_nm": [
+      0.05,
+      0.26,
+      0.35
+    ],
+    "plain_4p98_mm_section_tau_mpa": [
+      2.0618263520933664,
+      10.721497030885505,
+      14.432784464653563
+    ],
+    "plain_6_mm_section_tau_mpa": [
+      1.17892550438441,
+      6.130412622798932,
+      8.25247853069087
+    ],
+    "cross_hole_diameter_mm": 1.52,
+    "passive_alignment_must_retain_original_axial_float": true
+  },
+  "part": {
+    "part": "pitch_dynamometer_shaft",
+    "operation": "fixture",
+    "frame": "leg_1_lower",
+    "step": "pitch_dynamometer_shaft.step",
+    "nominal_bbox_xyz_mm": [
+      6.0,
+      27.5,
+      6.0
+    ],
+    "step_sha256": "39b457a25338ed42d24a330e5ba0e4e47140f3c52e26f0af7f82be1d011b9f2e"
+  },
+  "coupling_journal_mm": {
+    "diameter": 6.0,
+    "start_y": 28.0,
+    "tip_y": 42.0
+  }
+}

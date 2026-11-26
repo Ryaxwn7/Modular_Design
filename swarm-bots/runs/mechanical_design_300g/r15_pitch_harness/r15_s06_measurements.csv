@@ -1,0 +1,10 @@
+case_id,load_a,yaw,actual_load_a,supply_v,plug_min_v,plug_max_v,ground_rise_v,r1_peak_a,r2_peak_a,r4_peak_a,r5_peak_a,capsule_max_c,ambient_c,duration_s,frames_sent,frames_received,checksum_errors,notes
+s06_stopped_030,0.3,stopped,,,,,,,,,,,,,,,,
+s06_forward_030,0.3,forward,,,,,,,,,,,,,,,,
+s06_reverse_030,0.3,reverse,,,,,,,,,,,,,,,,
+s06_stopped_090,0.9,stopped,,,,,,,,,,,,,,,,
+s06_forward_090,0.9,forward,,,,,,,,,,,,,,,,
+s06_reverse_090,0.9,reverse,,,,,,,,,,,,,,,,
+s06_stopped_150,1.5,stopped,,,,,,,,,,,,,,,,
+s06_forward_150,1.5,forward,,,,,,,,,,,,,,,,
+s06_reverse_150,1.5,reverse,,,,,,,,,,,,,,,,

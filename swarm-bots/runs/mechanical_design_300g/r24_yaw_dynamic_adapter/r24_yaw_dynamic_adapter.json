@@ -1,0 +1,144 @@
+{
+  "sources_sha256": {
+    "bench": "a868c906a9c583423f273057dad345c16d48f42376cc7367db3cf656de1e800c",
+    "tube": "1a10cd6614dfefb2fe5611572a9a8ec780eb0d16f9728f8028a5c8138849ab4e",
+    "foot": "71c1bd1d7d0a7cdad09d09f6352eeb082f496de534acbc9833d3ad263acf9228"
+  },
+  "fit": {
+    "bench_solids": 105,
+    "adapter_min_z_in_yaw_frame_mm": 65.3999989,
+    "other_solid_max_z_in_yaw_frame_mm": 57.850001000000006,
+    "other_solid": "bench_93",
+    "continuous_yaw_axial_clearance_mm_at_pitch_zero": 7.549997899999994,
+    "insertion_checks": {
+      "jaw_negative_x": {
+        "samples": 33,
+        "travel_mm": 16.0,
+        "outward_direction": [
+          -1.0,
+          0.0,
+          0.0
+        ]
+      },
+      "jaw_positive_x": {
+        "samples": 33,
+        "travel_mm": 16.0,
+        "outward_direction": [
+          1.0,
+          0.0,
+          0.0
+        ]
+      },
+      "coaxial_drive": {
+        "samples": 25,
+        "travel_mm": 12.0,
+        "outward_direction": [
+          0.0,
+          0.0,
+          1.0
+        ]
+      }
+    },
+    "pitch_error_example_deg": 0.05,
+    "coupling_tip_radial_motion_mm_at_example_error": 0.0641408418697835
+  },
+  "load_screen": {
+    "bench_tube_free_length_mm": 8.750000999999997,
+    "approximate_tube_torsional_constant_mm4": 26.214400000000015,
+    "load_steps": [
+      {
+        "torque_nm": 0.05,
+        "round_stub_max_shear_mpa": 1.17892550438441,
+        "tube_thin_wall_mean_shear_mpa": 3.051757812499999,
+        "tube_twist_deg_at_assumed_g_gpa": {
+          "3": 0.318742197694937,
+          "5": 0.1912453186169622,
+          "10": 0.0956226593084811
+        }
+      },
+      {
+        "torque_nm": 0.1,
+        "round_stub_max_shear_mpa": 2.35785100876882,
+        "tube_thin_wall_mean_shear_mpa": 6.103515624999998,
+        "tube_twist_deg_at_assumed_g_gpa": {
+          "3": 0.637484395389874,
+          "5": 0.3824906372339244,
+          "10": 0.1912453186169622
+        }
+      },
+      {
+        "torque_nm": 0.18,
+        "round_stub_max_shear_mpa": 4.244131815783876,
+        "tube_thin_wall_mean_shear_mpa": 10.986328124999998,
+        "tube_twist_deg_at_assumed_g_gpa": {
+          "3": 1.1474719117017733,
+          "5": 0.6884831470210638,
+          "10": 0.3442415735105319
+        }
+      },
+      {
+        "torque_nm": 0.26,
+        "round_stub_max_shear_mpa": 6.130412622798932,
+        "tube_thin_wall_mean_shear_mpa": 15.869140624999996,
+        "tube_twist_deg_at_assumed_g_gpa": {
+          "3": 1.6574594280136725,
+          "5": 0.9944756568082035,
+          "10": 0.49723782840410174
+        }
+      },
+      {
+        "torque_nm": 0.35,
+        "round_stub_max_shear_mpa": 8.25247853069087,
+        "tube_thin_wall_mean_shear_mpa": 21.362304687499996,
+        "tube_twist_deg_at_assumed_g_gpa": {
+          "3": 2.2311953838645593,
+          "5": 1.3387172303187356,
+          "10": 0.6693586151593678
+        }
+      }
+    ]
+  },
+  "coupling_journal_mm": {
+    "diameter": 6.0,
+    "start_z": 59.5,
+    "tip_z": 73.5
+  },
+  "parts": [
+    {
+      "part": "jaw_negative_x",
+      "operation": "fixture",
+      "frame": "leg_1_lower",
+      "step": "jaw_negative_x.step",
+      "nominal_bbox_xyz_mm": [
+        9.9000002,
+        23.629642601017977,
+        10.700000200000005
+      ],
+      "step_sha256": "a914bcfd7b55d6e00b007e84500d62e01da907d4dc387ec1612095c6dffc29e7"
+    },
+    {
+      "part": "jaw_positive_x",
+      "operation": "fixture",
+      "frame": "leg_1_lower",
+      "step": "jaw_positive_x.step",
+      "nominal_bbox_xyz_mm": [
+        13.90000020000134,
+        24.0000002,
+        10.700000200000005
+      ],
+      "step_sha256": "37fe4ceb0aefcc6dae4f243a59822351f837d2c19e90291750baa44cbdf97c05"
+    },
+    {
+      "part": "coaxial_drive",
+      "operation": "fixture",
+      "frame": "leg_1_lower",
+      "step": "coaxial_drive.step",
+      "nominal_bbox_xyz_mm": [
+        24.0,
+        24.0,
+        18.0
+      ],
+      "step_sha256": "c1edf7c514e7fe85839f0360b4c4972b72aa9289cc86ec6e454001a996785f2e"
+    }
+  ]
+}

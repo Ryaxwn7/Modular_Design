@@ -1,0 +1,108 @@
+{
+  "yaw": {
+    "coupler": {
+      "part_and_rating_reference": null,
+      "combined_radial_mm": null,
+      "combined_angular_deg": null,
+      "combined_axial_mm": null
+    },
+    "alignment": {
+      "center_offset_at_journal_root_mm": null,
+      "tilt_deg": null,
+      "journal_orbit_mm": null,
+      "inactive_axis_error_deg": null,
+      "axial_offset_mm": null
+    },
+    "axial_positions_before": {
+      "lower_stop_mm": null,
+      "neutral_mm": null,
+      "upper_stop_mm": null
+    },
+    "axial_positions_after": {
+      "lower_stop_mm": null,
+      "neutral_mm": null,
+      "upper_stop_mm": null
+    },
+    "position_difference_uncertainty_mm": null,
+    "gear_center_distance": [
+      {
+        "torque_nm": 0.0,
+        "distance_mm": null,
+        "uncertainty_mm": null
+      },
+      {
+        "torque_nm": 0.26,
+        "distance_mm": null,
+        "uncertainty_mm": null
+      },
+      {
+        "torque_nm": -0.26,
+        "distance_mm": null,
+        "uncertainty_mm": null
+      },
+      {
+        "torque_nm": 0.35,
+        "distance_mm": null,
+        "uncertainty_mm": null
+      },
+      {
+        "torque_nm": -0.35,
+        "distance_mm": null,
+        "uncertainty_mm": null
+      }
+    ]
+  },
+  "pitch": {
+    "coupler": {
+      "part_and_rating_reference": null,
+      "combined_radial_mm": null,
+      "combined_angular_deg": null,
+      "combined_axial_mm": null
+    },
+    "alignment": {
+      "center_offset_at_journal_root_mm": null,
+      "tilt_deg": null,
+      "journal_orbit_mm": null,
+      "inactive_axis_error_deg": null,
+      "axial_offset_mm": null
+    },
+    "axial_positions_before": {
+      "lower_stop_mm": null,
+      "neutral_mm": null,
+      "upper_stop_mm": null
+    },
+    "axial_positions_after": {
+      "lower_stop_mm": null,
+      "neutral_mm": null,
+      "upper_stop_mm": null
+    },
+    "position_difference_uncertainty_mm": null,
+    "gear_center_distance": [
+      {
+        "torque_nm": 0.0,
+        "distance_mm": null,
+        "uncertainty_mm": null
+      },
+      {
+        "torque_nm": 0.26,
+        "distance_mm": null,
+        "uncertainty_mm": null
+      },
+      {
+        "torque_nm": -0.26,
+        "distance_mm": null,
+        "uncertainty_mm": null
+      },
+      {
+        "torque_nm": 0.35,
+        "distance_mm": null,
+        "uncertainty_mm": null
+      },
+      {
+        "torque_nm": -0.35,
+        "distance_mm": null,
+        "uncertainty_mm": null
+      }
+    ]
+  }
+}

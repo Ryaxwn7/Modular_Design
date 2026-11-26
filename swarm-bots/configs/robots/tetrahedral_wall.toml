@@ -1,0 +1,93 @@
+benchmark = "SwarmBots-WallEasy-v0"
+
+[robot]
+type = "custom_urdf"
+urdf_path = "../../tetrahedral_4leg_continuous_yaw_pitch_120deg.urdf"
+length_scale = 0.103
+leg_diameter_m = 0.02
+mass_kg = 0.7
+motor_mass_fraction = 0.8
+
+[control]
+mode = "torque"
+actuator_strength = 0.2575
+
+[control.yaw]
+torque_limit = 0.2575
+velocity_limit = 5.0
+damping = 0.0033
+armature = 0.000106
+
+[control.pitch]
+torque_limit = 0.2575
+velocity_limit = 5.0
+damping = 0.0033
+armature = 0.000106
+
+[connector]
+distance_threshold = 0.00206
+connection_torquescale = 0.103
+
+[swarm]
+max_agents = 2
+initialization = "separate"
+spawn_spacing = 0.2472
+dock_spawn_gap = 0.000824
+random_yaw = false
+
+[swarm.locations]
+ground_clearance = 0.000103
+
+[swarm.pool_seeds]
+start = 10000
+count = 64
+
+[scenario]
+reset_settle_time = 0.0
+require_cooperative_crossing = true
+wall_climb_reward_weight = 4.0
+wall_climb_reward_distance = 0.1236
+street_width = 1.03
+wall_thickness = 0.0206
+wall_success_threshold = 0.103
+forward_reward_weight = 9.7087
+reset_settle_timestep_scale = 1.0
+compile_reward_kernel = false
+
+[task_scenarios."SwarmBots-WallEasy-v0"]
+wall_height = 0.21115
+wall_distance = 0.12875
+wall_pass_thresholds = [-0.0103, 0.0103, 0.0309, 0.0515]
+swarm_start_x = 0.0
+swarm_start_y = 0.0
+
+[task_scenarios."SwarmBots-POWallMedium-v0"]
+wall_height = 0.23175
+wall_distance = { low = 0.1236, high = 0.1854 }
+swarm_start_x = { low = -0.0309, high = 0.0309 }
+swarm_start_y = { low = -0.01236, high = 0.01236 }
+wall_pass_thresholds = [0.0206, 0.0515]
+forward_reward_weight = 19.4175
+
+[simulation]
+device = "cuda"
+num_envs = 256
+episode_length = 800
+timestep = 0.001
+action_repeat = 5
+
+[environment]
+compile_tensor_operations = false
+settled_reset_buffer_size = 64
+
+[training]
+algorithm = "mappo__deepset_critic"
+total_timesteps = 524288
+model_scale = "custom"
+rollout_steps_per_env = 16
+use_nop = false
+
+[training.algorithm_kwargs]
+learning_rate = 0.0003
+n_epochs = 4
+target_kl = 0.025

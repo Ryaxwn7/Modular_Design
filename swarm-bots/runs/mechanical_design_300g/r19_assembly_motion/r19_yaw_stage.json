@@ -1,0 +1,44 @@
+{
+  "yaw_deg": [
+    -45.0,
+    135.0,
+    -75.0,
+    165.0
+  ],
+  "margin_mm": 0.1,
+  "part_count": 394,
+  "urdf_sha256": "5818e46b08b7881e29219ec020ccb662e5dd8852d67f89e318c0e9242de2866e",
+  "stages": [
+    {
+      "stage": 0,
+      "from_deg": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "to_deg": [
+        -45.0,
+        0.0,
+        135.0,
+        0.0,
+        -75.0,
+        0.0,
+        165.0,
+        0.0
+      ],
+      "analysis_part_count": 446,
+      "motion_pairs": 70778,
+      "reused_pairs": 0,
+      "exact_boolean_calls": 0,
+      "full_turn_enclosures_evaluated": 3,
+      "witnesses": [],
+      "verified": true,
+      "clearance_lower_bound_mm": 0.10216039553846912
+    }
+  ]
+}

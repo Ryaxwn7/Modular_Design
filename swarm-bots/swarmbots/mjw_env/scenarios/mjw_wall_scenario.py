@@ -1,0 +1,252 @@
+from __future__ import annotations
+
+from dataclasses import dataclass
+from typing import Any, Iterable
+
+import mujoco
+import numpy as np
+from gymnasium import spaces
+from gymnasium.vector.utils import batch_space
+
+from swarmbots.mjw_env.scenarios.scenario_spaces import make_action_space, make_observation_space
+from swarmbots.mjw_env.scenarios.scenario_validation import finite_positive
+from swarmbots.mjw_env.parameter_distributions import FloatOrDistParams
+from swarmbots.mjw_env.scenarios.base_mjw_scenario import BaseMJWScenario, MJWRuntimeBindings, MJWRecordingCameraConfig
+from swarmbots.mjw_env.swarm.mjw_homogeneous_swarm import MJWHomogeneousSwarm
+from swarmbots.utils.mujoco_render_geoms import add_wall_y_reference_line_geoms
+
+
+@dataclass
+class MJWWallScenario(BaseMJWScenario):
+    swarm: MJWHomogeneousSwarm
+    timestep: float
+    action_repeat: int
+    actuator_strength: float
+    progress_reward_weight: float
+    forward_reward_weight: float
+    potential_reward_discount_factor: float
+    include_connectors_xpos_in_obs: bool
+    include_connectors_xquat_in_obs: bool
+    quat_rot6d_representation: bool
+    connection_dist_threshold: float
+    connection_angle_threshold: float
+    disconnect_potential_threshold: float
+    friction: float | Iterable[float] | None
+    reset_settle_time: float
+    reset_settle_timestep_scale: float
+    swarm_start_x: FloatOrDistParams
+    swarm_start_y: FloatOrDistParams
+    wall_height: float
+    wall_distance: FloatOrDistParams
+    street_width: float
+    wall_pass_reward_weight: float
+    wall_pass_thresholds: list[float]
+    wall_success_threshold: float
+    wall_thickness: float = 0.2
+    continuous_connector_actions: bool = True
+    wall_pass_reward_skew: float = 0.0
+    wall_success_reward: float = 0.0
+    wall_climb_reward_weight: float = 0.0
+    wall_climb_reward_distance: float = 0.45
+    forward_reward_wall_boost_factor: float = 1.0
+    forward_reward_wall_boost_distance: float | None = None
+    forward_reward_wall_boost_height_margin: float | None = None
+    seed: int | None = None
+    compile_reward_kernel: bool = False
+    reward_kernel_compile_mode: str = "default"
+    randomize_initial_swarm_z_rotation: bool = False
+    require_cooperative_crossing: bool = False
+    cooperative_dock_reward: float = 1.0
+
+    def __post_init__(self) -> None:
+        self.reset_settle_timestep_scale = finite_positive(
+            self.reset_settle_timestep_scale, name="reset_settle_timestep_scale",
+        )
+        if self.include_connectors_xquat_in_obs:
+            raise ValueError("MJWWallScenario currently does not support connector quats in observations")
+        if self.timestep <= 0.0:
+            raise ValueError(f"Expected timestep > 0, got {self.timestep}")
+        if self.action_repeat <= 0:
+            raise ValueError(f"Expected action_repeat > 0, got {self.action_repeat}")
+        self.potential_reward_discount_factor = float(self.potential_reward_discount_factor)
+        self.forward_reward_wall_boost_factor = float(self.forward_reward_wall_boost_factor)
+        if self.forward_reward_wall_boost_factor < 1.0:
+            raise ValueError(
+                f"Expected forward_reward_wall_boost_factor >= 1.0, got {self.forward_reward_wall_boost_factor}"
+            )
+        if self.forward_reward_wall_boost_distance is not None:
+            self.forward_reward_wall_boost_distance = float(self.forward_reward_wall_boost_distance)
+            if self.forward_reward_wall_boost_distance <= 0.0:
+                raise ValueError(
+                    f"Expected forward_reward_wall_boost_distance > 0, got {self.forward_reward_wall_boost_distance}"
+                )
+        if self.forward_reward_wall_boost_height_margin is not None:
+            self.forward_reward_wall_boost_height_margin = float(self.forward_reward_wall_boost_height_margin)
+            if self.forward_reward_wall_boost_height_margin < 0.0:
+                raise ValueError(
+                    "Expected forward_reward_wall_boost_height_margin >= 0, "
+                    f"got {self.forward_reward_wall_boost_height_margin}"
+                )
+        self.wall_height = float(self.wall_height)
+        self.wall_thickness = finite_positive(self.wall_thickness, name="wall_thickness")
+        if self.require_cooperative_crossing:
+            counts = self.swarm.unit_start_locations.num_unit_probs
+            if self.swarm.num_units < 2 or (counts is not None and counts.get(1, 0.0) > 0.0):
+                raise ValueError("Cooperative wall crossing requires at least two active robots")
+            if self.wall_height <= 2 * self.swarm.max_unit_extent:
+                raise ValueError("Cooperative wall height must exceed the robot's full extended span")
+        self.wall_climb_reward_weight = float(self.wall_climb_reward_weight)
+        self.wall_climb_reward_distance = float(self.wall_climb_reward_distance)
+        self.wall_success_threshold = float(self.wall_success_threshold)
+        self.wall_success_reward = float(self.wall_success_reward)
+        if self.wall_climb_reward_distance <= 0.0:
+            raise ValueError(f"Expected wall_climb_reward_distance > 0, got {self.wall_climb_reward_distance}")
+        if self.wall_success_threshold <= 0.0:
+            raise ValueError(f"Expected wall_success_threshold > 0, got {self.wall_success_threshold}")
+        self.street_width = float(self.street_width)
+        self.side_wall_x = self.street_width / 2.0
+        self.total_thresholds = len(self.wall_pass_thresholds)
+        self.inactive_area_location = (self.street_width * 2.0, 0.0, 0.1)
+
+    def get_settings(self) -> dict[str, Any]:
+        cooperative_settings = {
+            "require_cooperative_crossing": True,
+            "cooperative_dock_reward": self.cooperative_dock_reward,
+        } if self.require_cooperative_crossing else {}
+        return {
+            **cooperative_settings,
+            "swarm": self.swarm.get_settings(),
+            "timestep": self.timestep,
+            "action_repeat": self.action_repeat,
+            "actuator_strength": self.actuator_strength,
+            "reward_weights": {
+                "progress_reward_weight": self.progress_reward_weight,
+            },
+            "potential_reward_discount_factor": self.potential_reward_discount_factor,
+            "include_connectors_xpos_in_obs": self.include_connectors_xpos_in_obs,
+            "include_connectors_xquat_in_obs": self.include_connectors_xquat_in_obs,
+            "quat_rot6d_representation": self.quat_rot6d_representation,
+            "connection_dist_threshold": self.connection_dist_threshold,
+            "connection_angle_threshold": self.connection_angle_threshold,
+            "disconnect_potential_threshold": self.disconnect_potential_threshold,
+            "continuous_connector_actions": self.continuous_connector_actions,
+            "swarm_start_x": self.swarm_start_x,
+            "swarm_start_y": self.swarm_start_y,
+            "randomize_initial_swarm_z_rotation": self.randomize_initial_swarm_z_rotation,
+            "friction": self.friction,
+            "seed": self.seed,
+            "reset_settle_time": self.reset_settle_time,
+            "reset_settle_timestep_scale": self.reset_settle_timestep_scale,
+            "wall_height": self.wall_height,
+            "wall_thickness": self.wall_thickness,
+            "wall_distance": self.wall_distance,
+            "street_width": self.street_width,
+            "forward_reward_weight": self.forward_reward_weight,
+            "forward_reward_wall_boost_factor": self.forward_reward_wall_boost_factor,
+            "forward_reward_wall_boost_distance": self.forward_reward_wall_boost_distance,
+            "forward_reward_wall_boost_height_margin": self.forward_reward_wall_boost_height_margin,
+            "wall_pass_reward_weight": self.wall_pass_reward_weight,
+            "wall_pass_reward_skew": self.wall_pass_reward_skew,
+            "wall_pass_thresholds": list(self.wall_pass_thresholds),
+            "wall_success_threshold": self.wall_success_threshold,
+            "wall_success_reward": self.wall_success_reward,
+            "wall_climb_reward_weight": self.wall_climb_reward_weight,
+            "wall_climb_reward_distance": self.wall_climb_reward_distance,
+            "compile_reward_kernel": self.compile_reward_kernel,
+            "reward_kernel_compile_mode": self.reward_kernel_compile_mode,
+        }
+
+    def get_default_recording_camera_config(self) -> MJWRecordingCameraConfig | None:
+        scene_scale = self.street_width / 10.0
+        wall_distance = self.wall_distance if isinstance(self.wall_distance, (int, float)) else scene_scale
+        lookat_y = max(0.75 * scene_scale, float(wall_distance) * 0.9)
+        lookat_z = max(0.35 * scene_scale, self.wall_height * 0.85)
+        street_distance = min(8.0 * scene_scale, self.street_width * 0.45 + self.swarm.max_unit_extent * 1.5)
+        distance = max(3.0 * scene_scale, 3.5 * self.wall_height, street_distance)
+        return MJWRecordingCameraConfig(
+            lookat=(0.0, lookat_y, lookat_z),
+            distance=distance,
+            azimuth=180.0,
+            elevation=-35.0,
+        )
+
+    def build_model(self) -> mujoco.MjModel:
+        spec = mujoco.MjSpec()
+        spec.compiler.degree = 0
+        worldbody = spec.worldbody
+
+        worldbody.add_geom(
+            name="WallFloor",
+            type=mujoco.mjtGeom.mjGEOM_PLANE,
+            size=[100, 100, 0.1],
+            rgba=[0.2, 0.3, 0.4, 1],
+            pos=[0, 0, 0],
+        )
+        worldbody.add_light(pos=[0, 0, 100], dir=[0, 0, -1])
+        worldbody.add_light(pos=[0, 100, 100], dir=[-1, -1, -1])
+        worldbody.add_geom(
+            type=mujoco.mjtGeom.mjGEOM_BOX,
+            size=[0.1, 100, 5],
+            rgba=[0.3, 0.4, 0.5, 0.1],
+            pos=[self.side_wall_x, 0, 0],
+        )
+        worldbody.add_geom(
+            type=mujoco.mjtGeom.mjGEOM_BOX,
+            size=[0.1, 100, 5],
+            rgba=[0.3, 0.4, 0.5, 0.1],
+            pos=[-self.side_wall_x, 0, 0],
+        )
+
+        swarm_site = worldbody.add_site(pos=[0, 0, 0], name="swarm_site")
+        spec.attach(self.swarm.create_swarm_spec(seed=self.seed), "", site=swarm_site)
+
+        wall_body = worldbody.add_body(name="Wall", mocap=True, pos=[0, 0, 0])
+        wall_body.add_geom(
+            type=mujoco.mjtGeom.mjGEOM_BOX,
+            size=[self.side_wall_x, self.wall_thickness / 2, self.wall_height],
+            rgba=[0.5, 0.5, 0.6, 1],
+        )
+
+        model = spec.compile()
+        model.opt.timestep = float(self.timestep)
+        # The long side walls dominate model.stat.extent even for compact viewing distances.
+        model.vis.map.znear *= min(1.0, self.street_width / 10.0)
+        if self.friction is not None:
+            if isinstance(self.friction, (int, float)):
+                friction = np.asarray([float(self.friction), 0.005, 0.0001], dtype=float)
+            else:
+                friction = np.asarray(tuple(float(v) for v in self.friction), dtype=float)
+            model.geom_friction[:] = friction
+        return model
+
+    def get_single_observation_space(self) -> spaces.Dict:
+        return make_observation_space(
+            self,
+            hidden_local_vars_dim=self.total_thresholds,
+            hidden_global_vars_dim=1,
+        )
+
+    def get_single_action_space(self) -> spaces.Dict:
+        return make_action_space(self)
+
+    def get_batched_observation_space(self, num_envs: int) -> spaces.Dict:
+        return batch_space(self.get_single_observation_space(), n=num_envs)
+
+    def get_batched_action_space(self, num_envs: int) -> spaces.Dict:
+        return batch_space(self.get_single_action_space(), n=num_envs)
+
+    def build_runtime_metadata(self, *, host_model: mujoco.MjModel) -> None:
+        _ = host_model
+        return None
+
+    def add_render_geoms(self, scene: mujoco.MjvScene) -> None:
+        add_wall_y_reference_line_geoms(scene, wall_distance=self.wall_distance)
+
+    def create_runtime(self, *, bindings: MJWRuntimeBindings, runtime_metadata: Any) -> Any:
+        from swarmbots.mjw_env.scenarios.mjw_wall_runtime import WallMJWScenarioRuntime
+
+        return WallMJWScenarioRuntime(
+            scenario=self,
+            bindings=bindings,
+            runtime_metadata=runtime_metadata,
+        )

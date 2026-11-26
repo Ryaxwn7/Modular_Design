@@ -1,0 +1,223 @@
+{
+  "r7_report_sha256": "b6ca820e86ab08b25f5a806a8f3f56a7e57f36750cd183a16ed26de4d82b3265",
+  "neutral_support_plane_offsets_mm": [
+    33.303333344546516,
+    33.303333344546516,
+    33.3033333189993,
+    33.30333328158893
+  ],
+  "support_reserve_mm": 1.0,
+  "obb_separation_screen_mm": 0.5,
+  "outer_screen_limit_mm": 78.0,
+  "primary_pose_sweep_per_leg": 3528,
+  "packages": [
+    {
+      "name": "betafpv_2s_300_body",
+      "dimensions_mm": [
+        45.0,
+        17.0,
+        12.0
+      ],
+      "required_positions": 1,
+      "generated_poses": 120960,
+      "inside_radius": 98448,
+      "preserves_all_neutral_support_planes": {
+        "candidate_poses": 26534,
+        "stationary_positive": 0,
+        "static_poses_checked_in_motion_by_ascending_radius": 0,
+        "coarse_positive_checked": 0,
+        "fine_positive_checked": 0,
+        "selected_positions": []
+      },
+      "all_poses_in_radial_limit": {
+        "candidate_poses": 98448,
+        "stationary_positive": 29350,
+        "static_poses_checked_in_motion_by_ascending_radius": 29350,
+        "coarse_positive_checked": 0,
+        "fine_positive_checked": 0,
+        "selected_positions": []
+      }
+    },
+    {
+      "name": "betafpv_protected_with_plug_reservation",
+      "dimensions_mm": [
+        61.0,
+        19.0,
+        14.0
+      ],
+      "required_positions": 1,
+      "generated_poses": 120960,
+      "inside_radius": 91280,
+      "preserves_all_neutral_support_planes": {
+        "candidate_poses": 10596,
+        "stationary_positive": 0,
+        "static_poses_checked_in_motion_by_ascending_radius": 0,
+        "coarse_positive_checked": 0,
+        "fine_positive_checked": 0,
+        "selected_positions": []
+      },
+      "all_poses_in_radial_limit": {
+        "candidate_poses": 91280,
+        "stationary_positive": 19894,
+        "static_poses_checked_in_motion_by_ascending_radius": 19894,
+        "coarse_positive_checked": 0,
+        "fine_positive_checked": 0,
+        "selected_positions": []
+      }
+    },
+    {
+      "name": "compact_geometry_target_only",
+      "dimensions_mm": [
+        29.0,
+        16.0,
+        11.0
+      ],
+      "required_positions": 1,
+      "generated_poses": 120960,
+      "inside_radius": 103656,
+      "preserves_all_neutral_support_planes": {
+        "candidate_poses": 40372,
+        "stationary_positive": 16,
+        "static_poses_checked_in_motion_by_ascending_radius": 16,
+        "coarse_positive_checked": 0,
+        "fine_positive_checked": 0,
+        "selected_positions": []
+      },
+      "all_poses_in_radial_limit": {
+        "candidate_poses": 103656,
+        "stationary_positive": 35948,
+        "static_poses_checked_in_motion_by_ascending_radius": 35948,
+        "coarse_positive_checked": 120,
+        "fine_positive_checked": 80,
+        "selected_positions": [
+          {
+            "center_mm": [
+              -3.419598830873692e-15,
+              0.0,
+              -68.0
+            ],
+            "axes": [
+              [
+                -1.0,
+                0.0,
+                -5.0288218101083703e-17
+              ],
+              [
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                5.0288218101083703e-17,
+                0.0,
+                -1.0
+              ]
+            ],
+            "radial_extent_mm": 75.34255105848221,
+            "minimum_tripod_plane_margin_mm": -40.19666671841107,
+            "fixed_separation_lower_bound_mm": 26.470381186222504,
+            "sampled_sweep_separation_lower_bound_mm": 0.9331789749295876,
+            "search_direction_index": 3
+          }
+        ]
+      }
+    },
+    {
+      "name": "paired_cell_targets_23x15x7",
+      "dimensions_mm": [
+        23.0,
+        15.0,
+        7.0
+      ],
+      "required_positions": 2,
+      "generated_poses": 120960,
+      "inside_radius": 106680,
+      "preserves_all_neutral_support_planes": {
+        "candidate_poses": 48102,
+        "stationary_positive": 487,
+        "static_poses_checked_in_motion_by_ascending_radius": 487,
+        "coarse_positive_checked": 0,
+        "fine_positive_checked": 0,
+        "selected_positions": []
+      }
+    },
+    {
+      "name": "paired_cell_targets_16x12x5",
+      "dimensions_mm": [
+        16.0,
+        12.0,
+        5.0
+      ],
+      "required_positions": 2,
+      "generated_poses": 120960,
+      "inside_radius": 110040,
+      "preserves_all_neutral_support_planes": {
+        "candidate_poses": 56510,
+        "stationary_positive": 3170,
+        "static_poses_checked_in_motion_by_ascending_radius": 94,
+        "coarse_positive_checked": 17,
+        "fine_positive_checked": 17,
+        "selected_positions": [
+          {
+            "center_mm": [
+              -8.000000000000002,
+              0.0,
+              -28.0
+            ],
+            "axes": [
+              [
+                -6.123233995736766e-17,
+                1.0,
+                -5.0288218101083703e-17
+              ],
+              [
+                1.0,
+                6.123233995736766e-17,
+                0.0
+              ],
+              [
+                3.0792652666158072e-33,
+                -5.0288218101083703e-17,
+                -1.0
+              ]
+            ],
+            "radial_extent_mm": 34.5,
+            "minimum_tripod_plane_margin_mm": 2.8033332815889267,
+            "fixed_separation_lower_bound_mm": 1.0927558545033964,
+            "sampled_sweep_separation_lower_bound_mm": 1.7446313338203034,
+            "search_direction_index": 3
+          },
+          {
+            "center_mm": [
+              11.4309521421599,
+              -19.798989881515272,
+              -16.16580752066862
+            ],
+            "axes": [
+              [
+                0.0,
+                0.408248290791425,
+                -0.9128709290287869
+              ],
+              [
+                0.6324555314841245,
+                -0.7071067814826882,
+                -0.31622776645375017
+              ],
+              [
+                -0.7745966696901903,
+                -0.5773502685953078,
+                -0.2581988897299761
+              ]
+            ],
+            "radial_extent_mm": 35.017852589786266,
+            "minimum_tripod_plane_margin_mm": 6.831153567502,
+            "fixed_separation_lower_bound_mm": 1.2297242696109234,
+            "sampled_sweep_separation_lower_bound_mm": 1.2537884440418063,
+            "search_direction_index": 8
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,500 @@
+{
+  "r13_leads_mm": [
+    80,
+    60
+  ],
+  "pigtail_length_mm": 60.0,
+  "wire_only_by_temperature_c": {
+    "20": {
+      "balanced": [
+        {
+          "load_a": 0.3,
+          "vp_ring_a": [
+            0.15,
+            0.15
+          ],
+          "gnd_ring_a": [
+            0.15,
+            0.15
+          ],
+          "max_ring_a": 0.15,
+          "within_ring_rating": true,
+          "loop_drop_v": 0.030264,
+          "plug_voltage_v": 7.3697360000000005,
+          "plug_ground_rise_v": 0.015132
+        },
+        {
+          "load_a": 0.9,
+          "vp_ring_a": [
+            0.45,
+            0.45
+          ],
+          "gnd_ring_a": [
+            0.45,
+            0.45
+          ],
+          "max_ring_a": 0.45,
+          "within_ring_rating": true,
+          "loop_drop_v": 0.09079200000000001,
+          "plug_voltage_v": 7.309208,
+          "plug_ground_rise_v": 0.045396000000000006
+        },
+        {
+          "load_a": 1.5,
+          "vp_ring_a": [
+            0.75,
+            0.75
+          ],
+          "gnd_ring_a": [
+            0.75,
+            0.75
+          ],
+          "max_ring_a": 0.75,
+          "within_ring_rating": true,
+          "loop_drop_v": 0.15132,
+          "plug_voltage_v": 7.24868,
+          "plug_ground_rise_v": 0.07566
+        },
+        {
+          "load_a": 2.0,
+          "vp_ring_a": [
+            1.0,
+            1.0
+          ],
+          "gnd_ring_a": [
+            1.0,
+            1.0
+          ],
+          "max_ring_a": 1.0,
+          "within_ring_rating": true,
+          "loop_drop_v": 0.20176000000000002,
+          "plug_voltage_v": 7.19824,
+          "plug_ground_rise_v": 0.10088000000000001
+        }
+      ],
+      "mismatched": [
+        {
+          "load_a": 0.9,
+          "vp_ring_a": [
+            0.54,
+            0.3600000000000001
+          ],
+          "gnd_ring_a": [
+            0.54,
+            0.3600000000000001
+          ],
+          "max_ring_a": 0.54,
+          "within_ring_rating": true,
+          "loop_drop_v": 0.08808048000000002,
+          "plug_voltage_v": 7.31191952,
+          "plug_ground_rise_v": 0.04404024000000001
+        },
+        {
+          "load_a": 1.5,
+          "vp_ring_a": [
+            0.9,
+            0.6000000000000001
+          ],
+          "gnd_ring_a": [
+            0.9,
+            0.6000000000000001
+          ],
+          "max_ring_a": 0.9,
+          "within_ring_rating": true,
+          "loop_drop_v": 0.1468008,
+          "plug_voltage_v": 7.2531992,
+          "plug_ground_rise_v": 0.0734004
+        },
+        {
+          "load_a": 2.0,
+          "vp_ring_a": [
+            1.2,
+            0.8000000000000002
+          ],
+          "gnd_ring_a": [
+            1.2,
+            0.8000000000000002
+          ],
+          "max_ring_a": 1.2,
+          "within_ring_rating": false,
+          "loop_drop_v": 0.19573440000000003,
+          "plug_voltage_v": 7.2042656,
+          "plug_ground_rise_v": 0.09786720000000002
+        }
+      ],
+      "single_positive_open": [
+        {
+          "load_a": 0.9,
+          "vp_ring_a": [
+            0.0,
+            0.9
+          ],
+          "gnd_ring_a": [
+            0.45,
+            0.45
+          ],
+          "max_ring_a": 0.9,
+          "within_ring_rating": true,
+          "loop_drop_v": 0.12468600000000002,
+          "plug_voltage_v": 7.275314000000001,
+          "plug_ground_rise_v": 0.045396000000000006
+        },
+        {
+          "load_a": 1.5,
+          "vp_ring_a": [
+            0.0,
+            1.5
+          ],
+          "gnd_ring_a": [
+            0.75,
+            0.75
+          ],
+          "max_ring_a": 1.5,
+          "within_ring_rating": false,
+          "loop_drop_v": 0.20781000000000005,
+          "plug_voltage_v": 7.19219,
+          "plug_ground_rise_v": 0.07566
+        }
+      ],
+      "s08_mismatched": [
+        {
+          "load_a": 1.5,
+          "vp_ring_a": [
+            0.6428571428571428,
+            0.4285714285714286,
+            0.4285714285714286
+          ],
+          "gnd_ring_a": [
+            0.6428571428571428,
+            0.4285714285714286,
+            0.4285714285714286
+          ],
+          "max_ring_a": 0.6428571428571428,
+          "within_ring_rating": true,
+          "loop_drop_v": 0.11581200000000001,
+          "plug_voltage_v": 7.284188,
+          "plug_ground_rise_v": 0.057906000000000006
+        },
+        {
+          "load_a": 2.0,
+          "vp_ring_a": [
+            0.8571428571428571,
+            0.5714285714285715,
+            0.5714285714285715
+          ],
+          "gnd_ring_a": [
+            0.8571428571428571,
+            0.5714285714285715,
+            0.5714285714285715
+          ],
+          "max_ring_a": 0.8571428571428571,
+          "within_ring_rating": true,
+          "loop_drop_v": 0.15441600000000003,
+          "plug_voltage_v": 7.245584,
+          "plug_ground_rise_v": 0.07720800000000001
+        }
+      ],
+      "s08_positive_open_and_mismatched": {
+        "load_a": 2.0,
+        "vp_ring_a": [
+          1.2,
+          0.8000000000000002,
+          0.0
+        ],
+        "gnd_ring_a": [
+          0.8571428571428571,
+          0.5714285714285715,
+          0.5714285714285715
+        ],
+        "max_ring_a": 1.2,
+        "within_ring_rating": false,
+        "loop_drop_v": 0.17507520000000004,
+        "plug_voltage_v": 7.2249248,
+        "plug_ground_rise_v": 0.07720800000000001
+      }
+    },
+    "60": {
+      "balanced": [
+        {
+          "load_a": 0.3,
+          "vp_ring_a": [
+            0.15,
+            0.15
+          ],
+          "gnd_ring_a": [
+            0.15,
+            0.15
+          ],
+          "max_ring_a": 0.15,
+          "within_ring_rating": true,
+          "loop_drop_v": 0.0350215008,
+          "plug_voltage_v": 7.3649784992,
+          "plug_ground_rise_v": 0.0175107504
+        },
+        {
+          "load_a": 0.9,
+          "vp_ring_a": [
+            0.45,
+            0.45
+          ],
+          "gnd_ring_a": [
+            0.45,
+            0.45
+          ],
+          "max_ring_a": 0.45,
+          "within_ring_rating": true,
+          "loop_drop_v": 0.10506450240000001,
+          "plug_voltage_v": 7.2949354976,
+          "plug_ground_rise_v": 0.052532251200000005
+        },
+        {
+          "load_a": 1.5,
+          "vp_ring_a": [
+            0.75,
+            0.75
+          ],
+          "gnd_ring_a": [
+            0.75,
+            0.75
+          ],
+          "max_ring_a": 0.75,
+          "within_ring_rating": true,
+          "loop_drop_v": 0.175107504,
+          "plug_voltage_v": 7.224892496000001,
+          "plug_ground_rise_v": 0.087553752
+        },
+        {
+          "load_a": 2.0,
+          "vp_ring_a": [
+            1.0,
+            1.0
+          ],
+          "gnd_ring_a": [
+            1.0,
+            1.0
+          ],
+          "max_ring_a": 1.0,
+          "within_ring_rating": true,
+          "loop_drop_v": 0.23347667200000002,
+          "plug_voltage_v": 7.166523328,
+          "plug_ground_rise_v": 0.11673833600000001
+        }
+      ],
+      "mismatched": [
+        {
+          "load_a": 0.9,
+          "vp_ring_a": [
+            0.5399999999999999,
+            0.36
+          ],
+          "gnd_ring_a": [
+            0.5399999999999999,
+            0.36
+          ],
+          "max_ring_a": 0.5399999999999999,
+          "within_ring_rating": true,
+          "loop_drop_v": 0.10192673145600001,
+          "plug_voltage_v": 7.298073268544,
+          "plug_ground_rise_v": 0.050963365728000004
+        },
+        {
+          "load_a": 1.5,
+          "vp_ring_a": [
+            0.9,
+            0.6
+          ],
+          "gnd_ring_a": [
+            0.9,
+            0.6
+          ],
+          "max_ring_a": 0.9,
+          "within_ring_rating": true,
+          "loop_drop_v": 0.16987788576,
+          "plug_voltage_v": 7.23012211424,
+          "plug_ground_rise_v": 0.08493894288
+        },
+        {
+          "load_a": 2.0,
+          "vp_ring_a": [
+            1.1999999999999997,
+            0.7999999999999999
+          ],
+          "gnd_ring_a": [
+            1.1999999999999997,
+            0.7999999999999999
+          ],
+          "max_ring_a": 1.1999999999999997,
+          "within_ring_rating": false,
+          "loop_drop_v": 0.22650384768,
+          "plug_voltage_v": 7.17349615232,
+          "plug_ground_rise_v": 0.11325192384
+        }
+      ],
+      "single_positive_open": [
+        {
+          "load_a": 0.9,
+          "vp_ring_a": [
+            0.0,
+            0.9
+          ],
+          "gnd_ring_a": [
+            0.45,
+            0.45
+          ],
+          "max_ring_a": 0.9,
+          "within_ring_rating": true,
+          "loop_drop_v": 0.1442866392,
+          "plug_voltage_v": 7.255713360800001,
+          "plug_ground_rise_v": 0.052532251200000005
+        },
+        {
+          "load_a": 1.5,
+          "vp_ring_a": [
+            0.0,
+            1.5
+          ],
+          "gnd_ring_a": [
+            0.75,
+            0.75
+          ],
+          "max_ring_a": 1.5,
+          "within_ring_rating": false,
+          "loop_drop_v": 0.240477732,
+          "plug_voltage_v": 7.159522268,
+          "plug_ground_rise_v": 0.087553752
+        }
+      ],
+      "s08_mismatched": [
+        {
+          "load_a": 1.5,
+          "vp_ring_a": [
+            0.6428571428571429,
+            0.4285714285714286,
+            0.4285714285714286
+          ],
+          "gnd_ring_a": [
+            0.6428571428571429,
+            0.4285714285714286,
+            0.4285714285714286
+          ],
+          "max_ring_a": 0.6428571428571429,
+          "within_ring_rating": true,
+          "loop_drop_v": 0.13401764640000002,
+          "plug_voltage_v": 7.2659823536,
+          "plug_ground_rise_v": 0.06700882320000001
+        },
+        {
+          "load_a": 2.0,
+          "vp_ring_a": [
+            0.8571428571428572,
+            0.5714285714285715,
+            0.5714285714285715
+          ],
+          "gnd_ring_a": [
+            0.8571428571428572,
+            0.5714285714285715,
+            0.5714285714285715
+          ],
+          "max_ring_a": 0.8571428571428572,
+          "within_ring_rating": true,
+          "loop_drop_v": 0.17869019520000004,
+          "plug_voltage_v": 7.221309804800001,
+          "plug_ground_rise_v": 0.08934509760000002
+        }
+      ],
+      "s08_positive_open_and_mismatched": {
+        "load_a": 2.0,
+        "vp_ring_a": [
+          1.1999999999999997,
+          0.7999999999999999,
+          0.0
+        ],
+        "gnd_ring_a": [
+          0.8571428571428572,
+          0.5714285714285715,
+          0.5714285714285715
+        ],
+        "max_ring_a": 1.1999999999999997,
+        "within_ring_rating": false,
+        "loop_drop_v": 0.20259702144000002,
+        "plug_voltage_v": 7.19740297856,
+        "plug_ground_rise_v": 0.08934509760000002
+      }
+    }
+  },
+  "s06_ring_assignment": [
+    [
+      1,
+      "black",
+      "GND"
+    ],
+    [
+      2,
+      "red",
+      "VP"
+    ],
+    [
+      3,
+      "yellow",
+      "DATA"
+    ],
+    [
+      4,
+      "green",
+      "GND"
+    ],
+    [
+      5,
+      "blue",
+      "VP"
+    ],
+    [
+      6,
+      "white",
+      "NC"
+    ]
+  ],
+  "s08_ring_assignment": [
+    [
+      1,
+      "black",
+      "GND"
+    ],
+    [
+      2,
+      "red",
+      "VP"
+    ],
+    [
+      3,
+      "yellow",
+      "DATA"
+    ],
+    [
+      4,
+      "green",
+      "GND"
+    ],
+    [
+      5,
+      "blue",
+      "VP"
+    ],
+    [
+      6,
+      "white",
+      "NC"
+    ],
+    [
+      7,
+      "orange",
+      "VP"
+    ],
+    [
+      8,
+      "purple",
+      "GND"
+    ]
+  ],
+  "physical_measurements": "pending"
+}

@@ -1,0 +1,514 @@
+{
+  "yaw_deg": [
+    -45.0,
+    135.0,
+    -75.0,
+    165.0
+  ],
+  "margin_mm": 0.1,
+  "part_count": 394,
+  "urdf_sha256": "5818e46b08b7881e29219ec020ccb662e5dd8852d67f89e318c0e9242de2866e",
+  "source_reports_sha256": {
+    "r19_yaw_stage.json": "cb93aaa859c5380e3b3453581c80b4bb05c629922d84b472177a7e30e19f21cb",
+    "r19_pitch_strokes.json": "e7d85591f6da53ae71d97163d2967a080e10a3efabf98a7deffda6dae757ed5f"
+  },
+  "stages": [
+    {
+      "stage": 0,
+      "from_deg": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "to_deg": [
+        -45.0,
+        0.0,
+        135.0,
+        0.0,
+        -75.0,
+        0.0,
+        165.0,
+        0.0
+      ],
+      "analysis_part_count": 446,
+      "motion_pairs": 70778,
+      "reused_pairs": 0,
+      "exact_boolean_calls": 0,
+      "full_turn_enclosures_evaluated": 3,
+      "witnesses": [],
+      "verified": true,
+      "clearance_lower_bound_mm": 0.10216039553846912
+    },
+    {
+      "stage": 1,
+      "from_deg": [
+        -45.0,
+        0.0,
+        135.0,
+        0.0,
+        -75.0,
+        0.0,
+        165.0,
+        0.0
+      ],
+      "to_deg": [
+        -45.0,
+        -119.99999999999997,
+        135.0,
+        -119.99999999999997,
+        -75.0,
+        -119.99999999999997,
+        165.0,
+        -119.99999999999997
+      ],
+      "motion_pairs": 11230,
+      "reused_pairs": 0,
+      "exact_boolean_calls": 0,
+      "witnesses": [],
+      "verified": true,
+      "clearance_lower_bound_mm": 0.10078995270059465
+    },
+    {
+      "stage": 2,
+      "from_deg": [
+        -45.0,
+        0.0,
+        135.0,
+        0.0,
+        -75.0,
+        0.0,
+        165.0,
+        0.0
+      ],
+      "to_deg": [
+        -45.0,
+        -119.99999999999997,
+        135.0,
+        -119.99999999999997,
+        -75.0,
+        -119.99999999999997,
+        165.0,
+        119.99999999999997
+      ],
+      "motion_pairs": 11230,
+      "reused_pairs": 8270,
+      "exact_boolean_calls": 0,
+      "witnesses": [],
+      "verified": true,
+      "clearance_lower_bound_mm": 0.10078995270059465
+    },
+    {
+      "stage": 3,
+      "from_deg": [
+        -45.0,
+        0.0,
+        135.0,
+        0.0,
+        -75.0,
+        0.0,
+        165.0,
+        0.0
+      ],
+      "to_deg": [
+        -45.0,
+        -119.99999999999997,
+        135.0,
+        -119.99999999999997,
+        -75.0,
+        119.99999999999997,
+        165.0,
+        -119.99999999999997
+      ],
+      "motion_pairs": 11230,
+      "reused_pairs": 8270,
+      "exact_boolean_calls": 0,
+      "witnesses": [],
+      "verified": true,
+      "clearance_lower_bound_mm": 0.10078995270059465
+    },
+    {
+      "stage": 4,
+      "from_deg": [
+        -45.0,
+        0.0,
+        135.0,
+        0.0,
+        -75.0,
+        0.0,
+        165.0,
+        0.0
+      ],
+      "to_deg": [
+        -45.0,
+        -119.99999999999997,
+        135.0,
+        -119.99999999999997,
+        -75.0,
+        119.99999999999997,
+        165.0,
+        119.99999999999997
+      ],
+      "motion_pairs": 11230,
+      "reused_pairs": 11130,
+      "exact_boolean_calls": 0,
+      "witnesses": [],
+      "verified": true,
+      "clearance_lower_bound_mm": 0.10078995270059465
+    },
+    {
+      "stage": 5,
+      "from_deg": [
+        -45.0,
+        0.0,
+        135.0,
+        0.0,
+        -75.0,
+        0.0,
+        165.0,
+        0.0
+      ],
+      "to_deg": [
+        -45.0,
+        -119.99999999999997,
+        135.0,
+        119.99999999999997,
+        -75.0,
+        -119.99999999999997,
+        165.0,
+        -119.99999999999997
+      ],
+      "motion_pairs": 11230,
+      "reused_pairs": 8270,
+      "exact_boolean_calls": 0,
+      "witnesses": [],
+      "verified": true,
+      "clearance_lower_bound_mm": 0.10078995270059465
+    },
+    {
+      "stage": 6,
+      "from_deg": [
+        -45.0,
+        0.0,
+        135.0,
+        0.0,
+        -75.0,
+        0.0,
+        165.0,
+        0.0
+      ],
+      "to_deg": [
+        -45.0,
+        -119.99999999999997,
+        135.0,
+        119.99999999999997,
+        -75.0,
+        -119.99999999999997,
+        165.0,
+        119.99999999999997
+      ],
+      "motion_pairs": 11230,
+      "reused_pairs": 11130,
+      "exact_boolean_calls": 0,
+      "witnesses": [],
+      "verified": true,
+      "clearance_lower_bound_mm": 0.10078995270059465
+    },
+    {
+      "stage": 7,
+      "from_deg": [
+        -45.0,
+        0.0,
+        135.0,
+        0.0,
+        -75.0,
+        0.0,
+        165.0,
+        0.0
+      ],
+      "to_deg": [
+        -45.0,
+        -119.99999999999997,
+        135.0,
+        119.99999999999997,
+        -75.0,
+        119.99999999999997,
+        165.0,
+        -119.99999999999997
+      ],
+      "motion_pairs": 11230,
+      "reused_pairs": 11130,
+      "exact_boolean_calls": 0,
+      "witnesses": [],
+      "verified": true,
+      "clearance_lower_bound_mm": 0.10078995270059465
+    },
+    {
+      "stage": 8,
+      "from_deg": [
+        -45.0,
+        0.0,
+        135.0,
+        0.0,
+        -75.0,
+        0.0,
+        165.0,
+        0.0
+      ],
+      "to_deg": [
+        -45.0,
+        -119.99999999999997,
+        135.0,
+        119.99999999999997,
+        -75.0,
+        119.99999999999997,
+        165.0,
+        119.99999999999997
+      ],
+      "motion_pairs": 11230,
+      "reused_pairs": 11230,
+      "exact_boolean_calls": 0,
+      "witnesses": [],
+      "verified": true,
+      "clearance_lower_bound_mm": 0.10078995270059465
+    },
+    {
+      "stage": 9,
+      "from_deg": [
+        -45.0,
+        0.0,
+        135.0,
+        0.0,
+        -75.0,
+        0.0,
+        165.0,
+        0.0
+      ],
+      "to_deg": [
+        -45.0,
+        119.99999999999997,
+        135.0,
+        -119.99999999999997,
+        -75.0,
+        -119.99999999999997,
+        165.0,
+        -119.99999999999997
+      ],
+      "motion_pairs": 11230,
+      "reused_pairs": 8280,
+      "exact_boolean_calls": 0,
+      "witnesses": [],
+      "verified": true,
+      "clearance_lower_bound_mm": 0.10629153313988127
+    },
+    {
+      "stage": 10,
+      "from_deg": [
+        -45.0,
+        0.0,
+        135.0,
+        0.0,
+        -75.0,
+        0.0,
+        165.0,
+        0.0
+      ],
+      "to_deg": [
+        -45.0,
+        119.99999999999997,
+        135.0,
+        -119.99999999999997,
+        -75.0,
+        -119.99999999999997,
+        165.0,
+        119.99999999999997
+      ],
+      "motion_pairs": 11230,
+      "reused_pairs": 11130,
+      "exact_boolean_calls": 0,
+      "witnesses": [],
+      "verified": true,
+      "clearance_lower_bound_mm": 0.10629153313988127
+    },
+    {
+      "stage": 11,
+      "from_deg": [
+        -45.0,
+        0.0,
+        135.0,
+        0.0,
+        -75.0,
+        0.0,
+        165.0,
+        0.0
+      ],
+      "to_deg": [
+        -45.0,
+        119.99999999999997,
+        135.0,
+        -119.99999999999997,
+        -75.0,
+        119.99999999999997,
+        165.0,
+        -119.99999999999997
+      ],
+      "motion_pairs": 11230,
+      "reused_pairs": 11130,
+      "exact_boolean_calls": 0,
+      "witnesses": [],
+      "verified": true,
+      "clearance_lower_bound_mm": 0.10629153337879416
+    },
+    {
+      "stage": 12,
+      "from_deg": [
+        -45.0,
+        0.0,
+        135.0,
+        0.0,
+        -75.0,
+        0.0,
+        165.0,
+        0.0
+      ],
+      "to_deg": [
+        -45.0,
+        119.99999999999997,
+        135.0,
+        -119.99999999999997,
+        -75.0,
+        119.99999999999997,
+        165.0,
+        119.99999999999997
+      ],
+      "motion_pairs": 11230,
+      "reused_pairs": 11230,
+      "exact_boolean_calls": 0,
+      "witnesses": [],
+      "verified": true,
+      "clearance_lower_bound_mm": 0.10646824079251616
+    },
+    {
+      "stage": 13,
+      "from_deg": [
+        -45.0,
+        0.0,
+        135.0,
+        0.0,
+        -75.0,
+        0.0,
+        165.0,
+        0.0
+      ],
+      "to_deg": [
+        -45.0,
+        119.99999999999997,
+        135.0,
+        119.99999999999997,
+        -75.0,
+        -119.99999999999997,
+        165.0,
+        -119.99999999999997
+      ],
+      "motion_pairs": 11230,
+      "reused_pairs": 11130,
+      "exact_boolean_calls": 0,
+      "witnesses": [],
+      "verified": true,
+      "clearance_lower_bound_mm": 0.10629153313988127
+    },
+    {
+      "stage": 14,
+      "from_deg": [
+        -45.0,
+        0.0,
+        135.0,
+        0.0,
+        -75.0,
+        0.0,
+        165.0,
+        0.0
+      ],
+      "to_deg": [
+        -45.0,
+        119.99999999999997,
+        135.0,
+        119.99999999999997,
+        -75.0,
+        -119.99999999999997,
+        165.0,
+        119.99999999999997
+      ],
+      "motion_pairs": 11230,
+      "reused_pairs": 11230,
+      "exact_boolean_calls": 0,
+      "witnesses": [],
+      "verified": true,
+      "clearance_lower_bound_mm": 0.10629153313988127
+    },
+    {
+      "stage": 15,
+      "from_deg": [
+        -45.0,
+        0.0,
+        135.0,
+        0.0,
+        -75.0,
+        0.0,
+        165.0,
+        0.0
+      ],
+      "to_deg": [
+        -45.0,
+        119.99999999999997,
+        135.0,
+        119.99999999999997,
+        -75.0,
+        119.99999999999997,
+        165.0,
+        -119.99999999999997
+      ],
+      "motion_pairs": 11230,
+      "reused_pairs": 11230,
+      "exact_boolean_calls": 0,
+      "witnesses": [],
+      "verified": true,
+      "clearance_lower_bound_mm": 0.10629153337879416
+    },
+    {
+      "stage": 16,
+      "from_deg": [
+        -45.0,
+        0.0,
+        135.0,
+        0.0,
+        -75.0,
+        0.0,
+        165.0,
+        0.0
+      ],
+      "to_deg": [
+        -45.0,
+        119.99999999999997,
+        135.0,
+        119.99999999999997,
+        -75.0,
+        119.99999999999997,
+        165.0,
+        119.99999999999997
+      ],
+      "motion_pairs": 11230,
+      "reused_pairs": 11230,
+      "exact_boolean_calls": 0,
+      "witnesses": [],
+      "verified": true,
+      "clearance_lower_bound_mm": 0.10646824079251616
+    }
+  ],
+  "minimum_verified_clearance_mm": 0.10078995270059465,
+  "scope": "Inter-leg and chassis pairs with relative motion along the R18 indexing and fold trajectories"
+}

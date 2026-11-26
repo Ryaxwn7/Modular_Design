@@ -1,0 +1,292 @@
+{
+  "sha256": {
+    "corridor": "401a1a9e66030843603a8e5f0fed58fcf1606cc1a1de6510e31a8a056e9eb0e4",
+    "pockets": "f1a89b3979b25879b9fdd813fe33638c1b102f37c7d81931e708b418c2c28920"
+  },
+  "route_candidates_per_leg": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "selected": [],
+  "parts": [],
+  "outlet_extension_checks": [
+    {
+      "leg": 1,
+      "checks": [
+        {
+          "extension_mm": 0.5,
+          "nearest_exact_fixed_gap_mm": 0.882836338173729,
+          "nearest_fixed_part": [
+            1,
+            "stator_relief_clip"
+          ],
+          "intersections": [],
+          "other_fixed_box_blockers": [],
+          "moving_gap_lower_mm": 8.648400390747058,
+          "certified": true
+        },
+        {
+          "extension_mm": 1.0,
+          "nearest_exact_fixed_gap_mm": 0.882836338173729,
+          "nearest_fixed_part": [
+            1,
+            "stator_relief_clip"
+          ],
+          "intersections": [],
+          "other_fixed_box_blockers": [],
+          "moving_gap_lower_mm": 8.412698130491313,
+          "certified": true
+        },
+        {
+          "extension_mm": 2.0,
+          "nearest_exact_fixed_gap_mm": 0.882836338173729,
+          "nearest_fixed_part": [
+            1,
+            "stator_relief_clip"
+          ],
+          "intersections": [],
+          "other_fixed_box_blockers": [],
+          "moving_gap_lower_mm": 7.941293609979821,
+          "certified": true
+        },
+        {
+          "extension_mm": 3.0,
+          "nearest_exact_fixed_gap_mm": 0.882836338173729,
+          "nearest_fixed_part": [
+            1,
+            "stator_relief_clip"
+          ],
+          "intersections": [],
+          "other_fixed_box_blockers": [],
+          "moving_gap_lower_mm": 7.46988908946833,
+          "certified": true
+        },
+        {
+          "extension_mm": 5.0,
+          "nearest_exact_fixed_gap_mm": 0.882836338173729,
+          "nearest_fixed_part": [
+            1,
+            "stator_relief_clip"
+          ],
+          "intersections": [],
+          "other_fixed_box_blockers": [],
+          "moving_gap_lower_mm": 6.527080048445345,
+          "certified": true
+        }
+      ]
+    },
+    {
+      "leg": 2,
+      "checks": [
+        {
+          "extension_mm": 0.5,
+          "nearest_exact_fixed_gap_mm": 1.0530432089900792,
+          "nearest_fixed_part": [
+            2,
+            "fixed_carrier"
+          ],
+          "intersections": [],
+          "other_fixed_box_blockers": [],
+          "moving_gap_lower_mm": 9.251953771074701,
+          "certified": true
+        },
+        {
+          "extension_mm": 1.0,
+          "nearest_exact_fixed_gap_mm": 1.0530432089900792,
+          "nearest_fixed_part": [
+            2,
+            "fixed_carrier"
+          ],
+          "intersections": [],
+          "other_fixed_box_blockers": [],
+          "moving_gap_lower_mm": 9.016251510877952,
+          "certified": true
+        },
+        {
+          "extension_mm": 2.0,
+          "nearest_exact_fixed_gap_mm": 1.0530432089900792,
+          "nearest_fixed_part": [
+            2,
+            "fixed_carrier"
+          ],
+          "intersections": [],
+          "other_fixed_box_blockers": [],
+          "moving_gap_lower_mm": 8.544846990484457,
+          "certified": true
+        },
+        {
+          "extension_mm": 3.0,
+          "nearest_exact_fixed_gap_mm": 1.0530432089900792,
+          "nearest_fixed_part": [
+            2,
+            "fixed_carrier"
+          ],
+          "intersections": [],
+          "other_fixed_box_blockers": [
+            "yaw_motor"
+          ],
+          "moving_gap_lower_mm": 8.073442470090962,
+          "certified": false
+        },
+        {
+          "extension_mm": 5.0,
+          "nearest_exact_fixed_gap_mm": 1.0530432089900792,
+          "nearest_fixed_part": [
+            2,
+            "fixed_carrier"
+          ],
+          "intersections": [],
+          "other_fixed_box_blockers": [
+            "yaw_motor"
+          ],
+          "moving_gap_lower_mm": 7.13063342930397,
+          "certified": false
+        }
+      ]
+    },
+    {
+      "leg": 3,
+      "checks": [
+        {
+          "extension_mm": 0.5,
+          "nearest_exact_fixed_gap_mm": 0.5700511839390621,
+          "nearest_fixed_part": [
+            0,
+            "core_annulus"
+          ],
+          "intersections": [],
+          "other_fixed_box_blockers": [],
+          "moving_gap_lower_mm": 8.677652711564088,
+          "certified": true
+        },
+        {
+          "extension_mm": 1.0,
+          "nearest_exact_fixed_gap_mm": 0.48819264795254,
+          "nearest_fixed_part": [
+            0,
+            "core_annulus"
+          ],
+          "intersections": [],
+          "other_fixed_box_blockers": [],
+          "moving_gap_lower_mm": 8.316535897789771,
+          "certified": false
+        },
+        {
+          "extension_mm": 2.0,
+          "nearest_exact_fixed_gap_mm": 0.3576735346586185,
+          "nearest_fixed_part": [
+            0,
+            "core_annulus"
+          ],
+          "intersections": [],
+          "other_fixed_box_blockers": [],
+          "moving_gap_lower_mm": 7.5943022702411405,
+          "certified": false
+        },
+        {
+          "extension_mm": 3.0,
+          "nearest_exact_fixed_gap_mm": 0.3576735346586183,
+          "nearest_fixed_part": [
+            0,
+            "core_annulus"
+          ],
+          "intersections": [],
+          "other_fixed_box_blockers": [],
+          "moving_gap_lower_mm": 6.872068642692509,
+          "certified": false
+        },
+        {
+          "extension_mm": 5.0,
+          "nearest_exact_fixed_gap_mm": 0.3576735346586183,
+          "nearest_fixed_part": [
+            0,
+            "core_annulus"
+          ],
+          "intersections": [],
+          "other_fixed_box_blockers": [
+            "yaw_motor"
+          ],
+          "moving_gap_lower_mm": 5.427601387595246,
+          "certified": false
+        }
+      ]
+    },
+    {
+      "leg": 4,
+      "checks": [
+        {
+          "extension_mm": 0.5,
+          "nearest_exact_fixed_gap_mm": 0.5700511839390621,
+          "nearest_fixed_part": [
+            0,
+            "core_annulus"
+          ],
+          "intersections": [],
+          "other_fixed_box_blockers": [
+            "yaw_motor"
+          ],
+          "moving_gap_lower_mm": 8.677652711564088,
+          "certified": false
+        },
+        {
+          "extension_mm": 1.0,
+          "nearest_exact_fixed_gap_mm": 0.48819264795254,
+          "nearest_fixed_part": [
+            0,
+            "core_annulus"
+          ],
+          "intersections": [],
+          "other_fixed_box_blockers": [
+            "yaw_motor"
+          ],
+          "moving_gap_lower_mm": 8.316535897789771,
+          "certified": false
+        },
+        {
+          "extension_mm": 2.0,
+          "nearest_exact_fixed_gap_mm": 0.3576735346586185,
+          "nearest_fixed_part": [
+            0,
+            "core_annulus"
+          ],
+          "intersections": [],
+          "other_fixed_box_blockers": [
+            "yaw_motor"
+          ],
+          "moving_gap_lower_mm": 7.5943022702411405,
+          "certified": false
+        },
+        {
+          "extension_mm": 3.0,
+          "nearest_exact_fixed_gap_mm": 0.35767353465861873,
+          "nearest_fixed_part": [
+            0,
+            "core_annulus"
+          ],
+          "intersections": [],
+          "other_fixed_box_blockers": [
+            "yaw_motor"
+          ],
+          "moving_gap_lower_mm": 6.872068642692509,
+          "certified": false
+        },
+        {
+          "extension_mm": 5.0,
+          "nearest_exact_fixed_gap_mm": 0.3576735346586185,
+          "nearest_fixed_part": [
+            0,
+            "core_annulus"
+          ],
+          "intersections": [],
+          "other_fixed_box_blockers": [
+            "yaw_motor"
+          ],
+          "moving_gap_lower_mm": 5.427601387595246,
+          "certified": false
+        }
+      ]
+    }
+  ]
+}

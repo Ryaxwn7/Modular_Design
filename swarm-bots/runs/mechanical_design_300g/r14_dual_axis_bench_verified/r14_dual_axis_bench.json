@@ -1,0 +1,319 @@
+{
+  "r13_sha256": "9544c09538bf5fea0bc82253dca1b9a1591c7c3bc78ffbbfeb0b9f1aaf4959fc",
+  "neutral_assembly": {
+    "entity_pairs": 250,
+    "intersections": []
+  },
+  "r5_arm_intersects_r13_leg": {
+    "rotor_wire_envelope": 10.596954403847239,
+    "rotor_lead_clip": 8.097510848647428,
+    "pitch_upper_assembly": 124.03993477275912
+  },
+  "yaw_tool_internal_fit": {
+    "entity_pairs": 4,
+    "intersections": []
+  },
+  "pitch_tool_internal_fit": {
+    "entity_pairs": 4,
+    "intersections": []
+  },
+  "unfastened_fixture_side_insertion": {
+    "yaw_front": {
+      "samples": 25,
+      "intersections": []
+    },
+    "yaw_rear": {
+      "samples": 25,
+      "intersections": []
+    },
+    "pitch_front": {
+      "samples": 25,
+      "intersections": []
+    },
+    "pitch_rear": {
+      "samples": 25,
+      "intersections": []
+    }
+  },
+  "yaw_static_clock_checks_at_neutral_pitch": [
+    {
+      "yaw_clock_deg": 0.0,
+      "intersections": {}
+    },
+    {
+      "yaw_clock_deg": 10.0,
+      "intersections": {}
+    },
+    {
+      "yaw_clock_deg": 20.0,
+      "intersections": {}
+    },
+    {
+      "yaw_clock_deg": 30.0,
+      "intersections": {}
+    },
+    {
+      "yaw_clock_deg": 40.0,
+      "intersections": {}
+    },
+    {
+      "yaw_clock_deg": 50.0,
+      "intersections": {}
+    },
+    {
+      "yaw_clock_deg": 60.0,
+      "intersections": {}
+    },
+    {
+      "yaw_clock_deg": 70.0,
+      "intersections": {}
+    },
+    {
+      "yaw_clock_deg": 80.0,
+      "intersections": {}
+    },
+    {
+      "yaw_clock_deg": 90.0,
+      "intersections": {}
+    },
+    {
+      "yaw_clock_deg": 100.0,
+      "intersections": {}
+    },
+    {
+      "yaw_clock_deg": 110.0,
+      "intersections": {}
+    },
+    {
+      "yaw_clock_deg": 120.0,
+      "intersections": {}
+    },
+    {
+      "yaw_clock_deg": 130.0,
+      "intersections": {}
+    },
+    {
+      "yaw_clock_deg": 140.0,
+      "intersections": {}
+    },
+    {
+      "yaw_clock_deg": 150.0,
+      "intersections": {}
+    },
+    {
+      "yaw_clock_deg": 160.0,
+      "intersections": {}
+    },
+    {
+      "yaw_clock_deg": 170.0,
+      "intersections": {}
+    },
+    {
+      "yaw_clock_deg": 180.0,
+      "intersections": {}
+    },
+    {
+      "yaw_clock_deg": 190.0,
+      "intersections": {}
+    },
+    {
+      "yaw_clock_deg": 200.0,
+      "intersections": {}
+    },
+    {
+      "yaw_clock_deg": 210.0,
+      "intersections": {}
+    },
+    {
+      "yaw_clock_deg": 220.0,
+      "intersections": {}
+    },
+    {
+      "yaw_clock_deg": 230.0,
+      "intersections": {}
+    },
+    {
+      "yaw_clock_deg": 240.0,
+      "intersections": {}
+    },
+    {
+      "yaw_clock_deg": 250.0,
+      "intersections": {}
+    },
+    {
+      "yaw_clock_deg": 260.0,
+      "intersections": {}
+    },
+    {
+      "yaw_clock_deg": 270.0,
+      "intersections": {}
+    },
+    {
+      "yaw_clock_deg": 280.0,
+      "intersections": {}
+    },
+    {
+      "yaw_clock_deg": 290.0,
+      "intersections": {}
+    },
+    {
+      "yaw_clock_deg": 300.0,
+      "intersections": {}
+    },
+    {
+      "yaw_clock_deg": 310.0,
+      "intersections": {}
+    },
+    {
+      "yaw_clock_deg": 320.0,
+      "intersections": {}
+    },
+    {
+      "yaw_clock_deg": 330.0,
+      "intersections": {}
+    },
+    {
+      "yaw_clock_deg": 340.0,
+      "intersections": {}
+    },
+    {
+      "yaw_clock_deg": 350.0,
+      "intersections": {}
+    }
+  ],
+  "yaw_clear_clocks_deg": [
+    0.0,
+    10.0,
+    20.0,
+    30.0,
+    40.0,
+    50.0,
+    60.0,
+    70.0,
+    80.0,
+    90.0,
+    100.0,
+    110.0,
+    120.0,
+    130.0,
+    140.0,
+    150.0,
+    160.0,
+    170.0,
+    180.0,
+    190.0,
+    200.0,
+    210.0,
+    220.0,
+    230.0,
+    240.0,
+    250.0,
+    260.0,
+    270.0,
+    280.0,
+    290.0,
+    300.0,
+    310.0,
+    320.0,
+    330.0,
+    340.0,
+    350.0
+  ],
+  "pitch_clamp_installed_against_lower_leg": {},
+  "pitch_clamp_intersections_against_fixed_over_97_samples": [],
+  "bench_wire_clip_stand_xy_mm": [
+    -14.0,
+    5.0
+  ],
+  "stator_fixture_item_names": [
+    "fixed_carrier",
+    "stator_wire_envelope",
+    "carrier_screw_1",
+    "carrier_screw_2",
+    "stator_relief_clip"
+  ],
+  "lever_length_mm": 50.0,
+  "load_steps": [
+    {
+      "torque_nm": 0.05,
+      "force_n": 1.0
+    },
+    {
+      "torque_nm": 0.1,
+      "force_n": 2.0
+    },
+    {
+      "torque_nm": 0.18,
+      "force_n": 3.6
+    },
+    {
+      "torque_nm": 0.26,
+      "force_n": 5.2
+    },
+    {
+      "torque_nm": 0.35,
+      "force_n": 7.0
+    }
+  ],
+  "measurement_status": "pending_physical_prototype",
+  "mass_from_r13": {
+    "new_hardware_g": 0.39645761262464985,
+    "stator_and_leads_reserve_g": 9.1693792,
+    "subtotal_g": 252.76604821386786,
+    "neutral_com_mm": [
+      -0.04815454875133339,
+      0.7508877040207403,
+      0.0886106262633593
+    ],
+    "after_reserves_g": 280.7459200532459,
+    "left_to_300_g": 19.254079946754075,
+    "per_leg": [
+      {
+        "leg": 1,
+        "hardware_delta_g": {
+          "fixed_carrier": 0.05523302055760735,
+          "carrier_screw_1": 0.01578336149163513,
+          "carrier_screw_2": 0.01578336149163513,
+          "stator_relief_clip": 0.006932331537158778,
+          "compliant_rotor_coupling": 0.026890587982107982,
+          "rotor_lead_clip": 0.008502386391079798,
+          "yaw_spindle_trim": -0.03430619177720054
+        }
+      },
+      {
+        "leg": 2,
+        "hardware_delta_g": {
+          "fixed_carrier": 0.06888041534494259,
+          "carrier_screw_1": 0.01578336149163513,
+          "carrier_screw_2": 0.01578336149163513,
+          "compliant_rotor_coupling": 0.026890587982107982,
+          "rotor_lead_clip": 0.008502386391079798,
+          "yaw_spindle_trim": -0.03430619177720054
+        }
+      },
+      {
+        "leg": 3,
+        "hardware_delta_g": {
+          "fixed_carrier": 0.06741000980697788,
+          "carrier_screw_1": 0.01578336149163513,
+          "carrier_screw_2": 0.01578336149163513,
+          "compliant_rotor_coupling": 0.026890587982107982,
+          "rotor_lead_clip": 0.008502386391079798,
+          "yaw_spindle_trim": -0.03430619177720054
+        }
+      },
+      {
+        "leg": 4,
+        "hardware_delta_g": {
+          "fixed_carrier": 0.06738781306093328,
+          "carrier_screw_1": 0.01578336149163513,
+          "carrier_screw_2": 0.01578336149163513,
+          "compliant_rotor_coupling": 0.026890587982107982,
+          "rotor_lead_clip": 0.008502386391079798,
+          "yaw_spindle_trim": -0.03430619177720054
+        }
+      }
+    ],
+    "with_aluminum_cradles_after_reserves_g": 289.8212142430737
+  }
+}

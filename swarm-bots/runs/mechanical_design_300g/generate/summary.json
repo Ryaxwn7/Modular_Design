@@ -1,0 +1,1365 @@
+{
+  "urdf_sha256": "5818e46b08b7881e29219ec020ccb662e5dd8852d67f89e318c0e9242de2866e",
+  "root_link": "base_link",
+  "links": {
+    "base_link": {
+      "visual": [
+        {
+          "shape": "sphere",
+          "dimensions_m": {
+            "radius": 0.02575
+          },
+          "origin_m": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        }
+      ],
+      "collision": [
+        {
+          "shape": "sphere",
+          "dimensions_m": {
+            "radius": 0.02575
+          },
+          "origin_m": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        }
+      ],
+      "mass_kg": 0.0066666666666666645,
+      "center_of_mass_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "inertia_kg_m2": [
+        [
+          1.7681666666666656e-06,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.7681666666666656e-06,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.7681666666666656e-06
+        ]
+      ],
+      "principal_inertia_kg_m2": [
+        1.7681666666666656e-06,
+        1.7681666666666656e-06,
+        1.7681666666666656e-06
+      ],
+      "triangle_margin_kg_m2": 1.7681666666666656e-06
+    },
+    "leg_1_upper": {
+      "visual": [
+        {
+          "shape": "cylinder",
+          "dimensions_m": {
+            "radius": 0.01,
+            "length": 0.0206
+          },
+          "origin_m": [
+            0.0,
+            0.0,
+            0.0103
+          ],
+          "rotation": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        }
+      ],
+      "collision": [
+        {
+          "shape": "cylinder",
+          "dimensions_m": {
+            "radius": 0.01,
+            "length": 0.0206
+          },
+          "origin_m": [
+            0.0,
+            0.0,
+            0.0103
+          ],
+          "rotation": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        }
+      ],
+      "mass_kg": 0.03666666666666667,
+      "center_of_mass_m": [
+        0.0,
+        0.0,
+        0.001872727272727272
+      ],
+      "inertia_kg_m2": [
+        [
+          9.81094925919394e-07,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          9.81094925919394e-07,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          3.3333333333333325e-07
+        ]
+      ],
+      "principal_inertia_kg_m2": [
+        3.3333333333333325e-07,
+        9.81094925919394e-07,
+        9.81094925919394e-07
+      ],
+      "triangle_margin_kg_m2": 3.3333333333333325e-07
+    },
+    "leg_1_lower": {
+      "visual": [
+        {
+          "shape": "cylinder",
+          "dimensions_m": {
+            "radius": 0.01,
+            "length": 0.0515
+          },
+          "origin_m": [
+            0.0,
+            0.0,
+            0.02575
+          ],
+          "rotation": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        }
+      ],
+      "collision": [
+        {
+          "shape": "cylinder",
+          "dimensions_m": {
+            "radius": 0.01,
+            "length": 0.0515
+          },
+          "origin_m": [
+            0.0,
+            0.0,
+            0.02575
+          ],
+          "rotation": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        }
+      ],
+      "mass_kg": 0.03666666666666667,
+      "center_of_mass_m": [
+        0.0,
+        0.0,
+        0.00468181818181818
+      ],
+      "inertia_kg_m2": [
+        [
+          5.256843410767878e-06,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          5.256843410767878e-06,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          3.3333333333333325e-07
+        ]
+      ],
+      "principal_inertia_kg_m2": [
+        3.3333333333333325e-07,
+        5.256843410767878e-06,
+        5.256843410767878e-06
+      ],
+      "triangle_margin_kg_m2": 3.3333333333333325e-07
+    },
+    "leg_2_upper": {
+      "visual": [
+        {
+          "shape": "cylinder",
+          "dimensions_m": {
+            "radius": 0.01,
+            "length": 0.0206
+          },
+          "origin_m": [
+            0.0,
+            0.0,
+            0.0103
+          ],
+          "rotation": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        }
+      ],
+      "collision": [
+        {
+          "shape": "cylinder",
+          "dimensions_m": {
+            "radius": 0.01,
+            "length": 0.0206
+          },
+          "origin_m": [
+            0.0,
+            0.0,
+            0.0103
+          ],
+          "rotation": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        }
+      ],
+      "mass_kg": 0.03666666666666667,
+      "center_of_mass_m": [
+        0.0,
+        0.0,
+        0.001872727272727272
+      ],
+      "inertia_kg_m2": [
+        [
+          9.81094925919394e-07,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          9.81094925919394e-07,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          3.3333333333333325e-07
+        ]
+      ],
+      "principal_inertia_kg_m2": [
+        3.3333333333333325e-07,
+        9.81094925919394e-07,
+        9.81094925919394e-07
+      ],
+      "triangle_margin_kg_m2": 3.3333333333333325e-07
+    },
+    "leg_2_lower": {
+      "visual": [
+        {
+          "shape": "cylinder",
+          "dimensions_m": {
+            "radius": 0.01,
+            "length": 0.0515
+          },
+          "origin_m": [
+            0.0,
+            0.0,
+            0.02575
+          ],
+          "rotation": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        }
+      ],
+      "collision": [
+        {
+          "shape": "cylinder",
+          "dimensions_m": {
+            "radius": 0.01,
+            "length": 0.0515
+          },
+          "origin_m": [
+            0.0,
+            0.0,
+            0.02575
+          ],
+          "rotation": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        }
+      ],
+      "mass_kg": 0.03666666666666667,
+      "center_of_mass_m": [
+        0.0,
+        0.0,
+        0.00468181818181818
+      ],
+      "inertia_kg_m2": [
+        [
+          5.256843410767878e-06,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          5.256843410767878e-06,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          3.3333333333333325e-07
+        ]
+      ],
+      "principal_inertia_kg_m2": [
+        3.3333333333333325e-07,
+        5.256843410767878e-06,
+        5.256843410767878e-06
+      ],
+      "triangle_margin_kg_m2": 3.3333333333333325e-07
+    },
+    "leg_3_upper": {
+      "visual": [
+        {
+          "shape": "cylinder",
+          "dimensions_m": {
+            "radius": 0.01,
+            "length": 0.0206
+          },
+          "origin_m": [
+            0.0,
+            0.0,
+            0.0103
+          ],
+          "rotation": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        }
+      ],
+      "collision": [
+        {
+          "shape": "cylinder",
+          "dimensions_m": {
+            "radius": 0.01,
+            "length": 0.0206
+          },
+          "origin_m": [
+            0.0,
+            0.0,
+            0.0103
+          ],
+          "rotation": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        }
+      ],
+      "mass_kg": 0.03666666666666667,
+      "center_of_mass_m": [
+        0.0,
+        0.0,
+        0.001872727272727272
+      ],
+      "inertia_kg_m2": [
+        [
+          9.81094925919394e-07,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          9.81094925919394e-07,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          3.3333333333333325e-07
+        ]
+      ],
+      "principal_inertia_kg_m2": [
+        3.3333333333333325e-07,
+        9.81094925919394e-07,
+        9.81094925919394e-07
+      ],
+      "triangle_margin_kg_m2": 3.3333333333333325e-07
+    },
+    "leg_3_lower": {
+      "visual": [
+        {
+          "shape": "cylinder",
+          "dimensions_m": {
+            "radius": 0.01,
+            "length": 0.0515
+          },
+          "origin_m": [
+            0.0,
+            0.0,
+            0.02575
+          ],
+          "rotation": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        }
+      ],
+      "collision": [
+        {
+          "shape": "cylinder",
+          "dimensions_m": {
+            "radius": 0.01,
+            "length": 0.0515
+          },
+          "origin_m": [
+            0.0,
+            0.0,
+            0.02575
+          ],
+          "rotation": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        }
+      ],
+      "mass_kg": 0.03666666666666667,
+      "center_of_mass_m": [
+        0.0,
+        0.0,
+        0.00468181818181818
+      ],
+      "inertia_kg_m2": [
+        [
+          5.256843410767878e-06,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          5.256843410767878e-06,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          3.3333333333333325e-07
+        ]
+      ],
+      "principal_inertia_kg_m2": [
+        3.3333333333333325e-07,
+        5.256843410767878e-06,
+        5.256843410767878e-06
+      ],
+      "triangle_margin_kg_m2": 3.3333333333333325e-07
+    },
+    "leg_4_upper": {
+      "visual": [
+        {
+          "shape": "cylinder",
+          "dimensions_m": {
+            "radius": 0.01,
+            "length": 0.0206
+          },
+          "origin_m": [
+            0.0,
+            0.0,
+            0.0103
+          ],
+          "rotation": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        }
+      ],
+      "collision": [
+        {
+          "shape": "cylinder",
+          "dimensions_m": {
+            "radius": 0.01,
+            "length": 0.0206
+          },
+          "origin_m": [
+            0.0,
+            0.0,
+            0.0103
+          ],
+          "rotation": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        }
+      ],
+      "mass_kg": 0.03666666666666667,
+      "center_of_mass_m": [
+        0.0,
+        0.0,
+        0.001872727272727272
+      ],
+      "inertia_kg_m2": [
+        [
+          9.81094925919394e-07,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          9.81094925919394e-07,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          3.3333333333333325e-07
+        ]
+      ],
+      "principal_inertia_kg_m2": [
+        3.3333333333333325e-07,
+        9.81094925919394e-07,
+        9.81094925919394e-07
+      ],
+      "triangle_margin_kg_m2": 3.3333333333333325e-07
+    },
+    "leg_4_lower": {
+      "visual": [
+        {
+          "shape": "cylinder",
+          "dimensions_m": {
+            "radius": 0.01,
+            "length": 0.0515
+          },
+          "origin_m": [
+            0.0,
+            0.0,
+            0.02575
+          ],
+          "rotation": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        }
+      ],
+      "collision": [
+        {
+          "shape": "cylinder",
+          "dimensions_m": {
+            "radius": 0.01,
+            "length": 0.0515
+          },
+          "origin_m": [
+            0.0,
+            0.0,
+            0.02575
+          ],
+          "rotation": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        }
+      ],
+      "mass_kg": 0.03666666666666667,
+      "center_of_mass_m": [
+        0.0,
+        0.0,
+        0.00468181818181818
+      ],
+      "inertia_kg_m2": [
+        [
+          5.256843410767878e-06,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          5.256843410767878e-06,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          3.3333333333333325e-07
+        ]
+      ],
+      "principal_inertia_kg_m2": [
+        3.3333333333333325e-07,
+        5.256843410767878e-06,
+        5.256843410767878e-06
+      ],
+      "triangle_margin_kg_m2": 3.3333333333333325e-07
+    },
+    "leg_1_dock_frame": {
+      "visual": [],
+      "collision": [],
+      "mass_kg": 0.0
+    },
+    "leg_2_dock_frame": {
+      "visual": [],
+      "collision": [],
+      "mass_kg": 0.0
+    },
+    "leg_3_dock_frame": {
+      "visual": [],
+      "collision": [],
+      "mass_kg": 0.0
+    },
+    "leg_4_dock_frame": {
+      "visual": [],
+      "collision": [],
+      "mass_kg": 0.0
+    }
+  },
+  "joints": [
+    {
+      "name": "leg_1_joint_1",
+      "parent": "base_link",
+      "child": "leg_1_upper",
+      "kind": "continuous",
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "limits_rad": null,
+      "origin_m": [
+        0.0,
+        0.0,
+        0.02575
+      ],
+      "rotation": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "urdf_effort_velocity": {
+        "effort": 100.0,
+        "velocity": 10.0
+      },
+      "urdf_hardware_metadata": {}
+    },
+    {
+      "name": "leg_2_joint_1",
+      "parent": "base_link",
+      "child": "leg_2_upper",
+      "kind": "continuous",
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "limits_rad": null,
+      "origin_m": [
+        0.024277332779999997,
+        0.0,
+        -0.008583333298999999
+      ],
+      "rotation": [
+        [
+          -0.33333333309855634,
+          0.0,
+          0.9428090416650695
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          -0.9428090416650695,
+          0.0,
+          -0.33333333309855634
+        ]
+      ],
+      "urdf_effort_velocity": {
+        "effort": 100.0,
+        "velocity": 10.0
+      },
+      "urdf_hardware_metadata": {}
+    },
+    {
+      "name": "leg_3_joint_1",
+      "parent": "base_link",
+      "child": "leg_3_upper",
+      "kind": "continuous",
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "limits_rad": null,
+      "origin_m": [
+        -0.012138666389999999,
+        0.021024786935,
+        -0.008583333298999999
+      ],
+      "rotation": [
+        [
+          0.16666666643577221,
+          -0.8660254039810362,
+          -0.471404520511492
+        ],
+        [
+          -0.2886751344570226,
+          -0.4999999996594827,
+          0.8164965811849655
+        ],
+        [
+          -0.9428090416650694,
+          1.1102230246251565e-16,
+          -0.3333333330985563
+        ]
+      ],
+      "urdf_effort_velocity": {
+        "effort": 100.0,
+        "velocity": 10.0
+      },
+      "urdf_hardware_metadata": {}
+    },
+    {
+      "name": "leg_4_joint_1",
+      "parent": "base_link",
+      "child": "leg_4_upper",
+      "kind": "continuous",
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "limits_rad": null,
+      "origin_m": [
+        -0.012138666389999999,
+        -0.021024786935,
+        -0.008583333298999999
+      ],
+      "rotation": [
+        [
+          0.16666666643577221,
+          0.8660254039810362,
+          -0.471404520511492
+        ],
+        [
+          0.2886751344570226,
+          -0.4999999996594827,
+          -0.8164965811849655
+        ],
+        [
+          -0.9428090416650694,
+          -1.1102230246251565e-16,
+          -0.3333333330985563
+        ]
+      ],
+      "urdf_effort_velocity": {
+        "effort": 100.0,
+        "velocity": 10.0
+      },
+      "urdf_hardware_metadata": {}
+    },
+    {
+      "name": "leg_1_joint_2",
+      "parent": "leg_1_upper",
+      "child": "leg_1_lower",
+      "kind": "revolute",
+      "axis": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "limits_rad": [
+        -2.094395102393195,
+        2.094395102393195
+      ],
+      "origin_m": [
+        0.0,
+        0.0,
+        0.0206
+      ],
+      "rotation": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "urdf_effort_velocity": {
+        "effort": 100.0,
+        "velocity": 10.0
+      },
+      "urdf_hardware_metadata": {
+        "brand": "Unitree",
+        "motorType": "Go1-M8010-6",
+        "motorId": "0",
+        "motorDirection": "1",
+        "armature": "0"
+      }
+    },
+    {
+      "name": "leg_2_joint_2",
+      "parent": "leg_2_upper",
+      "child": "leg_2_lower",
+      "kind": "revolute",
+      "axis": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "limits_rad": [
+        -2.094395102393195,
+        2.094395102393195
+      ],
+      "origin_m": [
+        0.0,
+        0.0,
+        0.0206
+      ],
+      "rotation": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "urdf_effort_velocity": {
+        "effort": 100.0,
+        "velocity": 10.0
+      },
+      "urdf_hardware_metadata": {
+        "brand": "Unitree",
+        "motorType": "Go1-M8010-6",
+        "motorId": "1",
+        "motorDirection": "1",
+        "armature": "0"
+      }
+    },
+    {
+      "name": "leg_3_joint_2",
+      "parent": "leg_3_upper",
+      "child": "leg_3_lower",
+      "kind": "revolute",
+      "axis": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "limits_rad": [
+        -2.094395102393195,
+        2.094395102393195
+      ],
+      "origin_m": [
+        0.0,
+        0.0,
+        0.0206
+      ],
+      "rotation": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "urdf_effort_velocity": {
+        "effort": 100.0,
+        "velocity": 10.0
+      },
+      "urdf_hardware_metadata": {
+        "brand": "Unitree",
+        "motorType": "Go1-M8010-6",
+        "motorId": "2",
+        "motorDirection": "1",
+        "armature": "0"
+      }
+    },
+    {
+      "name": "leg_4_joint_2",
+      "parent": "leg_4_upper",
+      "child": "leg_4_lower",
+      "kind": "revolute",
+      "axis": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "limits_rad": [
+        -2.094395102393195,
+        2.094395102393195
+      ],
+      "origin_m": [
+        0.0,
+        0.0,
+        0.0206
+      ],
+      "rotation": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "urdf_effort_velocity": {
+        "effort": 100.0,
+        "velocity": 10.0
+      },
+      "urdf_hardware_metadata": {
+        "brand": "Unitree",
+        "motorType": "Go1-M8010-6",
+        "motorId": "3",
+        "motorDirection": "1",
+        "armature": "0"
+      }
+    },
+    {
+      "name": "leg_1_dock_frame_joint",
+      "parent": "leg_1_lower",
+      "child": "leg_1_dock_frame",
+      "kind": "fixed",
+      "axis": null,
+      "limits_rad": null,
+      "origin_m": [
+        0.0,
+        0.0,
+        0.053559999999999997
+      ],
+      "rotation": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "urdf_effort_velocity": null,
+      "urdf_hardware_metadata": {}
+    },
+    {
+      "name": "leg_2_dock_frame_joint",
+      "parent": "leg_2_lower",
+      "child": "leg_2_dock_frame",
+      "kind": "fixed",
+      "axis": null,
+      "limits_rad": null,
+      "origin_m": [
+        0.0,
+        0.0,
+        0.053559999999999997
+      ],
+      "rotation": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "urdf_effort_velocity": null,
+      "urdf_hardware_metadata": {}
+    },
+    {
+      "name": "leg_3_dock_frame_joint",
+      "parent": "leg_3_lower",
+      "child": "leg_3_dock_frame",
+      "kind": "fixed",
+      "axis": null,
+      "limits_rad": null,
+      "origin_m": [
+        0.0,
+        0.0,
+        0.053559999999999997
+      ],
+      "rotation": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "urdf_effort_velocity": null,
+      "urdf_hardware_metadata": {}
+    },
+    {
+      "name": "leg_4_dock_frame_joint",
+      "parent": "leg_4_lower",
+      "child": "leg_4_dock_frame",
+      "kind": "fixed",
+      "axis": null,
+      "limits_rad": null,
+      "origin_m": [
+        0.0,
+        0.0,
+        0.053559999999999997
+      ],
+      "rotation": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "urdf_effort_velocity": null,
+      "urdf_hardware_metadata": {}
+    }
+  ],
+  "mass_kg": 0.3,
+  "compiled_mass_kg": 0.30000000000000004,
+  "body_radius_m": 0.02575,
+  "mounting_direction_dot_products": [
+    -0.3333333326453427,
+    -0.3333333325249418,
+    -0.3333333325249418,
+    -0.33333333390092307,
+    -0.33333333390092307,
+    -0.33333333450292757
+  ],
+  "compiled_body_names": {
+    "base_link": "-main_body",
+    "leg_1_dock_frame": "-0-connector",
+    "leg_2_dock_frame": "-1-connector",
+    "leg_3_dock_frame": "-2-connector",
+    "leg_4_dock_frame": "-3-connector"
+  },
+  "compiled_site_count": 4,
+  "dock_radii_m": [
+    0.09991,
+    0.09990999995014725,
+    0.09990999995944824,
+    0.09990999995944824
+  ],
+  "diagnostics": []
+}

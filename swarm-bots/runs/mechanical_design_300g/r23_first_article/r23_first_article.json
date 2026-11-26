@@ -1,0 +1,3342 @@
+{
+  "r14_report_sha256": "308a31dbfb8810cd64252f41b0189476761efbeaa28257bb69396700842c755a",
+  "parts": [
+    {
+      "part": "motor_face_plate",
+      "operation": "fabricate",
+      "frame": "leg_1_joint_1",
+      "step": "yaw/motor_face_plate.step",
+      "nominal_bbox_xyz_mm": [
+        21.374355652985464,
+        23.0214699700146,
+        1.9999999999999998
+      ],
+      "step_sha256": "edec9404fbb17506c9002961e7323bfb79027c9644c4a36a6703d4cfd1d51170"
+    },
+    {
+      "part": "outboard_bearing_plate",
+      "operation": "fabricate",
+      "frame": "leg_1_joint_1",
+      "step": "yaw/outboard_bearing_plate.step",
+      "nominal_bbox_xyz_mm": [
+        13.780607966084,
+        15.592433714816002,
+        3.1500000000000004
+      ],
+      "step_sha256": "0be091bc8edd63790a5b7a8342ccb5080e1612f56ad6cb8baa666a7435c0a81d"
+    },
+    {
+      "part": "pinion_support_post_1",
+      "operation": "fabricate",
+      "frame": "leg_1_joint_1",
+      "step": "yaw/pinion_support_post_1.step",
+      "nominal_bbox_xyz_mm": [
+        3.3000000000000007,
+        3.299999999999997,
+        6.7
+      ],
+      "step_sha256": "22f51d7707b9cacb78158a335ad12308a1166f037b034c9e4c22cb9362145746"
+    },
+    {
+      "part": "pinion_support_post_2",
+      "operation": "fabricate",
+      "frame": "leg_1_joint_1",
+      "step": "yaw/pinion_support_post_2.step",
+      "nominal_bbox_xyz_mm": [
+        3.299999999999999,
+        3.299999999999997,
+        6.7
+      ],
+      "step_sha256": "2843bbd02d57460a1b00f240e3595a5c48463950b971b06c5fb2deb597a561fd"
+    },
+    {
+      "part": "pinion",
+      "operation": "fabricate",
+      "frame": "leg_1_joint_1",
+      "step": "yaw/pinion.step",
+      "nominal_bbox_xyz_mm": [
+        6.587446495968363,
+        6.631333305275001,
+        9.75
+      ],
+      "step_sha256": "a73cb0f6aed8138075670c6e8be3caedd0d27c6fdc7e1c51adb004580845c2dc"
+    },
+    {
+      "part": "toothed_ring",
+      "operation": "fabricate",
+      "frame": "leg_1_upper",
+      "step": "yaw/toothed_ring.step",
+      "nominal_bbox_xyz_mm": [
+        28.559710133827,
+        28.55458946298056,
+        3.5
+      ],
+      "step_sha256": "3160a19e4c4fee312387383a8f1828698772f35ff56755848f8c81014d339628"
+    },
+    {
+      "part": "lower_rim_retainer",
+      "operation": "fabricate",
+      "frame": "leg_1_upper",
+      "step": "yaw/lower_rim_retainer.step",
+      "nominal_bbox_xyz_mm": [
+        26.2,
+        26.2,
+        0.5999999999999996
+      ],
+      "step_sha256": "ef1bb461bd55852c72b6fe10c7123a493bae511b42e8492c8b027c1cd5c9d223"
+    },
+    {
+      "part": "upper_rim_retainer",
+      "operation": "fabricate",
+      "frame": "leg_1_upper",
+      "step": "yaw/upper_rim_retainer.step",
+      "nominal_bbox_xyz_mm": [
+        26.2,
+        26.2,
+        0.6
+      ],
+      "step_sha256": "c4fea194baf0bfbc938effc88ef960a17504335bb82ad94a592b265414ca2dc7"
+    },
+    {
+      "part": "flanged_spindle",
+      "operation": "fabricate",
+      "frame": "leg_1_upper",
+      "step": "yaw/flanged_spindle.step",
+      "nominal_bbox_xyz_mm": [
+        14.56,
+        14.56,
+        26.700000100000004
+      ],
+      "step_sha256": "bc0b7ed9482c1b3d95839b8c4a1d418a9d1689bddb80ecfcbfd83d8f2d97ff25"
+    },
+    {
+      "part": "aluminum_hub",
+      "operation": "fabricate",
+      "frame": "leg_1_upper",
+      "step": "yaw/aluminum_hub.step",
+      "nominal_bbox_xyz_mm": [
+        25.06758065709578,
+        25.06758065709578,
+        3.5
+      ],
+      "step_sha256": "29f24c38dfcf6461fc12857a7b66f38c85641ce84c12324f1c63c0427f4e4272"
+    },
+    {
+      "part": "inner_race_spacer",
+      "operation": "fabricate",
+      "frame": "leg_1_upper",
+      "step": "yaw/inner_race_spacer.step",
+      "nominal_bbox_xyz_mm": [
+        8.88,
+        8.88,
+        1.7000000000000002
+      ],
+      "step_sha256": "5b496263aeafcea221a165053ec5407977ebc9dd351f0f8f936e18dd98f6dbed"
+    },
+    {
+      "part": "cradle_inner",
+      "operation": "fabricate",
+      "frame": "leg_1_joint_1",
+      "step": "yaw/cradle_inner.step",
+      "nominal_bbox_xyz_mm": [
+        26.65125271387135,
+        36.74335552660678,
+        7.43
+      ],
+      "step_sha256": "8fdd7c96fe69ce99ab90db30a6a0cb575257bfff755af71b8e90bd9240fda870"
+    },
+    {
+      "part": "cradle_outer",
+      "operation": "fabricate",
+      "frame": "leg_1_joint_1",
+      "step": "yaw/cradle_outer.step",
+      "nominal_bbox_xyz_mm": [
+        26.65125271387135,
+        36.74335552660678,
+        7.25
+      ],
+      "step_sha256": "7eec341c8fd2ec97d3c0a54be7914a66be5c08ba3652621cb9f894e05e9615a9"
+    },
+    {
+      "part": "cradle_inner_cap",
+      "operation": "fabricate",
+      "frame": "leg_1_joint_1",
+      "step": "yaw/cradle_inner_cap.step",
+      "nominal_bbox_xyz_mm": [
+        18.740000000000002,
+        13.96,
+        0.5500000000000007
+      ],
+      "step_sha256": "acd279b38e65fbbc02378ce13f0dca368f2ee1cc50b4fa5f0f2bd0f54b5c32a7"
+    },
+    {
+      "part": "cradle_outer_cap",
+      "operation": "fabricate",
+      "frame": "leg_1_joint_1",
+      "step": "yaw/cradle_outer_cap.step",
+      "nominal_bbox_xyz_mm": [
+        18.740000000000002,
+        13.96,
+        0.5499999999999998
+      ],
+      "step_sha256": "3e3a1269e6987f101cff7a7ece0a3fcebb252297c8505cebac96fac0629833b6"
+    },
+    {
+      "part": "fixed_carrier",
+      "operation": "fabricate",
+      "frame": "leg_1_joint_1",
+      "step": "slip_ring/fixed_carrier.step",
+      "nominal_bbox_xyz_mm": [
+        18.7400002,
+        7.2400002,
+        4.370000199999998
+      ],
+      "step_sha256": "456ae1fbc9d58bac61a3d47c2b757552ec9f4a6f49c9d65c3424e5a8d6b09433"
+    },
+    {
+      "part": "stator_relief_clip",
+      "operation": "fabricate",
+      "frame": "leg_1_joint_1",
+      "step": "slip_ring/stator_relief_clip.step",
+      "nominal_bbox_xyz_mm": [
+        1.560000200000001,
+        2.760000200000001,
+        4.060000200000001
+      ],
+      "step_sha256": "f7c0f23531d49cde00e9a94036dcbc93386de3fc398f3f5ef720530127980924"
+    },
+    {
+      "part": "compliant_rotor_coupling",
+      "operation": "fabricate",
+      "frame": "leg_1_upper",
+      "step": "slip_ring/compliant_rotor_coupling.step",
+      "nominal_bbox_xyz_mm": [
+        4.94,
+        4.94,
+        1.5
+      ],
+      "step_sha256": "2721bc29db1ebf265b765c059bf9e0df05424946688796463feed0105c0bcc2d"
+    },
+    {
+      "part": "rotor_lead_clip",
+      "operation": "fabricate",
+      "frame": "leg_1_upper",
+      "step": "slip_ring/rotor_lead_clip.step",
+      "nominal_bbox_xyz_mm": [
+        2.3,
+        2.86,
+        2.799999999999997
+      ],
+      "step_sha256": "bfdc22ecf92433234981847c5ce8ac1adb69a933a980e5a850e500a5c12416af"
+    },
+    {
+      "part": "reader_bracket",
+      "operation": "fabricate",
+      "frame": "leg_1_joint_1",
+      "step": "encoder/reader_bracket.step",
+      "nominal_bbox_xyz_mm": [
+        7.17,
+        3.060000000000001,
+        2.2
+      ],
+      "step_sha256": "72fa6dd192e5b2bcee8defe1090327b0827fd594c51ed571b9182f9642edb4bb"
+    },
+    {
+      "part": "bonded_hub",
+      "operation": "fabricate",
+      "frame": "leg_1_upper",
+      "step": "encoder/bonded_hub.step",
+      "nominal_bbox_xyz_mm": [
+        10.7,
+        10.7,
+        2.259999999999999
+      ],
+      "step_sha256": "1fb5376bcf13306c4e59dabb46d41b155642f0091f4f84fcb6d4398917fe81b5"
+    },
+    {
+      "part": "pinion_blank",
+      "operation": "fabricate",
+      "frame": "leg_1_joint_2",
+      "step": "pitch/pinion_blank.step",
+      "nominal_bbox_xyz_mm": [
+        10.7,
+        4.800000000000001,
+        10.000000000000835
+      ],
+      "step_sha256": "fbbbdf6c9545de15926e9baea30d24e920aa924933bd5edadb51122a8046a4be"
+    },
+    {
+      "part": "pitch_yoke",
+      "operation": "fabricate",
+      "frame": "leg_1_joint_2",
+      "step": "pitch/pitch_yoke.step",
+      "nominal_bbox_xyz_mm": [
+        20.0,
+        39.55,
+        43.5000001
+      ],
+      "step_sha256": "cd28e0704a567932c981237c98666c48621508dd09b1f590a063ea067164255d"
+    },
+    {
+      "part": "pitch_fork",
+      "operation": "fabricate",
+      "frame": "leg_1_lower",
+      "step": "pitch/pitch_fork.step",
+      "nominal_bbox_xyz_mm": [
+        11.000000222297151,
+        43.7500002,
+        42.7500001
+      ],
+      "step_sha256": "389659198f75145b4d7a94f584b278d3531fbebc1bc7bce4e9977c824f27478f"
+    },
+    {
+      "part": "pitch_drive_stub_shaft",
+      "operation": "fabricate",
+      "frame": "leg_1_lower",
+      "step": "pitch/pitch_drive_stub_shaft.step",
+      "nominal_bbox_xyz_mm": [
+        4.980000206835367,
+        10.1500001,
+        4.9800002
+      ],
+      "step_sha256": "359365554f9a4f0cbabe86af6848c5aae698f7fdeceeaa696a77f9310c327fa1"
+    },
+    {
+      "part": "pitch_support_stub_shaft",
+      "operation": "fabricate",
+      "frame": "leg_1_lower",
+      "step": "pitch/pitch_support_stub_shaft.step",
+      "nominal_bbox_xyz_mm": [
+        4.9800002,
+        3.9500002000000016,
+        4.9800002
+      ],
+      "step_sha256": "b73512c4529622b8114c94b1fd06a2ae4a5c7bdd92c034c12f8a92ab1e2e5eaf"
+    },
+    {
+      "part": "pitch_drive_key_sleeve",
+      "operation": "fabricate",
+      "frame": "leg_1_lower",
+      "step": "pitch/pitch_drive_key_sleeve.step",
+      "nominal_bbox_xyz_mm": [
+        8.300000217182077,
+        2.3500002,
+        6.600000200000313
+      ],
+      "step_sha256": "814556bbc28a2a7c34f325dd4769b3b05484f6c3b53ca741b85761b979baea8e"
+    },
+    {
+      "part": "driven_blank",
+      "operation": "fabricate",
+      "frame": "leg_1_lower",
+      "step": "pitch/driven_blank.step",
+      "nominal_bbox_xyz_mm": [
+        10.000000000000835,
+        3.099999999999998,
+        9.895612599812
+      ],
+      "step_sha256": "b717657ee19db1cb9a2910f470561344a5e50eef545a4e25b257c80230f36532"
+    },
+    {
+      "part": "pitch_drive_cap",
+      "operation": "fabricate",
+      "frame": "leg_1_joint_2",
+      "step": "pitch/pitch_drive_cap.step",
+      "nominal_bbox_xyz_mm": [
+        16.3,
+        0.5500000000000007,
+        10.531527777777999
+      ],
+      "step_sha256": "ad5c6c99366f41d184668e5c28b007247c71a132925b34a2d7a6514f508c5838"
+    },
+    {
+      "part": "pitch_support_cap",
+      "operation": "fabricate",
+      "frame": "leg_1_joint_2",
+      "step": "pitch/pitch_support_cap.step",
+      "nominal_bbox_xyz_mm": [
+        14.3,
+        0.5500000000000007,
+        9.4
+      ],
+      "step_sha256": "f2e93b7bd5a69b2f13aeffe301acc18fb1b1b32cb836e949f08731639283df63"
+    },
+    {
+      "part": "pitch_drilled_horn",
+      "operation": "modify_stock",
+      "frame": "leg_1_joint_2",
+      "step": "pitch/pitch_drilled_horn.step",
+      "nominal_bbox_xyz_mm": [
+        15.990140059936003,
+        4.000000309088,
+        15.990140059936003
+      ],
+      "step_sha256": "7006db3707afb5ab9d673cbb2fb9c8de20a071a55a4f73d15d6b4b532249e29d"
+    },
+    {
+      "part": "lower_tube",
+      "operation": "cut_stock",
+      "frame": "leg_1_lower",
+      "step": "foot/lower_tube.step",
+      "nominal_bbox_xyz_mm": [
+        4.0,
+        4.0,
+        15.450000000000003
+      ],
+      "step_sha256": "1a10cd6614dfefb2fe5611572a9a8ec780eb0d16f9728f8028a5c8138849ab4e"
+    },
+    {
+      "part": "datum_foot",
+      "operation": "fabricate",
+      "frame": "leg_1_lower",
+      "step": "foot/datum_foot.step",
+      "nominal_bbox_xyz_mm": [
+        13.7,
+        13.7,
+        9.060000000000002
+      ],
+      "step_sha256": "71c1bd1d7d0a7cdad09d09f6352eeb082f496de534acbc9833d3ad263acf9228"
+    },
+    {
+      "part": "cradle_post_1",
+      "operation": "fixture",
+      "frame": "leg_1_joint_1",
+      "step": "stand/cradle_post_1.step",
+      "nominal_bbox_xyz_mm": [
+        5.299999999999999,
+        5.300000000000001,
+        35.75
+      ],
+      "step_sha256": "941d72788ab0dbeb6f471ed0b54b02fecdb8e9ec22b74baf98ce90e7a29184e1"
+    },
+    {
+      "part": "cradle_post_2",
+      "operation": "fixture",
+      "frame": "leg_1_joint_1",
+      "step": "stand/cradle_post_2.step",
+      "nominal_bbox_xyz_mm": [
+        5.3,
+        5.299999999999997,
+        35.75
+      ],
+      "step_sha256": "f413e4fe4a9ef610682a76ee57c9caed96d182641992e49f98a875ee91c361c9"
+    },
+    {
+      "part": "base",
+      "operation": "fixture",
+      "frame": "leg_1_joint_1",
+      "step": "stand/base.step",
+      "nominal_bbox_xyz_mm": [
+        86.0,
+        68.0,
+        5.0
+      ],
+      "step_sha256": "132f486e4f0d980bd3e3400be3a570233e3a74f0a4e4cb6884a9e135645a7505"
+    },
+    {
+      "part": "motor_post_1",
+      "operation": "fixture",
+      "frame": "leg_1_joint_1",
+      "step": "stand/motor_post_1.step",
+      "nominal_bbox_xyz_mm": [
+        4.6000000000000005,
+        4.600000000000001,
+        37.0
+      ],
+      "step_sha256": "3836a2df05a0448191214d864c914d9b9d9dd7663a3cb4fb31f7cd207b01b4c4"
+    },
+    {
+      "part": "motor_post_2",
+      "operation": "fixture",
+      "frame": "leg_1_joint_1",
+      "step": "stand/motor_post_2.step",
+      "nominal_bbox_xyz_mm": [
+        4.600000000000001,
+        4.600000000000001,
+        37.0
+      ],
+      "step_sha256": "0b1f1c6185437ed961f090fa3c0f7b72b46a75a9a43e5362639e82518e27727e"
+    },
+    {
+      "part": "wire_clip_stand",
+      "operation": "fixture",
+      "frame": "leg_1_joint_1",
+      "step": "stand/wire_clip_stand.step",
+      "nominal_bbox_xyz_mm": [
+        10.900000200000001,
+        8.0500002,
+        22.570000200000003
+      ],
+      "step_sha256": "6640a51559a6c83357578bd31772f049e81f949a069b57fc8072e0f989086d44"
+    },
+    {
+      "part": "yaw_load_arm",
+      "operation": "fixture",
+      "frame": "leg_1_joint_1",
+      "step": "yaw_load/yaw_load_arm.step",
+      "nominal_bbox_xyz_mm": [
+        52.90000000000002,
+        20.3,
+        2.200000000000035
+      ],
+      "step_sha256": "b36efbd06817e02c69a9b404f85bb88d339330c179560c7bee2be99eb057414b"
+    },
+    {
+      "part": "yaw_load_arm_rear_jaw",
+      "operation": "fixture",
+      "frame": "leg_1_joint_1",
+      "step": "yaw_load/yaw_load_arm_rear_jaw.step",
+      "nominal_bbox_xyz_mm": [
+        6.450000000000021,
+        20.3,
+        2.200000000000035
+      ],
+      "step_sha256": "133bde3a4c2b278935ee089abd5764596febe0b0cb3a5672330b2c9af63aa778"
+    },
+    {
+      "part": "pitch_load_eye",
+      "operation": "fixture",
+      "frame": "leg_1_lower",
+      "step": "pitch_load/pitch_load_eye.step",
+      "nominal_bbox_xyz_mm": [
+        15.55,
+        6.35,
+        6.5833305094320025
+      ],
+      "step_sha256": "245c507920be1b4e5b2527d90d92715b7cb5059cc6f4681d1038ce1499f5ff2e"
+    },
+    {
+      "part": "pitch_stem_clamp_rear_jaw",
+      "operation": "fixture",
+      "frame": "leg_1_lower",
+      "step": "pitch_load/pitch_stem_clamp_rear_jaw.step",
+      "nominal_bbox_xyz_mm": [
+        11.5,
+        3.4999999999999996,
+        6.0
+      ],
+      "step_sha256": "d9fe4acc21f55615313a5be56bd9c7124def29956182147135751d077261e868"
+    }
+  ],
+  "fixture_checks": {
+    "yaw_installed": [
+      {
+        "yaw_clock_deg": 0.0,
+        "intersections": {
+          "diametric_ring": 130.94972365414273,
+          "bonded_hub": 16.590997433252767
+        }
+      },
+      {
+        "yaw_clock_deg": 10.0,
+        "intersections": {
+          "diametric_ring": 130.9497236541426,
+          "bonded_hub": 16.590997433252735
+        }
+      },
+      {
+        "yaw_clock_deg": 20.0,
+        "intersections": {
+          "diametric_ring": 130.9497236541426,
+          "bonded_hub": 16.590997433252717
+        }
+      },
+      {
+        "yaw_clock_deg": 30.0,
+        "intersections": {
+          "diametric_ring": 130.94972365414276,
+          "bonded_hub": 16.59099743325267
+        }
+      },
+      {
+        "yaw_clock_deg": 40.0,
+        "intersections": {
+          "diametric_ring": 130.94972365413517,
+          "bonded_hub": 16.590997433252703
+        }
+      },
+      {
+        "yaw_clock_deg": 50.0,
+        "intersections": {
+          "diametric_ring": 130.94972365413506,
+          "bonded_hub": 16.590997433252642
+        }
+      },
+      {
+        "yaw_clock_deg": 60.0,
+        "intersections": {
+          "reader_pcb": 0.23460063570152428,
+          "diametric_ring": 130.94972365413506,
+          "bonded_hub": 16.590997433252692
+        }
+      },
+      {
+        "yaw_clock_deg": 70.0,
+        "intersections": {
+          "reader_pcb": 1.6306673345678724,
+          "sensor_qfn": 2.2723996605170926,
+          "diametric_ring": 130.94972365414634,
+          "bonded_hub": 16.59099743325263
+        }
+      },
+      {
+        "yaw_clock_deg": 80.0,
+        "intersections": {
+          "reader_pcb": 2.735538314506723,
+          "sensor_qfn": 4.808576730530021,
+          "diametric_ring": 130.9497236541471,
+          "bonded_hub": 16.590997433252642
+        }
+      },
+      {
+        "yaw_clock_deg": 90.0,
+        "intersections": {
+          "reader_pcb": 3.1978162091480242,
+          "sensor_qfn": 4.443613050813644,
+          "diametric_ring": 130.9497236541376,
+          "bonded_hub": 16.590997433253285
+        }
+      },
+      {
+        "yaw_clock_deg": 100.0,
+        "intersections": {
+          "reader_pcb": 3.4804953004854395,
+          "sensor_qfn": 5.0685409357280715,
+          "diametric_ring": 130.9497236541471,
+          "bonded_hub": 16.590997433252628
+        }
+      },
+      {
+        "yaw_clock_deg": 110.0,
+        "intersections": {
+          "reader_pcb": 3.755153637559684,
+          "sensor_qfn": 5.653474785908531,
+          "diametric_ring": 130.9497236541467,
+          "bonded_hub": 16.59099743325263
+        }
+      },
+      {
+        "yaw_clock_deg": 120.0,
+        "intersections": {
+          "reader_pcb": 2.4293433119813104,
+          "sensor_qfn": 2.913702761994598,
+          "diametric_ring": 130.94972365413415,
+          "bonded_hub": 16.590997433252625
+        }
+      },
+      {
+        "yaw_clock_deg": 130.0,
+        "intersections": {
+          "reader_pcb": 0.6096530271634962,
+          "sensor_qfn": 0.11418610078599611,
+          "diametric_ring": 130.9497236541348,
+          "bonded_hub": 16.590997433252657
+        }
+      },
+      {
+        "yaw_clock_deg": 140.0,
+        "intersections": {
+          "reader_pcb": 0.009304100079792382,
+          "diametric_ring": 130.9497236541349,
+          "bonded_hub": 16.590997433252653
+        }
+      },
+      {
+        "yaw_clock_deg": 150.0,
+        "intersections": {
+          "reader_pcb": 0.3388061832933028,
+          "sensor_qfn": 1.254845840806349,
+          "diametric_ring": 130.9497236541349,
+          "bonded_hub": 16.590997433252543
+        }
+      },
+      {
+        "yaw_clock_deg": 160.0,
+        "intersections": {
+          "reader_pcb": 1.4948803645164408,
+          "sensor_qfn": 6.816668849764194,
+          "pcb_passives": 0.5685566680029258,
+          "diametric_ring": 130.9497236541351,
+          "bonded_hub": 16.59099743325266
+        }
+      },
+      {
+        "yaw_clock_deg": 170.0,
+        "intersections": {
+          "reader_pcb": 2.8943027408885253,
+          "sensor_qfn": 10.090500000000006,
+          "pcb_passives": 2.395008,
+          "solder_tail": 2.7852057411489444,
+          "diametric_ring": 130.9497236541352,
+          "bonded_hub": 16.590997433252667
+        }
+      },
+      {
+        "yaw_clock_deg": 180.0,
+        "intersections": {
+          "reader_pcb": 3.095599999999989,
+          "sensor_qfn": 10.090500000000006,
+          "pcb_passives": 2.395008,
+          "solder_tail": 2.7852057411489435,
+          "diametric_ring": 130.94972365413523,
+          "bonded_hub": 16.590997433252703
+        }
+      },
+      {
+        "yaw_clock_deg": 190.0,
+        "intersections": {
+          "reader_pcb": 2.8943027408885227,
+          "sensor_qfn": 10.090500000000006,
+          "pcb_passives": 2.395008,
+          "solder_tail": 2.7852057411489435,
+          "diametric_ring": 130.94972365413528,
+          "bonded_hub": 16.590997433252696
+        }
+      },
+      {
+        "yaw_clock_deg": 200.0,
+        "intersections": {
+          "reader_pcb": 1.4948803645164415,
+          "sensor_qfn": 6.816668849764195,
+          "pcb_passives": 0.5685566680029263,
+          "diametric_ring": 130.94972365413483,
+          "bonded_hub": 16.59099743325265
+        }
+      },
+      {
+        "yaw_clock_deg": 210.0,
+        "intersections": {
+          "reader_pcb": 0.33880618329330114,
+          "sensor_qfn": 1.2548458408063394,
+          "diametric_ring": 130.94972365413523,
+          "bonded_hub": 16.590997433252706
+        }
+      },
+      {
+        "yaw_clock_deg": 220.0,
+        "intersections": {
+          "reader_pcb": 0.009304100079792418,
+          "diametric_ring": 130.94972365413463,
+          "bonded_hub": 16.59099743325264
+        }
+      },
+      {
+        "yaw_clock_deg": 230.0,
+        "intersections": {
+          "reader_pcb": 0.6096530268626762,
+          "sensor_qfn": 0.11418610078599693,
+          "diametric_ring": 130.9497236541347,
+          "bonded_hub": 16.590997433252667
+        }
+      },
+      {
+        "yaw_clock_deg": 240.0,
+        "intersections": {
+          "reader_pcb": 2.429343305547113,
+          "sensor_qfn": 2.9137027631214023,
+          "diametric_ring": 130.94972365413406,
+          "bonded_hub": 16.59099743325264
+        }
+      },
+      {
+        "yaw_clock_deg": 250.0,
+        "intersections": {
+          "reader_pcb": 3.764334813059471,
+          "sensor_qfn": 5.653474779328927,
+          "diametric_ring": 130.94972365414654,
+          "bonded_hub": 16.59099743325263
+        }
+      },
+      {
+        "yaw_clock_deg": 260.0,
+        "intersections": {
+          "reader_pcb": 3.4804952993063134,
+          "sensor_qfn": 5.068540932906155,
+          "diametric_ring": 130.9497236541471,
+          "bonded_hub": 16.590997433252667
+        }
+      },
+      {
+        "yaw_clock_deg": 270.0,
+        "intersections": {
+          "reader_pcb": 3.1978162091480216,
+          "sensor_qfn": 4.443613050813639,
+          "diametric_ring": 130.94972365413767,
+          "bonded_hub": 16.59099743325326
+        }
+      },
+      {
+        "yaw_clock_deg": 280.0,
+        "intersections": {
+          "reader_pcb": 2.7355383137001716,
+          "sensor_qfn": 4.808576722286718,
+          "diametric_ring": 130.94972365414696,
+          "bonded_hub": 16.590997433252596
+        }
+      },
+      {
+        "yaw_clock_deg": 290.0,
+        "intersections": {
+          "reader_pcb": 1.6306673323160896,
+          "sensor_qfn": 2.272399650698172,
+          "diametric_ring": 130.94972365414677,
+          "bonded_hub": 16.5909974332527
+        }
+      },
+      {
+        "yaw_clock_deg": 300.0,
+        "intersections": {
+          "reader_pcb": 0.2346006359297072,
+          "diametric_ring": 130.94972365413503,
+          "bonded_hub": 16.590997433252703
+        }
+      },
+      {
+        "yaw_clock_deg": 310.0,
+        "intersections": {
+          "diametric_ring": 130.94972365413537,
+          "bonded_hub": 16.59099743325271
+        }
+      },
+      {
+        "yaw_clock_deg": 320.0,
+        "intersections": {
+          "diametric_ring": 130.94972365413508,
+          "bonded_hub": 16.590997433252667
+        }
+      },
+      {
+        "yaw_clock_deg": 330.0,
+        "intersections": {
+          "diametric_ring": 130.94972365414267,
+          "bonded_hub": 16.59099743325271
+        }
+      },
+      {
+        "yaw_clock_deg": 340.0,
+        "intersections": {
+          "diametric_ring": 130.9497236541425,
+          "bonded_hub": 16.590997433252724
+        }
+      },
+      {
+        "yaw_clock_deg": 350.0,
+        "intersections": {
+          "diametric_ring": 130.94972365414276,
+          "bonded_hub": 16.590997433252763
+        }
+      }
+    ],
+    "yaw_magnet_subassembly_removed": [
+      {
+        "yaw_clock_deg": 0.0,
+        "intersections": {}
+      },
+      {
+        "yaw_clock_deg": 10.0,
+        "intersections": {}
+      },
+      {
+        "yaw_clock_deg": 20.0,
+        "intersections": {}
+      },
+      {
+        "yaw_clock_deg": 30.0,
+        "intersections": {}
+      },
+      {
+        "yaw_clock_deg": 40.0,
+        "intersections": {}
+      },
+      {
+        "yaw_clock_deg": 50.0,
+        "intersections": {}
+      },
+      {
+        "yaw_clock_deg": 60.0,
+        "intersections": {
+          "reader_pcb": 0.23460063570152428
+        }
+      },
+      {
+        "yaw_clock_deg": 70.0,
+        "intersections": {
+          "reader_pcb": 1.6306673345678724,
+          "sensor_qfn": 2.2723996605170926
+        }
+      },
+      {
+        "yaw_clock_deg": 80.0,
+        "intersections": {
+          "reader_pcb": 2.735538314506723,
+          "sensor_qfn": 4.808576730530021
+        }
+      },
+      {
+        "yaw_clock_deg": 90.0,
+        "intersections": {
+          "reader_pcb": 3.1978162091480242,
+          "sensor_qfn": 4.443613050813644
+        }
+      },
+      {
+        "yaw_clock_deg": 100.0,
+        "intersections": {
+          "reader_pcb": 3.4804953004854395,
+          "sensor_qfn": 5.0685409357280715
+        }
+      },
+      {
+        "yaw_clock_deg": 110.0,
+        "intersections": {
+          "reader_pcb": 3.755153637559684,
+          "sensor_qfn": 5.653474785908531
+        }
+      },
+      {
+        "yaw_clock_deg": 120.0,
+        "intersections": {
+          "reader_pcb": 2.4293433119813104,
+          "sensor_qfn": 2.913702761994598
+        }
+      },
+      {
+        "yaw_clock_deg": 130.0,
+        "intersections": {
+          "reader_pcb": 0.6096530271634962,
+          "sensor_qfn": 0.11418610078599611
+        }
+      },
+      {
+        "yaw_clock_deg": 140.0,
+        "intersections": {
+          "reader_pcb": 0.009304100079792382
+        }
+      },
+      {
+        "yaw_clock_deg": 150.0,
+        "intersections": {
+          "reader_pcb": 0.3388061832933028,
+          "sensor_qfn": 1.254845840806349
+        }
+      },
+      {
+        "yaw_clock_deg": 160.0,
+        "intersections": {
+          "reader_pcb": 1.4948803645164408,
+          "sensor_qfn": 6.816668849764194,
+          "pcb_passives": 0.5685566680029258
+        }
+      },
+      {
+        "yaw_clock_deg": 170.0,
+        "intersections": {
+          "reader_pcb": 2.8943027408885253,
+          "sensor_qfn": 10.090500000000006,
+          "pcb_passives": 2.395008,
+          "solder_tail": 2.7852057411489444
+        }
+      },
+      {
+        "yaw_clock_deg": 180.0,
+        "intersections": {
+          "reader_pcb": 3.095599999999989,
+          "sensor_qfn": 10.090500000000006,
+          "pcb_passives": 2.395008,
+          "solder_tail": 2.7852057411489435
+        }
+      },
+      {
+        "yaw_clock_deg": 190.0,
+        "intersections": {
+          "reader_pcb": 2.8943027408885227,
+          "sensor_qfn": 10.090500000000006,
+          "pcb_passives": 2.395008,
+          "solder_tail": 2.7852057411489435
+        }
+      },
+      {
+        "yaw_clock_deg": 200.0,
+        "intersections": {
+          "reader_pcb": 1.4948803645164415,
+          "sensor_qfn": 6.816668849764195,
+          "pcb_passives": 0.5685566680029263
+        }
+      },
+      {
+        "yaw_clock_deg": 210.0,
+        "intersections": {
+          "reader_pcb": 0.33880618329330114,
+          "sensor_qfn": 1.2548458408063394
+        }
+      },
+      {
+        "yaw_clock_deg": 220.0,
+        "intersections": {
+          "reader_pcb": 0.009304100079792418
+        }
+      },
+      {
+        "yaw_clock_deg": 230.0,
+        "intersections": {
+          "reader_pcb": 0.6096530268626762,
+          "sensor_qfn": 0.11418610078599693
+        }
+      },
+      {
+        "yaw_clock_deg": 240.0,
+        "intersections": {
+          "reader_pcb": 2.429343305547113,
+          "sensor_qfn": 2.9137027631214023
+        }
+      },
+      {
+        "yaw_clock_deg": 250.0,
+        "intersections": {
+          "reader_pcb": 3.764334813059471,
+          "sensor_qfn": 5.653474779328927
+        }
+      },
+      {
+        "yaw_clock_deg": 260.0,
+        "intersections": {
+          "reader_pcb": 3.4804952993063134,
+          "sensor_qfn": 5.068540932906155
+        }
+      },
+      {
+        "yaw_clock_deg": 270.0,
+        "intersections": {
+          "reader_pcb": 3.1978162091480216,
+          "sensor_qfn": 4.443613050813639
+        }
+      },
+      {
+        "yaw_clock_deg": 280.0,
+        "intersections": {
+          "reader_pcb": 2.7355383137001716,
+          "sensor_qfn": 4.808576722286718
+        }
+      },
+      {
+        "yaw_clock_deg": 290.0,
+        "intersections": {
+          "reader_pcb": 1.6306673323160896,
+          "sensor_qfn": 2.272399650698172
+        }
+      },
+      {
+        "yaw_clock_deg": 300.0,
+        "intersections": {
+          "reader_pcb": 0.2346006359297072
+        }
+      },
+      {
+        "yaw_clock_deg": 310.0,
+        "intersections": {}
+      },
+      {
+        "yaw_clock_deg": 320.0,
+        "intersections": {}
+      },
+      {
+        "yaw_clock_deg": 330.0,
+        "intersections": {}
+      },
+      {
+        "yaw_clock_deg": 340.0,
+        "intersections": {}
+      },
+      {
+        "yaw_clock_deg": 350.0,
+        "intersections": {}
+      }
+    ],
+    "yaw_insertion_trials": [
+      {
+        "yaw_clock_deg": 0.0,
+        "jaws": {
+          "yaw_front": {
+            "samples": 25,
+            "intersections": []
+          },
+          "yaw_rear": {
+            "samples": 25,
+            "intersections": [
+              {
+                "offset_mm": 2.0,
+                "intersections": {
+                  "reader_pcb": 0.042965531954446745
+                }
+              },
+              {
+                "offset_mm": 2.5,
+                "intersections": {
+                  "reader_pcb": 0.25156347224089387,
+                  "sensor_qfn": 1.1013084923064227
+                }
+              },
+              {
+                "offset_mm": 3.0,
+                "intersections": {
+                  "reader_pcb": 0.46956347224089295,
+                  "sensor_qfn": 2.7288084923064235
+                }
+              },
+              {
+                "offset_mm": 3.5,
+                "intersections": {
+                  "reader_pcb": 0.6875634722408923,
+                  "sensor_qfn": 4.3563084923064235
+                }
+              },
+              {
+                "offset_mm": 4.0,
+                "intersections": {
+                  "reader_pcb": 0.9055634722408915,
+                  "sensor_qfn": 5.983808492306428
+                }
+              },
+              {
+                "offset_mm": 4.5,
+                "intersections": {
+                  "reader_pcb": 1.093632310597835,
+                  "sensor_qfn": 7.6113084923064305
+                }
+              },
+              {
+                "offset_mm": 5.0,
+                "intersections": {
+                  "reader_pcb": 1.1326946857606988,
+                  "sensor_qfn": 8.316202228796785
+                }
+              },
+              {
+                "offset_mm": 5.5,
+                "intersections": {
+                  "reader_pcb": 1.1326946857606985,
+                  "sensor_qfn": 7.540393736490359
+                }
+              },
+              {
+                "offset_mm": 6.0,
+                "intersections": {
+                  "reader_pcb": 1.1326946857606988,
+                  "sensor_qfn": 5.912893736490357,
+                  "pcb_passives": 0.010524633029945664
+                }
+              },
+              {
+                "offset_mm": 6.5,
+                "intersections": {
+                  "reader_pcb": 1.1326946857606988,
+                  "sensor_qfn": 4.285393736490358,
+                  "pcb_passives": 0.5382004689086863
+                }
+              },
+              {
+                "offset_mm": 7.0,
+                "intersections": {
+                  "reader_pcb": 1.1326946857606988,
+                  "sensor_qfn": 2.6578937364903554,
+                  "pcb_passives": 1.0926004689086863
+                }
+              },
+              {
+                "offset_mm": 7.5,
+                "intersections": {
+                  "reader_pcb": 1.1326946857606985,
+                  "sensor_qfn": 1.030393736490356,
+                  "pcb_passives": 1.6470004689086855
+                }
+              },
+              {
+                "offset_mm": 8.0,
+                "intersections": {
+                  "reader_pcb": 1.1326946857606988,
+                  "sensor_qfn": 0.0015486399571259049,
+                  "pcb_passives": 2.2014004689086852
+                }
+              },
+              {
+                "offset_mm": 8.5,
+                "intersections": {
+                  "reader_pcb": 1.1326946857606985,
+                  "pcb_passives": 2.3920870820118263
+                }
+              },
+              {
+                "offset_mm": 9.0,
+                "intersections": {
+                  "reader_pcb": 1.1174689841811887,
+                  "pcb_passives": 1.9051093286318017,
+                  "solder_tail": 0.11286192632098861
+                }
+              },
+              {
+                "offset_mm": 9.5,
+                "intersections": {
+                  "reader_pcb": 0.9247312135198041,
+                  "pcb_passives": 1.350709328631801,
+                  "solder_tail": 0.7317967271500034
+                }
+              },
+              {
+                "offset_mm": 10.0,
+                "intersections": {
+                  "reader_pcb": 0.706731213519805,
+                  "pcb_passives": 0.7963093286318019,
+                  "solder_tail": 1.3507315279807646
+                }
+              },
+              {
+                "offset_mm": 10.5,
+                "intersections": {
+                  "reader_pcb": 0.488731213519806,
+                  "pcb_passives": 0.24190932863180015,
+                  "solder_tail": 1.9696663287062082
+                }
+              },
+              {
+                "offset_mm": 11.0,
+                "intersections": {
+                  "reader_pcb": 0.2707312135198069,
+                  "solder_tail": 2.5886011296146405
+                }
+              },
+              {
+                "offset_mm": 11.5,
+                "intersections": {
+                  "reader_pcb": 0.06208800204197706,
+                  "solder_tail": 2.697762211042634
+                }
+              },
+              {
+                "offset_mm": 12.0,
+                "intersections": {
+                  "reader_pcb": 0.00047289533099640165,
+                  "solder_tail": 2.078826986293568
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "yaw_clock_deg": 10.0,
+        "jaws": {
+          "yaw_front": {
+            "samples": 25,
+            "intersections": []
+          },
+          "yaw_rear": {
+            "samples": 25,
+            "intersections": [
+              {
+                "offset_mm": 2.0,
+                "intersections": {
+                  "reader_pcb": 0.0335798345479495
+                }
+              },
+              {
+                "offset_mm": 2.5,
+                "intersections": {
+                  "reader_pcb": 0.22834300934167878,
+                  "sensor_qfn": 0.9294257006637194
+                }
+              },
+              {
+                "offset_mm": 3.0,
+                "intersections": {
+                  "reader_pcb": 0.44009439833648145,
+                  "sensor_qfn": 2.5109298534759596
+                }
+              },
+              {
+                "offset_mm": 3.5,
+                "intersections": {
+                  "reader_pcb": 0.6513071644717774,
+                  "sensor_qfn": 4.088536649965697
+                }
+              },
+              {
+                "offset_mm": 4.0,
+                "intersections": {
+                  "reader_pcb": 0.8619789373034596,
+                  "sensor_qfn": 5.662230921585908
+                }
+              },
+              {
+                "offset_mm": 4.5,
+                "intersections": {
+                  "reader_pcb": 1.0570850114654873,
+                  "sensor_qfn": 7.23199503410479
+                }
+              },
+              {
+                "offset_mm": 5.0,
+                "intersections": {
+                  "reader_pcb": 1.12332550566766,
+                  "sensor_qfn": 8.252710381764723
+                }
+              },
+              {
+                "offset_mm": 5.5,
+                "intersections": {
+                  "reader_pcb": 1.153772879021879,
+                  "sensor_qfn": 8.101293635190325
+                }
+              },
+              {
+                "offset_mm": 6.0,
+                "intersections": {
+                  "reader_pcb": 1.1663259247007645,
+                  "sensor_qfn": 6.695355467224364
+                }
+              },
+              {
+                "offset_mm": 6.5,
+                "intersections": {
+                  "reader_pcb": 1.1727014150284736,
+                  "sensor_qfn": 5.179433759082901,
+                  "pcb_passives": 0.31872472181994166
+                }
+              },
+              {
+                "offset_mm": 7.0,
+                "intersections": {
+                  "reader_pcb": 1.1797922198571984,
+                  "sensor_qfn": 3.671372216680124,
+                  "pcb_passives": 0.8457861920630522
+                }
+              },
+              {
+                "offset_mm": 7.5,
+                "intersections": {
+                  "reader_pcb": 1.187675235423595,
+                  "sensor_qfn": 2.171422390357349,
+                  "pcb_passives": 1.372480119989869
+                }
+              },
+              {
+                "offset_mm": 8.0,
+                "intersections": {
+                  "reader_pcb": 1.1964413434057914,
+                  "sensor_qfn": 0.8379129183082108,
+                  "pcb_passives": 1.8977821365036818
+                }
+              },
+              {
+                "offset_mm": 8.5,
+                "intersections": {
+                  "reader_pcb": 1.206209639891514,
+                  "sensor_qfn": 0.2780862878042769,
+                  "pcb_passives": 2.3182840972478123
+                }
+              },
+              {
+                "offset_mm": 9.0,
+                "intersections": {
+                  "reader_pcb": 1.2171430709722892,
+                  "sensor_qfn": 0.04745317331634514,
+                  "pcb_passives": 2.2509101657096067
+                }
+              },
+              {
+                "offset_mm": 9.5,
+                "intersections": {
+                  "reader_pcb": 1.1322522867417277,
+                  "pcb_passives": 1.8900567620935897,
+                  "solder_tail": 0.2906388004615569
+                }
+              },
+              {
+                "offset_mm": 10.0,
+                "intersections": {
+                  "reader_pcb": 0.9839398685668865,
+                  "pcb_passives": 1.4325708614707442,
+                  "solder_tail": 0.8712779143995341
+                }
+              },
+              {
+                "offset_mm": 10.5,
+                "intersections": {
+                  "reader_pcb": 0.8056799933236214,
+                  "pcb_passives": 0.9388507210302149,
+                  "solder_tail": 1.450316864495815
+                }
+              },
+              {
+                "offset_mm": 11.0,
+                "intersections": {
+                  "reader_pcb": 0.6188420585611585,
+                  "pcb_passives": 0.4697429801007153,
+                  "solder_tail": 2.027737400162532
+                }
+              },
+              {
+                "offset_mm": 11.5,
+                "intersections": {
+                  "reader_pcb": 0.4319217388194331,
+                  "pcb_passives": 0.20856405268127537,
+                  "solder_tail": 2.601941833700825
+                }
+              },
+              {
+                "offset_mm": 12.0,
+                "intersections": {
+                  "reader_pcb": 0.29643846311275157,
+                  "pcb_passives": 0.07554997560487049,
+                  "solder_tail": 2.768657362509886
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "yaw_clock_deg": 20.0,
+        "jaws": {
+          "yaw_front": {
+            "samples": 25,
+            "intersections": []
+          },
+          "yaw_rear": {
+            "samples": 25,
+            "intersections": [
+              {
+                "offset_mm": 2.0,
+                "intersections": {
+                  "reader_pcb": 0.010774395768084408
+                }
+              },
+              {
+                "offset_mm": 2.5,
+                "intersections": {
+                  "reader_pcb": 0.16378534899227268,
+                  "sensor_qfn": 0.4863134898886835
+                }
+              },
+              {
+                "offset_mm": 3.0,
+                "intersections": {
+                  "reader_pcb": 0.353229675533333,
+                  "sensor_qfn": 1.8687855684021826
+                }
+              },
+              {
+                "offset_mm": 3.5,
+                "intersections": {
+                  "reader_pcb": 0.5444104926841384,
+                  "sensor_qfn": 3.2992863527793546
+                }
+              },
+              {
+                "offset_mm": 4.0,
+                "intersections": {
+                  "reader_pcb": 0.7333870722074171,
+                  "sensor_qfn": 4.713939998894219
+                }
+              },
+              {
+                "offset_mm": 4.5,
+                "intersections": {
+                  "reader_pcb": 0.9201130257128085,
+                  "sensor_qfn": 6.112456003756647
+                }
+              },
+              {
+                "offset_mm": 5.0,
+                "intersections": {
+                  "reader_pcb": 1.0426197564371746,
+                  "sensor_qfn": 7.460546288700743
+                }
+              },
+              {
+                "offset_mm": 5.5,
+                "intersections": {
+                  "reader_pcb": 1.1167371049438186,
+                  "sensor_qfn": 8.249052384891696
+                }
+              },
+              {
+                "offset_mm": 6.0,
+                "intersections": {
+                  "reader_pcb": 1.175653753837545,
+                  "sensor_qfn": 8.26377475009383
+                }
+              },
+              {
+                "offset_mm": 6.5,
+                "intersections": {
+                  "reader_pcb": 1.2279547823146633,
+                  "sensor_qfn": 7.647915324846944,
+                  "pcb_passives": 0.007338640557704832
+                }
+              },
+              {
+                "offset_mm": 7.0,
+                "intersections": {
+                  "reader_pcb": 1.2815533465686861,
+                  "sensor_qfn": 6.7537798753767175,
+                  "pcb_passives": 0.2126036802794451
+                }
+              },
+              {
+                "offset_mm": 7.5,
+                "intersections": {
+                  "reader_pcb": 1.3071973642311865,
+                  "sensor_qfn": 5.816780628251658,
+                  "pcb_passives": 0.5625445747609726
+                }
+              },
+              {
+                "offset_mm": 8.0,
+                "intersections": {
+                  "reader_pcb": 1.318600326867024,
+                  "sensor_qfn": 4.718202574760827,
+                  "pcb_passives": 0.9853005062866287
+                }
+              },
+              {
+                "offset_mm": 8.5,
+                "intersections": {
+                  "reader_pcb": 1.3339116099602564,
+                  "sensor_qfn": 3.573565014555143,
+                  "pcb_passives": 1.4127954565513021
+                }
+              },
+              {
+                "offset_mm": 9.0,
+                "intersections": {
+                  "reader_pcb": 1.376964443617385,
+                  "sensor_qfn": 2.6060166634697763,
+                  "pcb_passives": 1.827656587295038
+                }
+              },
+              {
+                "offset_mm": 9.5,
+                "intersections": {
+                  "reader_pcb": 1.45160152929566,
+                  "sensor_qfn": 1.7971693104118107,
+                  "pcb_passives": 2.116887416976784
+                }
+              },
+              {
+                "offset_mm": 10.0,
+                "intersections": {
+                  "reader_pcb": 1.530958562498007,
+                  "sensor_qfn": 1.0384551664177362,
+                  "pcb_passives": 2.2708280920046944
+                }
+              },
+              {
+                "offset_mm": 10.5,
+                "intersections": {
+                  "reader_pcb": 1.6004068377958796,
+                  "sensor_qfn": 0.2804208747101154,
+                  "pcb_passives": 2.2754654707711732,
+                  "solder_tail": 0.05340420394484913
+                }
+              },
+              {
+                "offset_mm": 11.0,
+                "intersections": {
+                  "reader_pcb": 1.6050240861286507,
+                  "pcb_passives": 2.1655186027833184,
+                  "solder_tail": 0.316921481724244
+                }
+              },
+              {
+                "offset_mm": 11.5,
+                "intersections": {
+                  "reader_pcb": 1.4297384197442005,
+                  "pcb_passives": 2.0000051611626164,
+                  "solder_tail": 0.7324943114145789
+                }
+              },
+              {
+                "offset_mm": 12.0,
+                "intersections": {
+                  "reader_pcb": 1.213880226842298,
+                  "pcb_passives": 1.5854901940723805,
+                  "solder_tail": 1.2028807513471027
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "yaw_clock_deg": 30.0,
+        "jaws": {
+          "yaw_front": {
+            "samples": 25,
+            "intersections": []
+          },
+          "yaw_rear": {
+            "samples": 25,
+            "intersections": [
+              {
+                "offset_mm": 2.5,
+                "intersections": {
+                  "reader_pcb": 0.08467348447779924,
+                  "sensor_qfn": 0.06175817214032181
+                }
+              },
+              {
+                "offset_mm": 3.0,
+                "intersections": {
+                  "reader_pcb": 0.2223212693438973,
+                  "sensor_qfn": 0.9065064269685684
+                }
+              },
+              {
+                "offset_mm": 3.5,
+                "intersections": {
+                  "reader_pcb": 0.3868120036063044,
+                  "sensor_qfn": 2.030407893168606
+                }
+              },
+              {
+                "offset_mm": 4.0,
+                "intersections": {
+                  "reader_pcb": 0.5684575230165324,
+                  "sensor_qfn": 3.1939579139077625
+                }
+              },
+              {
+                "offset_mm": 4.5,
+                "intersections": {
+                  "reader_pcb": 0.7995284287889467,
+                  "sensor_qfn": 4.387382931829002
+                }
+              },
+              {
+                "offset_mm": 5.0,
+                "intersections": {
+                  "reader_pcb": 1.0847891791423674,
+                  "sensor_qfn": 5.6257529476176
+                }
+              },
+              {
+                "offset_mm": 5.5,
+                "intersections": {
+                  "reader_pcb": 1.393406942471927,
+                  "sensor_qfn": 6.911635082870163
+                }
+              },
+              {
+                "offset_mm": 6.0,
+                "intersections": {
+                  "reader_pcb": 1.7320817878997983,
+                  "sensor_qfn": 8.135834452199006
+                }
+              },
+              {
+                "offset_mm": 6.5,
+                "intersections": {
+                  "reader_pcb": 2.06010108557043,
+                  "sensor_qfn": 9.155065829047661
+                }
+              },
+              {
+                "offset_mm": 7.0,
+                "intersections": {
+                  "reader_pcb": 2.320037759254222,
+                  "sensor_qfn": 9.246010679497443
+                }
+              },
+              {
+                "offset_mm": 7.5,
+                "intersections": {
+                  "reader_pcb": 2.4809764304209807,
+                  "sensor_qfn": 8.249644238903281,
+                  "pcb_passives": 0.0749272501067865
+                }
+              },
+              {
+                "offset_mm": 8.0,
+                "intersections": {
+                  "reader_pcb": 2.5818931397642926,
+                  "sensor_qfn": 6.856310617544159,
+                  "pcb_passives": 0.3921949263521854
+                }
+              },
+              {
+                "offset_mm": 8.5,
+                "intersections": {
+                  "reader_pcb": 2.655918518892806,
+                  "sensor_qfn": 5.371567404472408,
+                  "pcb_passives": 0.8287453448835337
+                }
+              },
+              {
+                "offset_mm": 9.0,
+                "intersections": {
+                  "reader_pcb": 2.7324569009854978,
+                  "sensor_qfn": 3.7896564191399937,
+                  "pcb_passives": 1.2336667640269086
+                }
+              },
+              {
+                "offset_mm": 9.5,
+                "intersections": {
+                  "reader_pcb": 2.7947085256524566,
+                  "sensor_qfn": 2.1473291352679906,
+                  "pcb_passives": 1.6077085175089159
+                }
+              },
+              {
+                "offset_mm": 10.0,
+                "intersections": {
+                  "reader_pcb": 2.73046746328449,
+                  "sensor_qfn": 0.8776312782230475,
+                  "pcb_passives": 1.8611308084846083
+                }
+              },
+              {
+                "offset_mm": 10.5,
+                "intersections": {
+                  "reader_pcb": 2.6280679776155593,
+                  "sensor_qfn": 0.14920181595343962,
+                  "pcb_passives": 1.8241300198566441,
+                  "solder_tail": 0.014380482438336527
+                }
+              },
+              {
+                "offset_mm": 11.0,
+                "intersections": {
+                  "reader_pcb": 2.347988553784956,
+                  "pcb_passives": 1.5672312698044384,
+                  "solder_tail": 0.10426721798026889
+                }
+              },
+              {
+                "offset_mm": 11.5,
+                "intersections": {
+                  "reader_pcb": 1.9020829902919159,
+                  "pcb_passives": 1.133064425923039,
+                  "solder_tail": 0.10630866696634432
+                }
+              },
+              {
+                "offset_mm": 12.0,
+                "intersections": {
+                  "reader_pcb": 1.3901579981691763,
+                  "pcb_passives": 0.680896597554228,
+                  "solder_tail": 0.1805521065905729
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "yaw_clock_deg": 40.0,
+        "jaws": {
+          "yaw_front": {
+            "samples": 25,
+            "intersections": []
+          },
+          "yaw_rear": {
+            "samples": 25,
+            "intersections": [
+              {
+                "offset_mm": 2.0,
+                "intersections": {
+                  "reader_pcb": 0.005019176034988554
+                }
+              },
+              {
+                "offset_mm": 2.5,
+                "intersections": {
+                  "reader_pcb": 0.1800423859854141
+                }
+              },
+              {
+                "offset_mm": 3.0,
+                "intersections": {
+                  "reader_pcb": 0.5563604300953505,
+                  "sensor_qfn": 0.38072092606335134
+                }
+              },
+              {
+                "offset_mm": 3.5,
+                "intersections": {
+                  "reader_pcb": 0.9633264685992307,
+                  "sensor_qfn": 1.6628960961291837
+                }
+              },
+              {
+                "offset_mm": 4.0,
+                "intersections": {
+                  "reader_pcb": 1.3612750016594193,
+                  "sensor_qfn": 3.066735588189107
+                }
+              },
+              {
+                "offset_mm": 4.5,
+                "intersections": {
+                  "reader_pcb": 1.785659910563421,
+                  "sensor_qfn": 4.359528087027838
+                }
+              },
+              {
+                "offset_mm": 5.0,
+                "intersections": {
+                  "reader_pcb": 2.283345529783212,
+                  "sensor_qfn": 5.545792333791483
+                }
+              },
+              {
+                "offset_mm": 5.5,
+                "intersections": {
+                  "reader_pcb": 2.7102836815449685,
+                  "sensor_qfn": 6.631307156278304
+                }
+              },
+              {
+                "offset_mm": 6.0,
+                "intersections": {
+                  "reader_pcb": 3.055769804937461,
+                  "sensor_qfn": 7.381640343912892,
+                  "pcb_passives": 0.01339826798807723
+                }
+              },
+              {
+                "offset_mm": 6.5,
+                "intersections": {
+                  "reader_pcb": 3.3451688294924393,
+                  "sensor_qfn": 7.299828786050272,
+                  "pcb_passives": 0.1056502796808943
+                }
+              },
+              {
+                "offset_mm": 7.0,
+                "intersections": {
+                  "reader_pcb": 3.5892035361169654,
+                  "sensor_qfn": 6.306355057254626,
+                  "pcb_passives": 0.2857355568188751
+                }
+              },
+              {
+                "offset_mm": 7.5,
+                "intersections": {
+                  "reader_pcb": 3.755574855919362,
+                  "sensor_qfn": 4.83063303606361,
+                  "pcb_passives": 0.5578389662671525
+                }
+              },
+              {
+                "offset_mm": 8.0,
+                "intersections": {
+                  "reader_pcb": 3.804514284792749,
+                  "sensor_qfn": 3.2850683416891835,
+                  "pcb_passives": 0.743320291382004
+                }
+              },
+              {
+                "offset_mm": 8.5,
+                "intersections": {
+                  "reader_pcb": 3.7061334953888485,
+                  "sensor_qfn": 1.959222487925908,
+                  "pcb_passives": 0.7840933118116602
+                }
+              },
+              {
+                "offset_mm": 9.0,
+                "intersections": {
+                  "reader_pcb": 3.4151287055766355,
+                  "sensor_qfn": 0.8585286652928443,
+                  "pcb_passives": 0.7706950405235753,
+                  "solder_tail": 0.15389036290434593
+                }
+              },
+              {
+                "offset_mm": 9.5,
+                "intersections": {
+                  "reader_pcb": 2.917315110189664,
+                  "sensor_qfn": 0.16833288884182254,
+                  "pcb_passives": 0.6784430302124039,
+                  "solder_tail": 0.44773839010290817
+                }
+              },
+              {
+                "offset_mm": 10.0,
+                "intersections": {
+                  "reader_pcb": 2.297466860451919,
+                  "pcb_passives": 0.4983577540613071,
+                  "solder_tail": 0.5246538366617793
+                }
+              },
+              {
+                "offset_mm": 10.5,
+                "intersections": {
+                  "reader_pcb": 1.6832600053551925,
+                  "pcb_passives": 0.22625434541430106,
+                  "solder_tail": 0.524687058507617
+                }
+              },
+              {
+                "offset_mm": 11.0,
+                "intersections": {
+                  "reader_pcb": 1.0900994811277145,
+                  "pcb_passives": 0.040773018672746485,
+                  "solder_tail": 0.5246870585076185
+                }
+              },
+              {
+                "offset_mm": 11.5,
+                "intersections": {
+                  "reader_pcb": 0.5577459900056737,
+                  "solder_tail": 0.5246870585076187
+                }
+              },
+              {
+                "offset_mm": 12.0,
+                "intersections": {
+                  "reader_pcb": 0.1736854732144194,
+                  "solder_tail": 0.3707966860060272
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "yaw_clock_deg": 50.0,
+        "jaws": {
+          "yaw_front": {
+            "samples": 25,
+            "intersections": []
+          },
+          "yaw_rear": {
+            "samples": 25,
+            "intersections": [
+              {
+                "offset_mm": 1.0,
+                "intersections": {
+                  "reader_pcb": 0.024423639889193043
+                }
+              },
+              {
+                "offset_mm": 1.5,
+                "intersections": {
+                  "reader_pcb": 0.13986171969550806,
+                  "sensor_qfn": 0.006733241167235512
+                }
+              },
+              {
+                "offset_mm": 2.0,
+                "intersections": {
+                  "reader_pcb": 0.419147754947441,
+                  "sensor_qfn": 0.1570834989388451
+                }
+              },
+              {
+                "offset_mm": 2.5,
+                "intersections": {
+                  "reader_pcb": 0.9125771123210517,
+                  "sensor_qfn": 0.5293189182007595
+                }
+              },
+              {
+                "offset_mm": 3.0,
+                "intersections": {
+                  "reader_pcb": 1.527335586979316,
+                  "sensor_qfn": 1.274203568312797
+                }
+              },
+              {
+                "offset_mm": 3.5,
+                "intersections": {
+                  "reader_pcb": 2.172885168338793,
+                  "sensor_qfn": 2.498569874774528
+                }
+              },
+              {
+                "offset_mm": 4.0,
+                "intersections": {
+                  "reader_pcb": 2.7829151132983823,
+                  "sensor_qfn": 3.6536117250677465
+                }
+              },
+              {
+                "offset_mm": 4.5,
+                "intersections": {
+                  "reader_pcb": 3.2916209615021184,
+                  "sensor_qfn": 4.311927948988596,
+                  "pcb_passives": 0.008423232023293616
+                }
+              },
+              {
+                "offset_mm": 5.0,
+                "intersections": {
+                  "reader_pcb": 3.620069382722508,
+                  "sensor_qfn": 4.458184004386199,
+                  "pcb_passives": 0.09100212890661358
+                }
+              },
+              {
+                "offset_mm": 5.5,
+                "intersections": {
+                  "reader_pcb": 3.680412272398052,
+                  "sensor_qfn": 4.1197742610985335,
+                  "pcb_passives": 0.2615945219336463
+                }
+              },
+              {
+                "offset_mm": 6.0,
+                "intersections": {
+                  "reader_pcb": 3.5000908810698395,
+                  "sensor_qfn": 3.374889598165965,
+                  "pcb_passives": 0.47579225065637365
+                }
+              },
+              {
+                "offset_mm": 6.5,
+                "intersections": {
+                  "reader_pcb": 3.1855431503567813,
+                  "sensor_qfn": 2.1564836414558712,
+                  "pcb_passives": 0.6782462556318087
+                }
+              },
+              {
+                "offset_mm": 7.0,
+                "intersections": {
+                  "reader_pcb": 2.8289747097050357,
+                  "sensor_qfn": 0.9954814403638278,
+                  "pcb_passives": 0.775850592745883
+                }
+              },
+              {
+                "offset_mm": 7.5,
+                "intersections": {
+                  "reader_pcb": 2.4499447672618535,
+                  "sensor_qfn": 0.3304320026662992,
+                  "pcb_passives": 0.7723325399508616
+                }
+              },
+              {
+                "offset_mm": 8.0,
+                "intersections": {
+                  "reader_pcb": 1.9794463351020117,
+                  "sensor_qfn": 0.033825690462539026,
+                  "pcb_passives": 0.6897536440606657
+                }
+              },
+              {
+                "offset_mm": 8.5,
+                "intersections": {
+                  "reader_pcb": 1.444171929516357,
+                  "pcb_passives": 0.5191612545930796
+                }
+              },
+              {
+                "offset_mm": 9.0,
+                "intersections": {
+                  "reader_pcb": 1.0192668348710037,
+                  "pcb_passives": 0.30496352211377736
+                }
+              },
+              {
+                "offset_mm": 9.5,
+                "intersections": {
+                  "reader_pcb": 0.7062560772240466,
+                  "pcb_passives": 0.10250951771353048
+                }
+              },
+              {
+                "offset_mm": 10.0,
+                "intersections": {
+                  "reader_pcb": 0.41468832705484915,
+                  "pcb_passives": 0.004905179188945923
+                }
+              },
+              {
+                "offset_mm": 10.5,
+                "intersections": {
+                  "reader_pcb": 0.15596191742135498
+                }
+              },
+              {
+                "offset_mm": 11.0,
+                "intersections": {
+                  "reader_pcb": 0.01849783826693595
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "yaw_clock_deg": 310.0,
+        "jaws": {
+          "yaw_front": {
+            "samples": 25,
+            "intersections": []
+          },
+          "yaw_rear": {
+            "samples": 25,
+            "intersections": [
+              {
+                "offset_mm": 1.0,
+                "intersections": {
+                  "reader_pcb": 0.024423640113922486
+                }
+              },
+              {
+                "offset_mm": 1.5,
+                "intersections": {
+                  "reader_pcb": 0.13986171937966765,
+                  "sensor_qfn": 0.0067332252303812755
+                }
+              },
+              {
+                "offset_mm": 2.0,
+                "intersections": {
+                  "reader_pcb": 0.4191477539853831,
+                  "sensor_qfn": 0.1570834922206924
+                }
+              },
+              {
+                "offset_mm": 2.5,
+                "intersections": {
+                  "reader_pcb": 0.9125771090752958,
+                  "sensor_qfn": 0.5293189207088362
+                }
+              },
+              {
+                "offset_mm": 3.0,
+                "intersections": {
+                  "reader_pcb": 1.5273355819712642,
+                  "sensor_qfn": 1.2742035941525611
+                }
+              },
+              {
+                "offset_mm": 3.5,
+                "intersections": {
+                  "reader_pcb": 2.1728851629064034,
+                  "sensor_qfn": 2.4985699233630716
+                }
+              },
+              {
+                "offset_mm": 4.0,
+                "intersections": {
+                  "reader_pcb": 2.7829151114038435,
+                  "sensor_qfn": 3.653611773202771
+                }
+              },
+              {
+                "offset_mm": 4.5,
+                "intersections": {
+                  "reader_pcb": 3.291620960982675,
+                  "sensor_qfn": 4.311927948848645,
+                  "pcb_passives": 0.008423232023293505
+                }
+              },
+              {
+                "offset_mm": 5.0,
+                "intersections": {
+                  "reader_pcb": 3.6200693827224675,
+                  "sensor_qfn": 4.458184003780686,
+                  "pcb_passives": 0.09100212890661334
+                }
+              },
+              {
+                "offset_mm": 5.5,
+                "intersections": {
+                  "reader_pcb": 3.680412272398032,
+                  "sensor_qfn": 4.119774261187252,
+                  "pcb_passives": 0.2615945220861207
+                }
+              },
+              {
+                "offset_mm": 6.0,
+                "intersections": {
+                  "reader_pcb": 3.5000908810697933,
+                  "sensor_qfn": 3.374889602318372,
+                  "pcb_passives": 0.475792249957253
+                }
+              },
+              {
+                "offset_mm": 6.5,
+                "intersections": {
+                  "reader_pcb": 3.1855431518354824,
+                  "sensor_qfn": 2.156483646350244,
+                  "pcb_passives": 0.678246254560582
+                }
+              },
+              {
+                "offset_mm": 7.0,
+                "intersections": {
+                  "reader_pcb": 2.8289747136457217,
+                  "sensor_qfn": 0.9954814422366008,
+                  "pcb_passives": 0.7758505913800605
+                }
+              },
+              {
+                "offset_mm": 7.5,
+                "intersections": {
+                  "reader_pcb": 2.4499447725450385,
+                  "sensor_qfn": 0.3304320031631507,
+                  "pcb_passives": 0.7723325385932552
+                }
+              },
+              {
+                "offset_mm": 8.0,
+                "intersections": {
+                  "reader_pcb": 1.9794463398025663,
+                  "sensor_qfn": 0.03382568959511419,
+                  "pcb_passives": 0.6897536429104754
+                }
+              },
+              {
+                "offset_mm": 8.5,
+                "intersections": {
+                  "reader_pcb": 1.4441719318697193,
+                  "pcb_passives": 0.5191612541630379
+                }
+              },
+              {
+                "offset_mm": 9.0,
+                "intersections": {
+                  "reader_pcb": 1.019266836453377,
+                  "pcb_passives": 0.30496352162153617
+                }
+              },
+              {
+                "offset_mm": 9.5,
+                "intersections": {
+                  "reader_pcb": 0.7062560791185688,
+                  "pcb_passives": 0.10250951771353053
+                }
+              },
+              {
+                "offset_mm": 10.0,
+                "intersections": {
+                  "reader_pcb": 0.4146883273295418,
+                  "pcb_passives": 0.004905179188946041
+                }
+              },
+              {
+                "offset_mm": 10.5,
+                "intersections": {
+                  "reader_pcb": 0.15596191742135374
+                }
+              },
+              {
+                "offset_mm": 11.0,
+                "intersections": {
+                  "reader_pcb": 0.0184978382669358
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "yaw_clock_deg": 320.0,
+        "jaws": {
+          "yaw_front": {
+            "samples": 25,
+            "intersections": []
+          },
+          "yaw_rear": {
+            "samples": 25,
+            "intersections": [
+              {
+                "offset_mm": 2.0,
+                "intersections": {
+                  "reader_pcb": 0.005019176034988664
+                }
+              },
+              {
+                "offset_mm": 2.5,
+                "intersections": {
+                  "reader_pcb": 0.18004238598541175
+                }
+              },
+              {
+                "offset_mm": 3.0,
+                "intersections": {
+                  "reader_pcb": 0.5563604289957861,
+                  "sensor_qfn": 0.380720926063349
+                }
+              },
+              {
+                "offset_mm": 3.5,
+                "intersections": {
+                  "reader_pcb": 0.9633264612922812,
+                  "sensor_qfn": 1.6628960955292365
+                }
+              },
+              {
+                "offset_mm": 4.0,
+                "intersections": {
+                  "reader_pcb": 1.3612749945134228,
+                  "sensor_qfn": 3.0667355880150184
+                }
+              },
+              {
+                "offset_mm": 4.5,
+                "intersections": {
+                  "reader_pcb": 1.7856599038494687,
+                  "sensor_qfn": 4.359528086857509
+                }
+              },
+              {
+                "offset_mm": 5.0,
+                "intersections": {
+                  "reader_pcb": 2.2833455226688226,
+                  "sensor_qfn": 5.545792333625895
+                }
+              },
+              {
+                "offset_mm": 5.5,
+                "intersections": {
+                  "reader_pcb": 2.710283680305884,
+                  "sensor_qfn": 6.631307156115819
+                }
+              },
+              {
+                "offset_mm": 6.0,
+                "intersections": {
+                  "reader_pcb": 3.0557698022466897,
+                  "sensor_qfn": 7.381640337178464,
+                  "pcb_passives": 0.01339826805340367
+                }
+              },
+              {
+                "offset_mm": 6.5,
+                "intersections": {
+                  "reader_pcb": 3.3451688268016664,
+                  "sensor_qfn": 7.299828788485219,
+                  "pcb_passives": 0.10565027994908253
+                }
+              },
+              {
+                "offset_mm": 7.0,
+                "intersections": {
+                  "reader_pcb": 3.589203533723378,
+                  "sensor_qfn": 6.306355049183853,
+                  "pcb_passives": 0.2857355575255456
+                }
+              },
+              {
+                "offset_mm": 7.5,
+                "intersections": {
+                  "reader_pcb": 3.7555748559193263,
+                  "sensor_qfn": 4.83063302717586,
+                  "pcb_passives": 0.5578389668079625
+                }
+              },
+              {
+                "offset_mm": 8.0,
+                "intersections": {
+                  "reader_pcb": 3.8045142847926914,
+                  "sensor_qfn": 3.2850683363720856,
+                  "pcb_passives": 0.7433202917952644
+                }
+              },
+              {
+                "offset_mm": 8.5,
+                "intersections": {
+                  "reader_pcb": 3.7061334953887974,
+                  "sensor_qfn": 1.9592224833278071,
+                  "pcb_passives": 0.784093312723173
+                }
+              },
+              {
+                "offset_mm": 9.0,
+                "intersections": {
+                  "reader_pcb": 3.4151287055765955,
+                  "sensor_qfn": 0.8585286652928412,
+                  "pcb_passives": 0.7706950406805501,
+                  "solder_tail": 0.15389038216816053
+                }
+              },
+              {
+                "offset_mm": 9.5,
+                "intersections": {
+                  "reader_pcb": 2.9173151118096254,
+                  "sensor_qfn": 0.16833288884182024,
+                  "pcb_passives": 0.6784430304550734,
+                  "solder_tail": 0.4477384031854459
+                }
+              },
+              {
+                "offset_mm": 10.0,
+                "intersections": {
+                  "reader_pcb": 2.2974668620947356,
+                  "pcb_passives": 0.4983577544239318,
+                  "solder_tail": 0.5246537679688671
+                }
+              },
+              {
+                "offset_mm": 10.5,
+                "intersections": {
+                  "reader_pcb": 1.6832600072520634,
+                  "pcb_passives": 0.22625434580749992,
+                  "solder_tail": 0.5246870503655268
+                }
+              },
+              {
+                "offset_mm": 11.0,
+                "intersections": {
+                  "reader_pcb": 1.0900994806004438,
+                  "pcb_passives": 0.04077301880406362,
+                  "solder_tail": 0.524687050365554
+                }
+              },
+              {
+                "offset_mm": 11.5,
+                "intersections": {
+                  "reader_pcb": 0.5577459887074049,
+                  "solder_tail": 0.5246870503655274
+                }
+              },
+              {
+                "offset_mm": 12.0,
+                "intersections": {
+                  "reader_pcb": 0.17368547274474325,
+                  "solder_tail": 0.37079668000638677
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "yaw_clock_deg": 330.0,
+        "jaws": {
+          "yaw_front": {
+            "samples": 25,
+            "intersections": []
+          },
+          "yaw_rear": {
+            "samples": 25,
+            "intersections": [
+              {
+                "offset_mm": 2.5,
+                "intersections": {
+                  "reader_pcb": 0.08467348447779909,
+                  "sensor_qfn": 0.061758172140319666
+                }
+              },
+              {
+                "offset_mm": 3.0,
+                "intersections": {
+                  "reader_pcb": 0.22232126934389712,
+                  "sensor_qfn": 0.9065064269685663
+                }
+              },
+              {
+                "offset_mm": 3.5,
+                "intersections": {
+                  "reader_pcb": 0.38681200360629553,
+                  "sensor_qfn": 2.030407893168604
+                }
+              },
+              {
+                "offset_mm": 4.0,
+                "intersections": {
+                  "reader_pcb": 0.5684575230165322,
+                  "sensor_qfn": 3.193957913907685
+                }
+              },
+              {
+                "offset_mm": 4.5,
+                "intersections": {
+                  "reader_pcb": 0.7995284287889504,
+                  "sensor_qfn": 4.387382931828946
+                }
+              },
+              {
+                "offset_mm": 5.0,
+                "intersections": {
+                  "reader_pcb": 1.0847891791423703,
+                  "sensor_qfn": 5.625752947617591
+                }
+              },
+              {
+                "offset_mm": 5.5,
+                "intersections": {
+                  "reader_pcb": 1.3934069424719355,
+                  "sensor_qfn": 6.911635082870175
+                }
+              },
+              {
+                "offset_mm": 6.0,
+                "intersections": {
+                  "reader_pcb": 1.7320817812916833,
+                  "sensor_qfn": 8.135834452199015
+                }
+              },
+              {
+                "offset_mm": 6.5,
+                "intersections": {
+                  "reader_pcb": 2.060101080303903,
+                  "sensor_qfn": 9.155065829047713
+                }
+              },
+              {
+                "offset_mm": 7.0,
+                "intersections": {
+                  "reader_pcb": 2.3200377459677024,
+                  "sensor_qfn": 9.246010679497504
+                }
+              },
+              {
+                "offset_mm": 7.5,
+                "intersections": {
+                  "reader_pcb": 2.480976418393909,
+                  "sensor_qfn": 8.249644238903281,
+                  "pcb_passives": 0.07492725007911777
+                }
+              },
+              {
+                "offset_mm": 8.0,
+                "intersections": {
+                  "reader_pcb": 2.5818931281359103,
+                  "sensor_qfn": 6.85631061754416,
+                  "pcb_passives": 0.3921949262745153
+                }
+              },
+              {
+                "offset_mm": 8.5,
+                "intersections": {
+                  "reader_pcb": 2.655918508115555,
+                  "sensor_qfn": 5.371567404472408,
+                  "pcb_passives": 0.8287453447237745
+                }
+              },
+              {
+                "offset_mm": 9.0,
+                "intersections": {
+                  "reader_pcb": 2.7324569006772372,
+                  "sensor_qfn": 3.7896564191399866,
+                  "pcb_passives": 1.2336667638699543
+                }
+              },
+              {
+                "offset_mm": 9.5,
+                "intersections": {
+                  "reader_pcb": 2.794708524968644,
+                  "sensor_qfn": 2.147329135267978,
+                  "pcb_passives": 1.6077085173723777
+                }
+              },
+              {
+                "offset_mm": 10.0,
+                "intersections": {
+                  "reader_pcb": 2.730467462482651,
+                  "sensor_qfn": 0.8776312782230358,
+                  "pcb_passives": 1.861130808920227
+                }
+              },
+              {
+                "offset_mm": 10.5,
+                "intersections": {
+                  "reader_pcb": 2.6280679738708277,
+                  "sensor_qfn": 0.14920181595343623,
+                  "pcb_passives": 1.8241300204589643,
+                  "solder_tail": 0.014380478603342545
+                }
+              },
+              {
+                "offset_mm": 11.0,
+                "intersections": {
+                  "reader_pcb": 2.3479885497122894,
+                  "pcb_passives": 1.5672312705284792,
+                  "solder_tail": 0.10426805638592568
+                }
+              },
+              {
+                "offset_mm": 11.5,
+                "intersections": {
+                  "reader_pcb": 1.9020829866829094,
+                  "pcb_passives": 1.1330644265305343,
+                  "solder_tail": 0.10632153002375778
+                }
+              },
+              {
+                "offset_mm": 12.0,
+                "intersections": {
+                  "reader_pcb": 1.3901579945130398,
+                  "pcb_passives": 0.6808965981110106,
+                  "solder_tail": 0.18056326225781602
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "yaw_clock_deg": 340.0,
+        "jaws": {
+          "yaw_front": {
+            "samples": 25,
+            "intersections": []
+          },
+          "yaw_rear": {
+            "samples": 25,
+            "intersections": [
+              {
+                "offset_mm": 2.0,
+                "intersections": {
+                  "reader_pcb": 0.010774395768084505
+                }
+              },
+              {
+                "offset_mm": 2.5,
+                "intersections": {
+                  "reader_pcb": 0.16378534899227282,
+                  "sensor_qfn": 0.48631348988868345
+                }
+              },
+              {
+                "offset_mm": 3.0,
+                "intersections": {
+                  "reader_pcb": 0.35322967553333323,
+                  "sensor_qfn": 1.8687855684021828
+                }
+              },
+              {
+                "offset_mm": 3.5,
+                "intersections": {
+                  "reader_pcb": 0.5444104926841393,
+                  "sensor_qfn": 3.2992863527793577
+                }
+              },
+              {
+                "offset_mm": 4.0,
+                "intersections": {
+                  "reader_pcb": 0.7333870722074176,
+                  "sensor_qfn": 4.713939998894218
+                }
+              },
+              {
+                "offset_mm": 4.5,
+                "intersections": {
+                  "reader_pcb": 0.9201130257128094,
+                  "sensor_qfn": 6.112456003756651
+                }
+              },
+              {
+                "offset_mm": 5.0,
+                "intersections": {
+                  "reader_pcb": 1.0426197564371753,
+                  "sensor_qfn": 7.4605462887007405
+                }
+              },
+              {
+                "offset_mm": 5.5,
+                "intersections": {
+                  "reader_pcb": 1.1167371049438195,
+                  "sensor_qfn": 8.2490523848917
+                }
+              },
+              {
+                "offset_mm": 6.0,
+                "intersections": {
+                  "reader_pcb": 1.1756537538375456,
+                  "sensor_qfn": 8.263774750093827
+                }
+              },
+              {
+                "offset_mm": 6.5,
+                "intersections": {
+                  "reader_pcb": 1.2279547823146646,
+                  "sensor_qfn": 7.6479153248469425,
+                  "pcb_passives": 0.007338640557704955
+                }
+              },
+              {
+                "offset_mm": 7.0,
+                "intersections": {
+                  "reader_pcb": 1.2815533465686786,
+                  "sensor_qfn": 6.7537798753767095,
+                  "pcb_passives": 0.2126036802794463
+                }
+              },
+              {
+                "offset_mm": 7.5,
+                "intersections": {
+                  "reader_pcb": 1.3071973642311843,
+                  "sensor_qfn": 5.816780628251649,
+                  "pcb_passives": 0.562544574760975
+                }
+              },
+              {
+                "offset_mm": 8.0,
+                "intersections": {
+                  "reader_pcb": 1.3186003268670223,
+                  "sensor_qfn": 4.718202574760813,
+                  "pcb_passives": 0.9853005062866309
+                }
+              },
+              {
+                "offset_mm": 8.5,
+                "intersections": {
+                  "reader_pcb": 1.3339116099602177,
+                  "sensor_qfn": 3.5735650145551308,
+                  "pcb_passives": 1.4127954565513048
+                }
+              },
+              {
+                "offset_mm": 9.0,
+                "intersections": {
+                  "reader_pcb": 1.3769644436173414,
+                  "sensor_qfn": 2.6060166634697666,
+                  "pcb_passives": 1.8276565872950388
+                }
+              },
+              {
+                "offset_mm": 9.5,
+                "intersections": {
+                  "reader_pcb": 1.4516015292956668,
+                  "sensor_qfn": 1.7971693104118054,
+                  "pcb_passives": 2.1168874169767737
+                }
+              },
+              {
+                "offset_mm": 10.0,
+                "intersections": {
+                  "reader_pcb": 1.530958562498016,
+                  "sensor_qfn": 1.0384551664177353,
+                  "pcb_passives": 2.270828092004685
+                }
+              },
+              {
+                "offset_mm": 10.5,
+                "intersections": {
+                  "reader_pcb": 1.6004068377958889,
+                  "sensor_qfn": 0.2804208747101187,
+                  "pcb_passives": 2.2754654707711732,
+                  "solder_tail": 0.053404136202242256
+                }
+              },
+              {
+                "offset_mm": 11.0,
+                "intersections": {
+                  "reader_pcb": 1.6050240861286578,
+                  "pcb_passives": 2.165518602783316,
+                  "solder_tail": 0.3169212852771115
+                }
+              },
+              {
+                "offset_mm": 11.5,
+                "intersections": {
+                  "reader_pcb": 1.4297384197441465,
+                  "pcb_passives": 2.0000051611626164,
+                  "solder_tail": 0.7324944752380544
+                }
+              },
+              {
+                "offset_mm": 12.0,
+                "intersections": {
+                  "reader_pcb": 1.213880226842252,
+                  "pcb_passives": 1.5854901940723822,
+                  "solder_tail": 1.2028809948128394
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "yaw_clock_deg": 350.0,
+        "jaws": {
+          "yaw_front": {
+            "samples": 25,
+            "intersections": []
+          },
+          "yaw_rear": {
+            "samples": 25,
+            "intersections": [
+              {
+                "offset_mm": 2.0,
+                "intersections": {
+                  "reader_pcb": 0.03357983454794955
+                }
+              },
+              {
+                "offset_mm": 2.5,
+                "intersections": {
+                  "reader_pcb": 0.22834300934167906,
+                  "sensor_qfn": 0.929425700663721
+                }
+              },
+              {
+                "offset_mm": 3.0,
+                "intersections": {
+                  "reader_pcb": 0.4400943983364815,
+                  "sensor_qfn": 2.510929853475958
+                }
+              },
+              {
+                "offset_mm": 3.5,
+                "intersections": {
+                  "reader_pcb": 0.6513071644717779,
+                  "sensor_qfn": 4.0885366499656985
+                }
+              },
+              {
+                "offset_mm": 4.0,
+                "intersections": {
+                  "reader_pcb": 0.8619789373034598,
+                  "sensor_qfn": 5.662230921585909
+                }
+              },
+              {
+                "offset_mm": 4.5,
+                "intersections": {
+                  "reader_pcb": 1.0570850114654877,
+                  "sensor_qfn": 7.231995034104793
+                }
+              },
+              {
+                "offset_mm": 5.0,
+                "intersections": {
+                  "reader_pcb": 1.12332550566766,
+                  "sensor_qfn": 8.252710381764725
+                }
+              },
+              {
+                "offset_mm": 5.5,
+                "intersections": {
+                  "reader_pcb": 1.15377287902188,
+                  "sensor_qfn": 8.10129363519033
+                }
+              },
+              {
+                "offset_mm": 6.0,
+                "intersections": {
+                  "reader_pcb": 1.1663259247007647,
+                  "sensor_qfn": 6.695355467224363
+                }
+              },
+              {
+                "offset_mm": 6.5,
+                "intersections": {
+                  "reader_pcb": 1.1727014150284738,
+                  "sensor_qfn": 5.1794337590828965,
+                  "pcb_passives": 0.31872472181994216
+                }
+              },
+              {
+                "offset_mm": 7.0,
+                "intersections": {
+                  "reader_pcb": 1.1797922198571988,
+                  "sensor_qfn": 3.671372216680121,
+                  "pcb_passives": 0.8457861920630524
+                }
+              },
+              {
+                "offset_mm": 7.5,
+                "intersections": {
+                  "reader_pcb": 1.1876752354235949,
+                  "sensor_qfn": 2.1714223903573484,
+                  "pcb_passives": 1.3724801199898706
+                }
+              },
+              {
+                "offset_mm": 8.0,
+                "intersections": {
+                  "reader_pcb": 1.1964413434057917,
+                  "sensor_qfn": 0.837912918308209,
+                  "pcb_passives": 1.8977821365036827
+                }
+              },
+              {
+                "offset_mm": 8.5,
+                "intersections": {
+                  "reader_pcb": 1.2062096398915145,
+                  "sensor_qfn": 0.27808628780427663,
+                  "pcb_passives": 2.318284097247812
+                }
+              },
+              {
+                "offset_mm": 9.0,
+                "intersections": {
+                  "reader_pcb": 1.2171430709722892,
+                  "sensor_qfn": 0.04745317331634474,
+                  "pcb_passives": 2.250910165709606
+                }
+              },
+              {
+                "offset_mm": 9.5,
+                "intersections": {
+                  "reader_pcb": 1.132252286741728,
+                  "pcb_passives": 1.8900567620935873,
+                  "solder_tail": 0.29063871380842077
+                }
+              },
+              {
+                "offset_mm": 10.0,
+                "intersections": {
+                  "reader_pcb": 0.9839398685668854,
+                  "pcb_passives": 1.4325708614707413,
+                  "solder_tail": 0.8712760274323463
+                }
+              },
+              {
+                "offset_mm": 10.5,
+                "intersections": {
+                  "reader_pcb": 0.8056799933236181,
+                  "pcb_passives": 0.9388507210302142,
+                  "solder_tail": 1.4503165035718428
+                }
+              },
+              {
+                "offset_mm": 11.0,
+                "intersections": {
+                  "reader_pcb": 0.6188420585611537,
+                  "pcb_passives": 0.46974298010070903,
+                  "solder_tail": 2.0277380159333527
+                }
+              },
+              {
+                "offset_mm": 11.5,
+                "intersections": {
+                  "reader_pcb": 0.4319217388194291,
+                  "pcb_passives": 0.20856405268127354,
+                  "solder_tail": 2.6019410043688898
+                }
+              },
+              {
+                "offset_mm": 12.0,
+                "intersections": {
+                  "reader_pcb": 0.2964384631127484,
+                  "pcb_passives": 0.07554997560487015,
+                  "solder_tail": 2.7686573019278344
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "yaw_clock_deg": 0.0,
+        "jaws": {
+          "yaw_front": {
+            "samples": 25,
+            "intersections": []
+          },
+          "yaw_rear": {
+            "samples": 25,
+            "intersections": []
+          }
+        },
+        "readhead_removed": true,
+        "original_cap_screw_restored": true
+      }
+    ],
+    "yaw_fixture_installation_clock_deg": 0.0,
+    "yaw_fixture_readhead_removal_required": true,
+    "pitch_insertion_at_zero": {
+      "pitch_front": {
+        "samples": 25,
+        "intersections": []
+      },
+      "pitch_rear": {
+        "samples": 25,
+        "intersections": []
+      }
+    },
+    "pitch_clamp_to_foot": {},
+    "pitch_97_samples_vs_updated_parts": [
+      {
+        "pitch_deg": -120.0,
+        "intersections": {}
+      },
+      {
+        "pitch_deg": -117.5,
+        "intersections": {}
+      },
+      {
+        "pitch_deg": -115.0,
+        "intersections": {}
+      },
+      {
+        "pitch_deg": -112.5,
+        "intersections": {}
+      },
+      {
+        "pitch_deg": -110.0,
+        "intersections": {}
+      },
+      {
+        "pitch_deg": -107.5,
+        "intersections": {}
+      },
+      {
+        "pitch_deg": -105.0,
+        "intersections": {}
+      },
+      {
+        "pitch_deg": -102.5,
+        "intersections": {}
+      },
+      {
+        "pitch_deg": -100.0,
+        "intersections": {}
+      },
+      {
+        "pitch_deg": -97.5,
+        "intersections": {}
+      },
+      {
+        "pitch_deg": -95.0,
+        "intersections": {}
+      },
+      {
+        "pitch_deg": -92.5,
+        "intersections": {}
+      },
+      {
+        "pitch_deg": -90.0,
+        "intersections": {}
+      },
+      {
+        "pitch_deg": -87.5,
+        "intersections": {}
+      },
+      {
+        "pitch_deg": -85.0,
+        "intersections": {}
+      },
+      {
+        "pitch_deg": -82.5,
+        "intersections": {}
+      },
+      {
+        "pitch_deg": -80.0,
+        "intersections": {}
+      },
+      {
+        "pitch_deg": -77.5,
+        "intersections": {}
+      },
+      {
+        "pitch_deg": -75.0,
+        "intersections": {}
+      },
+      {
+        "pitch_deg": -72.5,
+        "intersections": {}
+      },
+      {
+        "pitch_deg": -70.0,
+        "intersections": {}
+      },
+      {
+        "pitch_deg": -67.5,
+        "intersections": {}
+      },
+      {
+        "pitch_deg": -65.0,
+        "intersections": {}
+      },
+      {
+        "pitch_deg": -62.5,
+        "intersections": {}
+      },
+      {
+        "pitch_deg": -60.0,
+        "intersections": {}
+      },
+      {
+        "pitch_deg": -57.5,
+        "intersections": {}
+      },
+      {
+        "pitch_deg": -55.0,
+        "intersections": {}
+      },
+      {
+        "pitch_deg": -52.5,
+        "intersections": {}
+      },
+      {
+        "pitch_deg": -50.0,
+        "intersections": {}
+      },
+      {
+        "pitch_deg": -47.5,
+        "intersections": {}
+      },
+      {
+        "pitch_deg": -45.0,
+        "intersections": {}
+      },
+      {
+        "pitch_deg": -42.5,
+        "intersections": {}
+      },
+      {
+        "pitch_deg": -40.0,
+        "intersections": {}
+      },
+      {
+        "pitch_deg": -37.5,
+        "intersections": {}
+      },
+      {
+        "pitch_deg": -35.0,
+        "intersections": {}
+      },
+      {
+        "pitch_deg": -32.5,
+        "intersections": {}
+      },
+      {
+        "pitch_deg": -30.0,
+        "intersections": {}
+      },
+      {
+        "pitch_deg": -27.5,
+        "intersections": {}
+      },
+      {
+        "pitch_deg": -25.0,
+        "intersections": {}
+      },
+      {
+        "pitch_deg": -22.5,
+        "intersections": {}
+      },
+      {
+        "pitch_deg": -20.0,
+        "intersections": {}
+      },
+      {
+        "pitch_deg": -17.5,
+        "intersections": {}
+      },
+      {
+        "pitch_deg": -15.0,
+        "intersections": {}
+      },
+      {
+        "pitch_deg": -12.5,
+        "intersections": {}
+      },
+      {
+        "pitch_deg": -10.0,
+        "intersections": {}
+      },
+      {
+        "pitch_deg": -7.5,
+        "intersections": {}
+      },
+      {
+        "pitch_deg": -5.0,
+        "intersections": {}
+      },
+      {
+        "pitch_deg": -2.5,
+        "intersections": {}
+      },
+      {
+        "pitch_deg": 0.0,
+        "intersections": {}
+      },
+      {
+        "pitch_deg": 2.5,
+        "intersections": {}
+      },
+      {
+        "pitch_deg": 5.0,
+        "intersections": {}
+      },
+      {
+        "pitch_deg": 7.5,
+        "intersections": {}
+      },
+      {
+        "pitch_deg": 10.0,
+        "intersections": {}
+      },
+      {
+        "pitch_deg": 12.5,
+        "intersections": {}
+      },
+      {
+        "pitch_deg": 15.0,
+        "intersections": {}
+      },
+      {
+        "pitch_deg": 17.5,
+        "intersections": {}
+      },
+      {
+        "pitch_deg": 20.0,
+        "intersections": {}
+      },
+      {
+        "pitch_deg": 22.5,
+        "intersections": {}
+      },
+      {
+        "pitch_deg": 25.0,
+        "intersections": {}
+      },
+      {
+        "pitch_deg": 27.5,
+        "intersections": {}
+      },
+      {
+        "pitch_deg": 30.0,
+        "intersections": {}
+      },
+      {
+        "pitch_deg": 32.5,
+        "intersections": {}
+      },
+      {
+        "pitch_deg": 35.0,
+        "intersections": {}
+      },
+      {
+        "pitch_deg": 37.5,
+        "intersections": {}
+      },
+      {
+        "pitch_deg": 40.0,
+        "intersections": {}
+      },
+      {
+        "pitch_deg": 42.5,
+        "intersections": {}
+      },
+      {
+        "pitch_deg": 45.0,
+        "intersections": {}
+      },
+      {
+        "pitch_deg": 47.5,
+        "intersections": {}
+      },
+      {
+        "pitch_deg": 50.0,
+        "intersections": {}
+      },
+      {
+        "pitch_deg": 52.5,
+        "intersections": {}
+      },
+      {
+        "pitch_deg": 55.0,
+        "intersections": {}
+      },
+      {
+        "pitch_deg": 57.5,
+        "intersections": {}
+      },
+      {
+        "pitch_deg": 60.0,
+        "intersections": {}
+      },
+      {
+        "pitch_deg": 62.5,
+        "intersections": {}
+      },
+      {
+        "pitch_deg": 65.0,
+        "intersections": {}
+      },
+      {
+        "pitch_deg": 67.5,
+        "intersections": {}
+      },
+      {
+        "pitch_deg": 70.0,
+        "intersections": {}
+      },
+      {
+        "pitch_deg": 72.5,
+        "intersections": {}
+      },
+      {
+        "pitch_deg": 75.0,
+        "intersections": {}
+      },
+      {
+        "pitch_deg": 77.5,
+        "intersections": {}
+      },
+      {
+        "pitch_deg": 80.0,
+        "intersections": {}
+      },
+      {
+        "pitch_deg": 82.5,
+        "intersections": {}
+      },
+      {
+        "pitch_deg": 85.0,
+        "intersections": {}
+      },
+      {
+        "pitch_deg": 87.5,
+        "intersections": {}
+      },
+      {
+        "pitch_deg": 90.0,
+        "intersections": {}
+      },
+      {
+        "pitch_deg": 92.5,
+        "intersections": {}
+      },
+      {
+        "pitch_deg": 95.0,
+        "intersections": {}
+      },
+      {
+        "pitch_deg": 97.5,
+        "intersections": {}
+      },
+      {
+        "pitch_deg": 100.0,
+        "intersections": {}
+      },
+      {
+        "pitch_deg": 102.5,
+        "intersections": {}
+      },
+      {
+        "pitch_deg": 105.0,
+        "intersections": {}
+      },
+      {
+        "pitch_deg": 107.5,
+        "intersections": {}
+      },
+      {
+        "pitch_deg": 110.0,
+        "intersections": {}
+      },
+      {
+        "pitch_deg": 112.5,
+        "intersections": {}
+      },
+      {
+        "pitch_deg": 115.0,
+        "intersections": {}
+      },
+      {
+        "pitch_deg": 117.5,
+        "intersections": {}
+      },
+      {
+        "pitch_deg": 120.0,
+        "intersections": {}
+      }
+    ],
+    "stand_to_updated_parts": {}
+  }
+}
