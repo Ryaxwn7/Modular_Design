@@ -33,6 +33,10 @@ These changes describe the current source checkout relative to the published `0.
 
 ### Research workflows
 
+- Deliver the repaired R23 bench assembly and components as editable SOLIDWORKS 2025 documents. The [handoff guide](docs/mechanical_design/windows_handoff.md) records solid-body and placement checks.
+
+- Add a PowerShell integrity check for the 43 R23 first-article STEP files. The [Windows handoff guide](docs/mechanical_design/windows_handoff.md) includes the working R28 command and identifies the corridor revision that yields six candidates for leg 4.
+- Add the [native four-leg SolidWorks assembly](../solidworks/FourLeg/README.md), with chassis clearance verification and foot-interface load, contact and finite-element results for the assembled mechanical baseline.
 - Add CPU mechanical analysis for the tetrahedral URDF with a nominal 300 g design model, with parameterized geometry, FK, Jacobians, clearance scans and geometric docking reports. See the [mechanical design guide](docs/mechanical_design/README.md).
 - Document the [Windows SolidWorks handoff workspace](docs/mechanical_design/windows_handoff.md) and offline Git transfer. Pin the CAD tool dependencies and preserve robot model and STEP digests across checkouts.
 - Add four-leg CAD assembly, chassis routing, slip-ring packaging and pose-dependent mass accounting for the candidate Yaw and Pitch drivetrain. See the [integration study](docs/mechanical_design/four_leg_integration_r6.md) and [chassis study](docs/mechanical_design/chassis_power_r7.md).
