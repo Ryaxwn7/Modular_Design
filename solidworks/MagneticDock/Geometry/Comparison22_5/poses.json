@@ -1,0 +1,101 @@
+[
+  {
+    "name": "Approach",
+    "active_tray_dz_mm": 0.0,
+    "active_tray_rot_deg": 0.0,
+    "active_drive_rot_deg": 0.0,
+    "ejector_lift_mm": 0.0,
+    "face_gap_mm": 3.0,
+    "passive_clock_deg": 60.0,
+    "passive_tray_dz_mm": 0.0,
+    "passive_tray_rot_deg": 0.0
+  },
+  {
+    "name": "PilotGuided",
+    "active_tray_dz_mm": 0.5,
+    "active_tray_rot_deg": 0.0,
+    "active_drive_rot_deg": 21.42857142857143,
+    "ejector_lift_mm": 0.0,
+    "face_gap_mm": 0.15,
+    "passive_clock_deg": 60.0,
+    "passive_tray_dz_mm": 0.0,
+    "passive_tray_rot_deg": 0.0
+  },
+  {
+    "name": "Captured",
+    "active_tray_dz_mm": 0.0,
+    "active_tray_rot_deg": 0.0,
+    "active_drive_rot_deg": 0.0,
+    "ejector_lift_mm": 0.0,
+    "face_gap_mm": 0.0,
+    "passive_clock_deg": 60.0,
+    "passive_tray_dz_mm": 0.0,
+    "passive_tray_rot_deg": 0.0
+  },
+  {
+    "name": "Inserted",
+    "active_tray_dz_mm": 0.7,
+    "active_tray_rot_deg": 0.0,
+    "active_drive_rot_deg": 30.0,
+    "ejector_lift_mm": 0.0,
+    "face_gap_mm": 0.0,
+    "passive_clock_deg": 60.0,
+    "passive_tray_dz_mm": 0.0,
+    "passive_tray_rot_deg": 0.0
+  },
+  {
+    "name": "Locked",
+    "active_tray_dz_mm": 0.7,
+    "active_tray_rot_deg": 22.5,
+    "active_drive_rot_deg": 52.5,
+    "ejector_lift_mm": 0.0,
+    "face_gap_mm": 0.0,
+    "passive_clock_deg": 60.0,
+    "passive_tray_dz_mm": 0.0,
+    "passive_tray_rot_deg": 0.0
+  },
+  {
+    "name": "LoadedLocked",
+    "active_tray_dz_mm": 0.83,
+    "active_tray_rot_deg": 22.5,
+    "active_drive_rot_deg": 52.5,
+    "ejector_lift_mm": 0.0,
+    "face_gap_mm": 0.16,
+    "passive_clock_deg": 60.0,
+    "passive_tray_dz_mm": 0.0,
+    "passive_tray_rot_deg": 0.0
+  },
+  {
+    "name": "Released",
+    "active_tray_dz_mm": 0.0,
+    "active_tray_rot_deg": 0.0,
+    "active_drive_rot_deg": 0.0,
+    "ejector_lift_mm": 0.0,
+    "face_gap_mm": 0.0,
+    "passive_clock_deg": 60.0,
+    "passive_tray_dz_mm": 0.0,
+    "passive_tray_rot_deg": 0.0
+  },
+  {
+    "name": "Ejected",
+    "active_tray_dz_mm": 0.0,
+    "active_tray_rot_deg": 0.0,
+    "active_drive_rot_deg": -45.0,
+    "ejector_lift_mm": 0.3735004599267865,
+    "face_gap_mm": 0.3335004599267865,
+    "passive_clock_deg": 60.0,
+    "passive_tray_dz_mm": 0.0,
+    "passive_tray_rot_deg": 0.0
+  },
+  {
+    "name": "Withdrawn",
+    "active_tray_dz_mm": 0.0,
+    "active_tray_rot_deg": 0.0,
+    "active_drive_rot_deg": 0.0,
+    "ejector_lift_mm": 0.0,
+    "face_gap_mm": 3.0,
+    "passive_clock_deg": 60.0,
+    "passive_tray_dz_mm": 0.0,
+    "passive_tray_rot_deg": 0.0
+  }
+]

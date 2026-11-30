@@ -1,0 +1,9 @@
+configuration,leg,head_reference,local_tube,flex_reference
+Folded,1,MD_FL1_Leg-1/MD_FL1_Pitch-1/MD_Common_Head-1,MD_FL1_Leg-1/MD_FL1_Pitch-1/MD_lower_tube-1,MD_FL1_Leg-1/MD_FL1_Yaw-1/MD_pitch_bus_flex_plus120-1
+Folded,2,MD_FL2_Leg-1/MD_FL2_Pitch-1/MD_Common_Head-1,MD_FL2_Leg-1/MD_FL2_Pitch-1/MD_lower_tube-1,MD_FL2_Leg-1/MD_FL2_Yaw-1/MD_pitch_bus_flex_minus120-1
+Folded,3,MD_FL3_Leg-1/MD_FL3_Pitch-1/MD_Common_Head-1,MD_FL3_Leg-1/MD_FL3_Pitch-1/MD_lower_tube-1,MD_FL3_Leg-1/MD_FL3_Yaw-1/MD_pitch_bus_flex_plus120-1
+Folded,4,MD_FL4_Leg-1/MD_FL4_Pitch-1/MD_Common_Head-1,MD_FL4_Leg-1/MD_FL4_Pitch-1/MD_lower_tube-1,MD_FL4_Leg-1/MD_FL4_Yaw-1/MD_pitch_bus_flex_minus120-1
+Neutral,1,MD_FL1_Leg-1/MD_FL1_Pitch-1/MD_Common_Head-1,MD_FL1_Leg-1/MD_FL1_Pitch-1/MD_lower_tube-1,MD_FL1_Leg-1/MD_FL1_Yaw-1/MD_pitch_bus_flex_neutral-1
+Neutral,2,MD_FL2_Leg-1/MD_FL2_Pitch-1/MD_Common_Head-1,MD_FL2_Leg-1/MD_FL2_Pitch-1/MD_lower_tube-1,MD_FL2_Leg-1/MD_FL2_Yaw-1/MD_pitch_bus_flex_neutral-1
+Neutral,3,MD_FL3_Leg-1/MD_FL3_Pitch-1/MD_Common_Head-1,MD_FL3_Leg-1/MD_FL3_Pitch-1/MD_lower_tube-1,MD_FL3_Leg-1/MD_FL3_Yaw-1/MD_pitch_bus_flex_neutral-1
+Neutral,4,MD_FL4_Leg-1/MD_FL4_Pitch-1/MD_Common_Head-1,MD_FL4_Leg-1/MD_FL4_Pitch-1/MD_lower_tube-1,MD_FL4_Leg-1/MD_FL4_Yaw-1/MD_pitch_bus_flex_neutral-1

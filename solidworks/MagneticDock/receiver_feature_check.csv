@@ -1,0 +1,9 @@
+part,feature,diameter_dimension,stage,diameter_mm,volume_mm3,solid_bodies,body_faults
+MD_receiver_plate,Magnet_bores_THRU_6x,D1@Magnet_bore_pattern,nominal,2.16,51.36810803189632,1,0
+MD_receiver_plate,Magnet_bores_THRU_6x,D1@Magnet_bore_pattern,edit_and_rebuild,2.20,50.785435806950723,1,0
+MD_receiver_plate,Magnet_bores_THRU_6x,D1@Magnet_bore_pattern,restore_and_rebuild,2.16,51.368108031896313,1,0
+MD_receiver_plate,Pilot_bores_THRU_3x,D1@Pilot_receiver_pattern,nominal,.760,51.36810803189632,1,0
+MD_receiver_plate,Pilot_bores_THRU_3x,D1@Pilot_receiver_pattern,edit_and_rebuild,.780,51.3360748214594,1,0
+MD_receiver_plate,Pilot_bores_THRU_3x,D1@Pilot_receiver_pattern,restore_and_rebuild,.760,51.368108031896313,1,0
+MD_receiver_plate,Magnet_bores_THRU_6x,D1@Magnet_bore_pattern,close_and_reopen,2.16,51.36810803189632,1,0
+MD_receiver_plate,Pilot_bores_THRU_3x,D1@Pilot_receiver_pattern,close_and_reopen,.760,51.36810803189632,1,0

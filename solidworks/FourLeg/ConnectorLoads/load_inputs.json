@@ -1,0 +1,38 @@
+{
+  "input_sha256": {
+    "urdf": "5818e46b08b7881e29219ec020ccb662e5dd8852d67f89e318c0e9242de2866e",
+    "mass_budget": "b663bafc6e43c686edd0e963bd1d08443e112955cd0790ca4327cb925719d520",
+    "foot_datum_report": "813e0d95011b32c4349f59dfd64e6788318491556ea6214d16f88fcf29223b5f",
+    "joint_load_report": "f9fbf950f1827054339dca7b93bb3821767ef15cf9b6f6a29de921ad1dcc4b5e",
+    "foot_step": "7eead51cb1521cd17094fc97f556bf9c82710cbfff0f3a456b4907452eb9754f",
+    "chassis_relief": "2f42e9da71efc77711d029f2f470b69d030150a89c21d005c3785db7370e55c3",
+    "native_chassis_revision": "8c078b17a8559d4bb37d777d3dea8cc6c7bfffe39e4c30c60ad6f90f41aad70a",
+    "chassis_mass_ledger": "b79730e33b2c9a824e75a4c4ac48318ba2d418247fff168d14c4f8618e4f5463"
+  },
+  "r21_aluminum_mass_g": 303.18464966749764,
+  "r21_neutral_com_mm": [
+    -0.03526150170033699,
+    0.6098432503383429,
+    0.0507570406118078
+  ],
+  "chassis_density_g_cm3": 1.05,
+  "chassis_removed_mm3": 28.07039626092501,
+  "native_chassis_removed_mm3": 28.322275439092664,
+  "native_minus_occt_mass_loss_g": 0.0002644731370760383,
+  "chassis_delta_g": -0.029473916073971262,
+  "updated_neutral_com_mm": [
+    -0.03625854956456301,
+    0.6099144859714157,
+    0.051876682796380365
+  ],
+  "aluminum_mass_kg": 0.30315517575142364,
+  "face_to_key_section_mm": [
+    -2.0,
+    -3.25,
+    -2.059999999999995
+  ],
+  "section_side_mm": 2.2,
+  "gravity_m_s2": 9.80665,
+  "coupon_shear_axial_n": 8.0,
+  "coupon_couple_nmm": 52.0
+}

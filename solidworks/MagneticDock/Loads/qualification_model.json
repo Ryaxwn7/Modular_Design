@@ -1,0 +1,10 @@
+{
+  "rotor":"Qualification/Final/ellipserootworst26_lift_rotor.step",
+  "cap":"Qualification/Final/journalpegworst26_receiver_plate.step",
+  "back":"Qualification/Final/journalpegworst26_back_body.step",
+  "hub_gap_mm":0.0275,
+  "hub_geometry":"R3.752 body, R3.770 rotating bore, gauged diametral clearance 0.026 to 0.045 mm plus up to 0.005 mm radial datum eccentricity",
+  "dog_gap_mm":0.045,
+  "lateral_proof_N":5.37,
+  "tension_proof_N":64.0
+}

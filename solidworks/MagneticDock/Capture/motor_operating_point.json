@@ -1,0 +1,34 @@
+{
+  "input_sha256": {
+    "rotor_release.csv": "ea01f8b494862b5b9f50521c8f7c07998ed9a5074038971804522ef42552a275",
+    "rotor_release_residual.csv": "c6d7d3629e7ef096336d159b8cbeb2e4617f8802dd7be08b3982f5c7678eba39",
+    "guide_float.csv": "05cdd52ee3bf6973fdef06bba42647f1b60642a2fe28fd8290ca796346357b64",
+    "pole_tolerance.csv": "d1df8d661d6eb714c3dd69360ea78c7743ce6e94825bca1b4c6159d0919c5dc2",
+    "capture_to_pilots.csv": "a07180d5a3c5815bf2738a07143aad50d7d49963d1899a46cc7371ee943c57f8",
+    "magnetic_wrench.csv": "6bb7f756c7c93fc19bb08a424140dc99cdd6e35995c71bcb0c19ca0d656cafd8",
+    "poses.json": "5782d5381aed55be4c63f19433407384b03a5849e1df8a0481acd48f7a286931",
+    "drive_torque.py": "c6682e1ef9a5388b96c1527f7129481c24bba5a9e51e5dd1c752866a62cefaaf"
+  },
+  "opposing_detent_adverse_Nmm": 0.728297345473138,
+  "insertion_guide_force_N": 0.27,
+  "first_three_degrees_entrance_clearance_mm": 0.005198375372006597,
+  "controlling_stage": "unseat_after_load",
+  "output_torque_Nmm": 6.442547154797905,
+  "motor_shaft_required_Nmm": 0.012782831656345047,
+  "release_support_torque_per_mu_by_load_N": {
+    "0.4": 2.3217702397891706,
+    "0.1": 0.5955307172711992,
+    "0.2": 1.1911278646312522
+  },
+  "phase_equivalent_current_A": 0.04956509892607827,
+  "hot_equivalent_voltage_V": 2.332883127189759,
+  "motor_output_W": 0.01606338000945946,
+  "motor_loss_bound_W": 0.099869732682512,
+  "insulated_steady_rise_K": 35.95310376570432,
+  "pinion_nominal_mesh_force_N": 0.826583656474713,
+  "stage1_root_screen_MPa": 126.91741216528139,
+  "stage2_root_screen_MPa": 191.40068790249273,
+  "drive_deg_s": 32.0,
+  "lock_motion_min_s": 1.75,
+  "unlock_plus_eject_min_s": 3.15625
+}

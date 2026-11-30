@@ -1,0 +1,16 @@
+{
+ "density_g_cm3": {"ti64":4.43,"al7075":2.80,"ndfeb":7.50,"steel":7.80,"bronze":8.80,"spring_steel":7.80,"wire_envelope":8.96},
+ "purchased_mass_g":{"motor_0308_03B_envelope":0.53},
+ "load_factor":1.5, "angular_step_deg":1, "mating_clock_deg":60, "locked_tray_deg":22.5,
+ "center_uncertainty_mm":0.15, "preload_uncertainty_N":0.0, "terminal_ramp_deg":1.0,
+ "worst_dimensions_mm":{
+   "stud_circle_min":4.97, "stud_neck_width_min":1.13, "stud_unbraced_max":1.17,
+   "head_d_min":1.53,"slot_width_max":1.27,"slot_miscenter_max":0.05,"T_contact_length_min":1.50,
+   "head_cantilever_max":0.22, "head_thickness_min":0.305,
+   "lip_cantilever_max":0.280,"lip_thickness_min":0.30,
+   "stop_radius_min":4.25,"stop_d_min":0.68,"stop_arm_max":0.77,"stop_contact_length_min":0.62,
+   "tray_one_shoulder_area_min":1.8,"weld_radius_min":6.39,"weld_throat_min":0.20,
+   "key_side_min":2.18, "face_to_key_root_max":2.09, "tube_outside_min":3.96,
+   "tube_inside_max":2.44, "bond_length_min":6.80
+ }
+}

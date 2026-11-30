@@ -1,0 +1,13 @@
+Lift rotor TIMETAL Ti-10V-2Fe-3Al (AMS 4984), density 4650.000 kg/m3, mass 0.12224209 g
+Head verified, 41 parts, 9 configurations, rivet bore 0.430 mm, six magnet bores 2.160 mm, three pilot bores 0.760 mm
+Pair Approach, gap 3.0000 mm, zero interferences
+Pair PilotGuided, gap 0.1500 mm, zero interferences
+Pair Captured, gap 0.0000 mm, zero interferences
+Pair Inserted, gap 0.0000 mm, zero interferences
+Pair Locked, gap 0.0000 mm, zero interferences
+Pair LoadedLocked, gap 0.1550 mm, zero interferences
+Pair Released, gap 0.0000 mm, zero interferences
+Pair Ejected, gap 0.3335 mm, zero interferences
+Pair Withdrawn, gap 3.0000 mm, zero interferences
+Robot Folded, 634 active solids, zero new interferences, legacy 152
+Robot Neutral, 634 active solids, zero new interferences, legacy 148

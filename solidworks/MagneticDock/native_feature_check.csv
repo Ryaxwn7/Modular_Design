@@ -1,0 +1,5 @@
+part,feature,diameter_dimension,stage,diameter_mm,volume_mm3,solid_bodies,body_faults
+MD_follower_cam_ring,Drive_ring_rivet_bores,D1@Rivet_centres_R5_895_71_311,nominal,.43,14.82271451023046,1,0
+MD_follower_cam_ring,Drive_ring_rivet_bores,D1@Rivet_centres_R5_895_71_311,edit_and_rebuild,.46,14.800695855943502,1,0
+MD_follower_cam_ring,Drive_ring_rivet_bores,D1@Rivet_centres_R5_895_71_311,restore_and_rebuild,.43,14.82271451023046,1,0
+MD_follower_cam_ring,Drive_ring_rivet_bores,D1@Rivet_centres_R5_895_71_311,close_and_reopen,.43,14.822714510230467,1,0

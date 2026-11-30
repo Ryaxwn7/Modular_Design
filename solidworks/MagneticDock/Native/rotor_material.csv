@@ -1,0 +1,2 @@
+part,grade,material_library,density_kg_m3,elastic_modulus_GPa,poisson_ratio,min_yield_0_2_MPa,sw_volume_mm3,sw_mass_g
+MD_lift_rotor,Ti-10V-2Fe-3Al AMS 4984,Native/Materials/Modular_Robot.sldmat,4650,109.6,0.32,1103,26.288620750688725,0.12224208649070256

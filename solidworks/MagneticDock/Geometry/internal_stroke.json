@@ -1,0 +1,149 @@
+{
+  "input_sha256": {
+    "Geometry/Parts/lift_rotor.step": "facef2ce7692fed7dc4ba3c54108bd1027dd9931a91a98f69d9c94f1db633a8a",
+    "Drive/Parts/follower_cam_ring.step": "0ac664def70968dfb2223d3ae38708ae3619465664ed7551f4a155159f167e5e",
+    "Drive/Parts/cam_rivet_1.step": "9910e864de314a823f8634c71d6f1b46393b50ea9504e2e77dbe733dc62c4adf",
+    "Drive/Parts/cam_rivet_2.step": "eb240a8f5cfa5b21b068ec1ea044454e401efb5a2f5e9a67cbb177321fe16df1",
+    "Geometry/Parts/back_body.step": "100c69600f2e9a6bb02011f8586d9c96fac584f0379bbe9dbde42fbec6965a2f",
+    "Geometry/poses.json": "5782d5381aed55be4c63f19433407384b03a5849e1df8a0481acd48f7a286931"
+  },
+  "volume_threshold_mm3": 1e-07,
+  "rotor_cam": {
+    "negative": {
+      "states": 361,
+      "independent_relative_poses": 361,
+      "max_driven_angle_step_deg": 0.125,
+      "maximum_common_mm3": 0.0,
+      "positive_intersections": []
+    },
+    "positive": {
+      "states": 225,
+      "independent_relative_poses": 121,
+      "max_driven_angle_step_deg": 0.25,
+      "maximum_common_mm3": 0.0,
+      "positive_intersections": []
+    },
+    "axial_float": {
+      "states": 14,
+      "independent_relative_poses": 14,
+      "max_driven_angle_step_deg": 0.0,
+      "maximum_common_mm3": 0.0,
+      "positive_intersections": []
+    },
+    "return_flank": {
+      "states": 32,
+      "independent_relative_poses": 32,
+      "max_driven_angle_step_deg": 0.125,
+      "maximum_common_mm3": 0.0,
+      "positive_intersections": []
+    },
+    "return_rotation": {
+      "states": 105,
+      "independent_relative_poses": 1,
+      "max_driven_angle_step_deg": 0.25,
+      "maximum_common_mm3": 0.0,
+      "positive_intersections": []
+    }
+  },
+  "unique_rotor_cam_boolean_operations": 525,
+  "selected_rotor_cam_distances": [
+    {
+      "branch": "negative",
+      "drive_deg": -45.0,
+      "distance_mm": 0.019137476716598326
+    },
+    {
+      "branch": "negative",
+      "drive_deg": -34.0,
+      "distance_mm": 0.0191374767165703
+    },
+    {
+      "branch": "negative",
+      "drive_deg": -18.0,
+      "distance_mm": 0.019137476713956783
+    },
+    {
+      "branch": "negative",
+      "drive_deg": -12.0,
+      "distance_mm": 0.019137476713956686
+    },
+    {
+      "branch": "negative",
+      "drive_deg": 0.0,
+      "distance_mm": 0.03477107201665906
+    },
+    {
+      "branch": "positive",
+      "drive_deg": 15.0,
+      "distance_mm": 0.03477107201661029
+    },
+    {
+      "branch": "positive",
+      "drive_deg": 30.0,
+      "distance_mm": 0.034771072016612246
+    },
+    {
+      "branch": "positive",
+      "drive_deg": 56.0,
+      "distance_mm": 0.034771072016612246
+    },
+    {
+      "branch": "axial_float",
+      "drive_deg": 56.0,
+      "distance_mm": 0.03477107201661245
+    }
+  ],
+  "rivets_against_back_body": {
+    "cam_rivet_1": {
+      "clock_deg": 71.0,
+      "swept_degrees": [
+        -45,
+        56.0
+      ],
+      "cylinder_radius_mm": 0.21,
+      "axis_radius_mm": 5.895000000000047,
+      "swept_common_mm3": 0.0,
+      "continuous_min_distance_mm": 0.08999999999946108
+    },
+    "cam_rivet_2": {
+      "clock_deg": 311.0,
+      "swept_degrees": [
+        -45,
+        56.0
+      ],
+      "cylinder_radius_mm": 0.21,
+      "axis_radius_mm": 5.894999999999792,
+      "swept_common_mm3": 0.0,
+      "continuous_min_distance_mm": 0.08999999999923106
+    }
+  },
+  "rotor_cam_continuous_eject": {
+    "drive_range_deg": [
+      -45,
+      0
+    ],
+    "radial_boundaries_mm": [
+      5.61,
+      5.614,
+      5.618,
+      5.622,
+      5.626,
+      5.63,
+      5.634,
+      5.64,
+      5.65,
+      5.68,
+      5.715,
+      5.74,
+      6.011,
+      6.35
+    ],
+    "swept_enclosures": 36,
+    "cropped_rotor_volume_mm3": 1.2231686728452218,
+    "uncontained_volume_mm3": 0.0,
+    "max_enclosure_common_mm3": 0.0,
+    "min_enclosure_distance_mm": 0.016204646937618326,
+    "min_outside_domain_distance_mm": 0.019999899999760373,
+    "continuous_clearance_lower_bound_mm": 0.016
+  }
+}

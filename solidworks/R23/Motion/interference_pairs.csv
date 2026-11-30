@@ -1,0 +1,13 @@
+part_a,part_b,group_a,group_b,poses_with_overlap,sweep_at_max,yaw_deg,pitch_deg,max_total_overlap_mm3
+pinion,yaw_motor,YawInput,Bench,71,Yaw,260,0,2.598491
+pitch_drilled_horn,pitch_servo_10,PitchInput,PitchInput,122,Pitch,0,-25,3.501627
+pitch_horn_screw,pitch_servo_10,PitchInput,PitchInput,122,Pitch,0,75,3.087610
+pitch_horn_screw,pitch_servo_16,PitchInput,PitchInput,122,Yaw,290,0,19.140858
+pitch_servo_10,pitch_servo_16,PitchInput,PitchInput,122,Pitch,0,-100,3.745441
+pitch_servo_11,pitch_servo_13,Yaw,Yaw,122,Yaw,95,0,0.001232
+pitch_servo_13,pitch_servo_15,Yaw,Yaw,122,Yaw,135,0,2.458806
+pitch_servo_13,pitch_servo_17,Yaw,Yaw,122,Yaw,355,0,0.001232
+pitch_servo_13,pitch_servo_18,Yaw,Yaw,122,Yaw,45,0,2.458806
+pitch_servo_13,pitch_servo_19,Yaw,Yaw,122,Yaw,45,0,2.458806
+pitch_servo_13,pitch_servo_20,Yaw,Yaw,122,Yaw,45,0,2.458806
+pitch_servo_13,pitch_servo_21,Yaw,Yaw,122,Yaw,95,0,7.423227

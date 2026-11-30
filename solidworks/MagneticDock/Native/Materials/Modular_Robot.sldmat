@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<mstns:materials xmlns:mstns="http://www.solidworks.com/sldmaterials" version="2008.03">
+  <classification name="Modular robot">
+    <material name="TIMETAL Ti-10V-2Fe-3Al (AMS 4984)" matid="1">
+      <physicalproperties>
+        <EX displayname="Elastic modulus" value="109600000000" />
+        <NUXY displayname="Poisson's ratio" value="0.32" />
+        <GXY displayname="Shear modulus" value="41515151515.15" />
+        <DENS displayname="Mass density" value="4650" />
+        <SIGYLD displayname="Minimum 0.2% yield strength" value="1103000000" />
+      </physicalproperties>
+    </material>
+  </classification>
+</mstns:materials>

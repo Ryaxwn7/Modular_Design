@@ -1,0 +1,14 @@
+{
+  "rotor":"Qualification/FitStrength/fitstrengthworst26_lift_rotor.step",
+  "cap":"Qualification/FitStrength/fitstrengthactualworst26_receiver_plate.step",
+  "back":"Qualification/FitStrength/fitstrengthworst26_back_body.step",
+  "hub_gap_mm":0.0275,
+  "patch_radius_mm":5.6905,
+  "patch_width_mm":0.045,
+  "flat_tip_outer_radius_min_mm":5.736,
+  "receiver_edge_max_mm":5.620,
+  "mating_radial_offset_mm":0.020,
+  "weld_radii_mm":[6.37,6.61],
+  "lateral_proof_N":5.37,
+  "tension_proof_N":64.0
+}

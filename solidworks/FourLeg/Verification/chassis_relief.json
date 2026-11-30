@@ -1,0 +1,75 @@
+{
+  "basis": "R18 archived assembly, sphere-center world coordinates, mm",
+  "leg2_yaw_pocket_min_mm": [
+    3.25,
+    -3.0,
+    -12.8
+  ],
+  "leg2_yaw_pocket_max_mm": [
+    10.6,
+    3.0,
+    -8.0
+  ],
+  "original_mm3": 4251.30260929318,
+  "modified_mm3": 4223.232213032255,
+  "removed_mm3": 28.07039626092501,
+  "original_centroid_mm": [
+    -1.9982249604532014,
+    4.393889673930517,
+    3.192987774747017
+  ],
+  "modified_centroid_mm": [
+    -2.079434806729869,
+    4.423910940165803,
+    3.2904169128353518
+  ],
+  "hardware": {
+    "fixed_carrier": {
+      "original_intersection_mm3": 0.26903551954911537,
+      "revised_gap_mm": 0.22988075830699306
+    },
+    "carrier_screw_1": {
+      "original_intersection_mm3": 1.9097032268656124,
+      "revised_gap_mm": 0.8199999999958871
+    }
+  },
+  "affected_straight_members": [
+    {
+      "leg": 2,
+      "branch": "cradle_2",
+      "from_leg2_yaw_mm": [
+        5.151948056378234,
+        -6.0,
+        -13.321909535609572
+      ],
+      "to_leg2_yaw_mm": [
+        8.313708514471998,
+        8.0,
+        -13.264718577978973
+      ],
+      "original_diameter_mm": 3.3,
+      "min_remaining_depth_mm": 2.114722267353352,
+      "min_area_mm2": 5.7895524389202375,
+      "min_area_fraction": 0.6769042343022181
+    },
+    {
+      "leg": 4,
+      "branch": "cradle_1",
+      "from_leg2_yaw_mm": [
+        8.313708514471998,
+        -7.0,
+        -13.264718577978973
+      ],
+      "to_leg2_yaw_mm": [
+        8.313708514471998,
+        25.0,
+        -13.264718577978973
+      ],
+      "original_diameter_mm": 3.3,
+      "min_remaining_depth_mm": 2.1147185779789726,
+      "min_area_mm2": 5.789540756855634,
+      "min_area_fraction": 0.6769028684558804
+    }
+  ],
+  "removed_material_outside_two_struts_mm3": 0.0
+}

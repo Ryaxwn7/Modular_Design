@@ -1,0 +1,23 @@
+feature,nominal_margin,adverse_allowance,worst_margin,unit,criterion
+T head insertion radial,0.065,0.03,0.035,mm,positive residual
+T head insertion tangential at r=4.225,0.07604999999999999,0.041798425743481665,0.03425157425651833,mm,positive residual
+T neck radial in track,0.05,0.03,0.020000000000000004,mm,positive residual
+"Stationary dowel, centred in receiver",0.03500000000000003,0.030458012877950025,0.004541987122050006,mm,positive residual
+Head underside to terminal lip,0.02499999999999993,0.017,0.007999999999999927,mm,positive residual
+Deployed T tip to opposing cavity floor,0.020000000000000018,0.013000000000000001,0.007000000000000017,mm,positive residual
+Retracted head below face,0.010000000000000002,0.008,0.0020000000000000018,mm,positive residual
+Reverse travel with gauged shoulder clearance,0.022,0.016,0.005999999999999998,mm,assembled head shoulder gap measured under guide stop load
+Load key minimum axial engagement,0.11,0.03,0.08,mm,positive residual
+Load key minimum flank width,0.58,0.04,0.5399999999999999,mm,positive residual
+"Load-key phase, each side",0.35,0.16,0.18999999999999997,deg,positive residual
+Unloaded carrier passes below load keys,0.02,0.013000000000000001,0.006999999999999999,mm,positive residual
+Lead-in T mouth at R4.225,0.225,0.1131830724035422,0.11181692759645781,mm,positive residual
+Dowel entry cone full shaft at mouth,0.16049999999999998,0.1086150413934108,0.05188495860658918,mm,positive residual
+Outer lip radial overlap,0.15000000000000036,0.03,0.12000000000000036,mm,positive residual
+Open inner side excludes axial bearing,0.20000000000000018,0.04,0.16000000000000017,mm,positive residual
+Terminal bearing length at smallest radius,2.451294031041707,0.05570796326794897,2.395586067773758,mm,positive residual
+Magnet minimum diametral fit,0.16000000000000014,0.115,0.04500000000000014,mm,positive residual
+Magnet root seating clearance at max magnet thickness,0.19999999999999996,0.17,0.029999999999999943,mm,positive residual
+Opposed pusher separation at nearest valid clock,0.21000000000000008,0.03751327412287184,0.17248672587712824,mm,positive residual
+Shear dowel guide radial play,0.030000000000000027,0.013000000000000001,0.017000000000000026,mm,positive residual
+Revised carbon tube / key positive intersection,0.0,0,0.0,mm3,zero interference

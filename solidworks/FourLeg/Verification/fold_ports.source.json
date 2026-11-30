@@ -1,0 +1,8 @@
+{
+  "source_step_sha256": "1beabcc7915eecbbc49fa50e3da9f989d38c53a69779132d5268eed9ad1cba33",
+  "source_step": "r18_four_leg_datum_assembly.step",
+  "matched_solids": 394,
+  "max_centroid_difference_mm": 4.39196654727566e-05,
+  "max_relative_volume_difference": 3.382820698354407e-05,
+  "distinct_poses_including_control": 36
+}

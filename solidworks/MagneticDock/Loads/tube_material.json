@@ -1,0 +1,17 @@
+{
+  "material": "Hexcel HexPly 8552/35%/134 AS4 unidirectional carbon-epoxy",
+  "datasheet": "https://www.hexcel.com/wp-content/uploads/2025/12/HexPly_8552_eu_DataSheet1.pdf",
+  "layup": "six axial UD plies, staggered perimeter seams; 4.00 square OD and 2.40 square ID acceptance, 0.80 finished wall",
+  "coupon_cured_ply_mm": 0.130,
+  "density_g_cm3": 1.58,
+  "room_dry_axial_compressive_modulus_MPa": 128000.0,
+  "room_dry_axial_tensile_modulus_MPa": 141000.0,
+  "transverse_tensile_modulus_MPa": 10000.0,
+  "room_dry_tensile_longitudinal_MPa": 2207.0,
+  "room_dry_compressive_longitudinal_MPa": 1531.0,
+  "room_dry_tensile_transverse_MPa": 81.0,
+  "room_dry_inplane_shear_MPa": 114.0,
+  "room_dry_shortbeam_shear_MPa": 128.0,
+  "qualification_screen_MPa": {"axial_abs":200.0,"transverse_tensor_norm":18.0,"axial_shear_norm":30.0},
+  "scope": "Custom mandrel-consolidated tube, 25 C dry, screening values are conservative engineering acceptance targets. Datasheet laminate averages do not qualify the actual square corner or an as-built tube."
+}

@@ -1,0 +1,8 @@
+{
+  "source_step_sha256": "41d55fa2e724cc189478905c9fb05f0e02bb6faaa3b04d8e979a7904b82f2dec",
+  "source_step": "fourleg_neutral_verified.step",
+  "matched_solids": 394,
+  "max_centroid_difference_mm": 0.012219282809335688,
+  "max_relative_volume_difference": 0.0008633877156897919,
+  "distinct_poses_including_control": 36
+}

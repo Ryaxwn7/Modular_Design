@@ -1,0 +1,13 @@
+part_a,part_b,distance_mm
+static_front_jaw,flanged_spindle,0.035000000000000309
+static_front_jaw,upper_shaft_clip,0.34999999999999964
+static_front_jaw,restored_cap_screw_2,7.5811240963087458
+static_front_jaw,cradle_outer_cap_screw_1,1.7000000000000011
+static_front_jaw,static_rear_jaw,0.19999999999998
+static_rear_jaw,flanged_spindle,0.035000000000419092
+static_rear_jaw,upper_shaft_clip,0.34999999999999964
+static_rear_jaw,restored_cap_screw_2,1.7000000000000011
+static_rear_jaw,cradle_outer_cap_screw_1,7.5811240963087467
+static_rear_jaw,static_front_jaw,0.19999999999998
+yaw_tool_screw_1,pitch_yoke,0.10000000000452182
+yaw_tool_screw_2,pitch_yoke,0.10000000000452182

@@ -1,0 +1,119 @@
+{
+  "geometry_sha256": "2a4e88575ae54d70589e7d36d4b170184d8bc57782848ad75d4e6e54101f602e",
+  "states": [
+    {
+      "drive_deg": 0,
+      "lift_mm": 0.0,
+      "turn_deg": 0.0,
+      "gap_mm": 0.0
+    },
+    {
+      "drive_deg": 5,
+      "lift_mm": 0.11666666666666665,
+      "turn_deg": 0.0,
+      "gap_mm": 0.0
+    },
+    {
+      "drive_deg": 10,
+      "lift_mm": 0.2333333333333333,
+      "turn_deg": 0.0,
+      "gap_mm": 0.0
+    },
+    {
+      "drive_deg": 15,
+      "lift_mm": 0.35,
+      "turn_deg": 0.0,
+      "gap_mm": 0.0
+    },
+    {
+      "drive_deg": 20,
+      "lift_mm": 0.4666666666666666,
+      "turn_deg": 0.0,
+      "gap_mm": 0.0
+    },
+    {
+      "drive_deg": 25,
+      "lift_mm": 0.5833333333333334,
+      "turn_deg": 0.0,
+      "gap_mm": 0.0
+    },
+    {
+      "drive_deg": 30,
+      "lift_mm": 0.7,
+      "turn_deg": 0.0,
+      "gap_mm": 0.0
+    },
+    {
+      "drive_deg": 35,
+      "lift_mm": 0.7,
+      "turn_deg": 5,
+      "gap_mm": 0.0
+    },
+    {
+      "drive_deg": 40,
+      "lift_mm": 0.7,
+      "turn_deg": 10,
+      "gap_mm": 0.0
+    },
+    {
+      "drive_deg": 45,
+      "lift_mm": 0.7,
+      "turn_deg": 15,
+      "gap_mm": 0.0
+    },
+    {
+      "drive_deg": 51.58,
+      "lift_mm": 0.7,
+      "turn_deg": 21.58,
+      "gap_mm": 0.0
+    },
+    {
+      "drive_deg": 56.0,
+      "lift_mm": 0.7,
+      "turn_deg": 26.0,
+      "gap_mm": 0.0
+    },
+    {
+      "drive_deg": -3,
+      "lift_mm": 0.0,
+      "turn_deg": 0.0,
+      "gap_mm": 0.0
+    },
+    {
+      "drive_deg": -12,
+      "lift_mm": 0.0,
+      "turn_deg": 0.0,
+      "gap_mm": 0.007123889803846893
+    },
+    {
+      "drive_deg": -18,
+      "lift_mm": 0.0,
+      "turn_deg": 0.0,
+      "gap_mm": 0.03853981633974483
+    },
+    {
+      "drive_deg": -26,
+      "lift_mm": 0.0,
+      "turn_deg": 0.0,
+      "gap_mm": 0.11114551322270894
+    },
+    {
+      "drive_deg": -34,
+      "lift_mm": 0.0,
+      "turn_deg": 0.0,
+      "gap_mm": 0.18375121010567305
+    },
+    {
+      "drive_deg": -40,
+      "lift_mm": 0.0,
+      "turn_deg": 0.0,
+      "gap_mm": 0.26543261909900767
+    },
+    {
+      "drive_deg": -45,
+      "lift_mm": 0.0,
+      "turn_deg": 0.0,
+      "gap_mm": 0.3335004599267865
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+carrier_float_mm,angle_relative_to_locked_deg,forbidden_overlap_mm3,positive_stop
+0.0,-1.0,0.0,False
+0.0,-0.36,0.0,False
+0.0,-0.34,0.0,False
+0.0,0.0,0.0,False
+0.0,0.34,0.0,False
+0.0,0.36,0.0,False
+0.0,1.0,0.0,False
+0.13,-1.0,0.01094621757734685,True
+0.13,-0.36,6.400870788767906e-05,True
+0.13,-0.34,0.0,False
+0.13,0.0,0.0,False
+0.13,0.34,0.0,False
+0.13,0.36,0.00017003451314368385,True
+0.13,1.0,0.011052243383066387,True

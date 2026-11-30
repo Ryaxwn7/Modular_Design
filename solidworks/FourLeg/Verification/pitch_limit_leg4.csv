@@ -1,0 +1,9 @@
+leg,requested_deg,actual_deg,drag_accepted
+4,115,115,True
+4,120,120,True
+4,125,120,False
+4,130,120,False
+4,-115,-115,True
+4,-120,-120,True
+4,-125,-120,False
+4,-130,-120,False

@@ -1,0 +1,22 @@
+{
+  "baseline": {
+    "source_step_sha256": "41d55fa2e724cc189478905c9fb05f0e02bb6faaa3b04d8e979a7904b82f2dec",
+    "source_step": "fourleg_neutral_verified.step",
+    "matched_solids": 394,
+    "max_centroid_difference_mm": 0.012219282809335688,
+    "max_relative_volume_difference": 0.0008633877156897919
+  },
+  "head_input_fingerprint_at_start": "80b760d852b1b8b11c4b4a6f8ed2de7279eefb3db63df29623d5a45db9835689",
+  "bus_parts": {
+    "pitch_bus_guide": "831566199c3b75f2ff5cecfaa9d861efe26cdb17d57026fa045ac65190ece24a",
+    "pitch_bus_rotor": "011543b8ac4a4c94ab1fd503740fef94651389c99f432ca4de66a0245c0e8082",
+    "pitch_bus_moving_tail": "6339c66520febe500073f010af51602bc8ea458f623f100e6fc0998dff0a1988",
+    "pitch_bus_fixed_tail": "969f448f8db3b4d247b4a696eee35fe310361891f48cf6b57de592ddaee2f46d",
+    "pitch_bus_fork_clip_1": "9550332f20bd801ba550409c10cd102d6dfa5b243aa6fa818afe8e68b240c8ef",
+    "pitch_bus_fork_clip_2": "54afdfc42383523d9bd7af51b786826b51e6c12aced6fea01f1895945d2ae912"
+  },
+  "ribbon_generator_sha256": "b4aaad05be235392f1c727cb2fcf9d949d022bd9fd02938b5dc5f13bafa5e3d9",
+  "samples": 1,
+  "unique_joint_states": 1,
+  "positive_intersections": 0
+}

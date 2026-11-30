@@ -1,0 +1,15 @@
+case,friction_assumed,Fx_N,Fy_N,Fz_tension_N,Mx_Nmm,My_Nmm,Mz_Nmm,no_clamp_feasible,normal_needed_N,centered_preload_needed_N
+compression,0.0,0,0,-8,0,0,0,True,0.0,0.0
+tension,0.0,0,0,8,0,0,0,False,0.0,8.0
+pure_shear,0.0,8,0,0,0,0,0,False,inf,inf
+pure_torsion,0.0,0,0,0,0,0,52,False,inf,inf
+pure_bend,0.0,0,0,0,52,0,0,False,8.006224139797071,8.006224139797071
+compression_plus_bend,0.0,0,0,-8,26,0,0,True,4.003112069898536,0.0
+cantilever_reference,0.0,0.0,2.974,0.0,297.13,0.0,0.0,False,inf,inf
+compression,0.3,0,0,-8,0,0,0,True,0.0,0.0
+tension,0.3,0,0,8,0,0,0,False,0.0,8.0
+pure_shear,0.3,8,0,0,0,0,0,False,26.666666666666668,26.666666666666668
+pure_torsion,0.3,0,0,0,0,0,52,False,26.66825842851739,26.66825842851739
+pure_bend,0.3,0,0,0,52,0,0,False,8.006224139797071,8.006224139797071
+compression_plus_bend,0.3,0,0,-8,26,0,0,True,4.003112069898536,0.0
+cantilever_reference,0.3,0.0,2.974,0.0,297.13,0.0,0.0,False,45.74787266649815,45.74787266649815

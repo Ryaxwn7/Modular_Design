@@ -1,0 +1,27 @@
+{
+  "revised_mass_g": 311.05356114974217,
+  "revised_com_mm": [
+    -0.02042516438353535,
+    0.5741815972436101,
+    0.008379942042855007
+  ],
+  "one_head_g": 2.90975342292868,
+  "one_head_face_com_mm": [
+    1.5282802737707297,
+    -2.271347320857966,
+    -11.32827316023019
+  ],
+  "active_passive_com_shift_bound_mm": 0.003347129600492917,
+  "all_attitude_peak_upper_multiplier": 1.0177633209567267,
+  "source_sha256": {
+    "geometry.csv": "93749e20303fa22dba7688fa792c0a8308ad552c12805026f381359e5415b690",
+    "drive.csv": "61b388bf1cd958ffc1588c94dac1b4af23b2d97f032662ff724430fd40d6a5b6",
+    "electronics.csv": "a84e5842ff109f6ed2a4cf4fce6bb8cf386362886a0bcd6d8115bf4853e548fe",
+    "poses.json": "9ea55711b73b68a22b218ea6e4a9bb04fcc30b66ec09992e4c268b62c45d841a",
+    "assumptions.json": "759e1fd52af83927e7431a026a1a7e59cdfd5635fdf961a3dc02bc08107f16b9",
+    "load_inputs.json": "802f1d5a25b2f844e940079c72ec0afae3389741c8c56a3f5d5cb7d350148ce0",
+    "lower_tube.step": "7be8a08427599289b81780204eb7d6eca88a7ac520e32687d5b9ff45e9caf216",
+    "tolerance_stack.csv": "ebf6f265d83f533063e720bdfabc5e7d202a3b5acf39425dab06cd14faaa3b66",
+    "pitch_bus.csv": "5b87acd07683804cb7711d569fe0847a71db8d1099e776a17831c33c3aba7697"
+  }
+}

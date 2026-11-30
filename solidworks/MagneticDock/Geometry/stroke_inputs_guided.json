@@ -1,0 +1,65 @@
+{
+  "geometry_sha256": "2a4e88575ae54d70589e7d36d4b170184d8bc57782848ad75d4e6e54101f602e",
+  "states": [
+    {
+      "drive_deg": 0.0,
+      "lift_mm": 0.0,
+      "turn_deg": 0.0,
+      "gap_mm": 3.0
+    },
+    {
+      "drive_deg": 0.0,
+      "lift_mm": 0.0,
+      "turn_deg": 0.0,
+      "gap_mm": 0.15
+    },
+    {
+      "drive_deg": 4.285714285714286,
+      "lift_mm": 0.1,
+      "turn_deg": 0.0,
+      "gap_mm": 0.15
+    },
+    {
+      "drive_deg": 10.714285714285715,
+      "lift_mm": 0.25,
+      "turn_deg": 0.0,
+      "gap_mm": 0.15
+    },
+    {
+      "drive_deg": 16.071428571428573,
+      "lift_mm": 0.375,
+      "turn_deg": 0.0,
+      "gap_mm": 0.15
+    },
+    {
+      "drive_deg": 21.42857142857143,
+      "lift_mm": 0.5,
+      "turn_deg": 0.0,
+      "gap_mm": 0.15
+    },
+    {
+      "drive_deg": 21.42857142857143,
+      "lift_mm": 0.5,
+      "turn_deg": 0.0,
+      "gap_mm": 0.075
+    },
+    {
+      "drive_deg": 21.42857142857143,
+      "lift_mm": 0.5,
+      "turn_deg": 0.0,
+      "gap_mm": 0.0
+    },
+    {
+      "drive_deg": 25.714285714285715,
+      "lift_mm": 0.6,
+      "turn_deg": 0.0,
+      "gap_mm": 0.0
+    },
+    {
+      "drive_deg": 30.000000000000004,
+      "lift_mm": 0.7,
+      "turn_deg": 0.0,
+      "gap_mm": 0.0
+    }
+  ]
+}
