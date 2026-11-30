@@ -1,0 +1,31 @@
+{
+  "reference": "R23 neutral, mm",
+  "motor_bounds": [
+    1.0562,
+    2.6031,
+    -39.53,
+    23.0913,
+    22.259,
+    0.77
+  ],
+  "plug_trial_bounds": [
+    17.0913,
+    -2.3969,
+    -41.53,
+    31.7516,
+    12.9954,
+    -32.53
+  ],
+  "bench_bounds": [
+    -43.0,
+    -29.0,
+    -50.0,
+    43.0,
+    39.0,
+    74.16
+  ],
+  "clock_sign": 1,
+  "intersections_mm3": {},
+  "motor_solids": 4,
+  "reference_bench_solids": 104
+}

@@ -1,0 +1,23 @@
+{
+  "pivot_radius_mm": 70,
+  "housing_face_radius_mm": 25,
+  "wall_mm": 3.0,
+  "housing_volume_mm3": 59853.10768881354,
+  "neutral_robot_bounds_mm": [
+    -77.4456,
+    -121.4589,
+    -75.0,
+    138.082,
+    121.4589,
+    144.16
+  ],
+  "minimum_screw_seat_material_fraction": 1.0,
+  "minimum_cartridge_to_sector_boundary_mm": 3.332441599229452,
+  "minimum_leg_or_service_to_housing_plane_mm_excluding_mount_posts": 3.469999999999999,
+  "full_yaw_pitch_range_deg": [
+    -120,
+    120
+  ],
+  "sector_test": "Each cartridge fits its own tetrahedral direction Voronoi sector. Distinct cartridges separated by at least twice the boundary clearance. For lower-leg motion subtract maximum half-step displacement.",
+  "assembly_solid_count": 433
+}

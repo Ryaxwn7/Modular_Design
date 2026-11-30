@@ -1,0 +1,13 @@
+{
+  "insertion_travel_mm": 14,
+  "fixture": "bare leg with spacer and indexed pinion; before bench posts/base",
+  "positive_volume_overlaps_mm3": {},
+  "checked_solid_validity": [
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "readback_solid_count": 109
+}
