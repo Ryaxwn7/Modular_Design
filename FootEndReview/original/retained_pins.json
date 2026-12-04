@@ -1,0 +1,23 @@
+{
+  "purchasing_code": "Rotor Clip DE-1.9ST PD",
+  "source": "https://www.rotorclip.com/product/de-1-9/",
+  "catalogue": "https://www.rotorclip.com/wp-content/uploads/2023/06/de.pdf",
+  "pin_shank_mm": 2.69,
+  "groove_diameter_mm": 1.87,
+  "groove_width_mm": 0.56,
+  "pin_end_margin_mm": 1.05,
+  "groove_y_interval_mm": [
+    0.64,
+    1.2
+  ],
+  "cheek_y_max_mm": 0.6,
+  "ring_swing_diameter_mm": 4.8,
+  "pin_y_limits_mm": [
+    -7.49,
+    2.25
+  ],
+  "pin_pair_volume_mm3": 114.09630387361001,
+  "nominal_model_pair_max_common_mm3": 0.0,
+  "nominal_model_pair_count": 15,
+  "ring_geometry": "three-lug representation; use purchased manufacturer's part, reviewed in a full circular installed envelope"
+}

@@ -1,0 +1,15 @@
+{
+  "sampled_steps": 64,
+  "max_common_mm3": 0.0,
+  "fork_lug_side_clearance_each_mm": 0.03,
+  "root_endface_gap_mm": 0.1,
+  "pin_hole_diametral_clearance_mm": 0.01,
+  "pin_centerline_misalignment_budget_mm": 0.005,
+  "ring_to_fork_plane_min_mm": 0.04,
+  "ring_to_other_ring_full_envelope_min_mm": 3.2,
+  "descent_pitch_deg": 0.0,
+  "descent_min_sample_mm": 1.299999999999999,
+  "descent_continuous_lower_mm": 1.049999999999999,
+  "descent_after_020mm_budget_mm": 0.849999999999999,
+  "clip_snap": "The maker supplies the installed dimensions. Elastic insertion force, spring retention, applicator fit and shaft burrs require samples."
+}

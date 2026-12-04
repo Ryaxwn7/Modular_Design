@@ -1,0 +1,24 @@
+{
+  "upper_step_sha256": "9995786fa0cb637d01be31905fc152456ea57351e5a126ab26d75a678ba1493a",
+  "checked_step_sha256": {
+    "oe_foot.step": "4c97e062d0c29bcfda3b2b4224781a1b0b08caaa686e83d31d233b7673a5f14e",
+    "oe_square_clevis.step": "4a61cc36516cd076c67cbb9e6f635d773cd6010b5f5d10c2de59f955eb8946e2",
+    "oe_retained_pins.step": "fde8da85b0c8fa7df5e5d90f70a20c854386447ceceff5ebb11acddcb8c8fb45"
+  },
+  "stock_upper_radius_mm": 10.0,
+  "upper_height_mm": 20.6,
+  "finish_volume_mm3": 2939.540722313603,
+  "proximal_y_range_mm": [
+    -7.49,
+    2.25
+  ],
+  "flank_lower_mm": 0.2999999999999998,
+  "distal_lower_mm": 8.101091729080181,
+  "proximal_radius_mm": 31.697833963912796,
+  "floor_sample_min_mm": 2.93576374326305,
+  "floor_min_pitch_deg": -121,
+  "floor_continuous_lower_mm": 2.653148836780858,
+  "lower_all_pitch_mm": 0.2999999999999998,
+  "lower_with_assembly_budget_mm": 0.09999999999999981,
+  "budget_mm": 0.2
+}

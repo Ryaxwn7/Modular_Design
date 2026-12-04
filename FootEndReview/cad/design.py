@@ -59,6 +59,12 @@ def build():
  s=box(-5,-22,29,10,40,4)
  # Preserve the controller adhesive datum at x=0. Keep the entire original stiff tube envelope.
  beam=box(-4,-5.25,32.9,4,4,18.58)
+ # Ball-ended relief on the solid stem for the -45 degree ejector sector.
+ from OCP.BRepPrimAPI import BRepPrimAPI_MakeSphere
+ tip=(-.49,-6.05,49.12); relief=tube(tip,(0,0,1),1.42,.73)
+ for z in (49.12,49.85):
+  relief=fusion(relief,BRepPrimAPI_MakeSphere(gp_Pnt(-.49,-6.05,z),1.42).Shape())
+ beam=cut(beam,relief)
  s=fusion(s,beam)
  from OCP.BRepFilletAPI import BRepFilletAPI_MakeFillet
  from OCP.TopAbs import TopAbs_EDGE
@@ -74,18 +80,6 @@ def build():
  # Transition into the original solid rim of the Ti socket below the moving gear plane.
  s=fusion(s,box(-4.16,-5.41,44.15,4.32,4.32,1.00))
  s=fusion(s,back)
- # External force path from the rim to the solid stem, bypassing the thin rear diaphragm.
- band=cut(tube((0,0,51.56),(0,0,1),7.95,1.10),tube((0,0,51.53),(0,0,1),6.53,1.16))
- s=fusion(s,band)
- from OCP.BRepPrimAPI import BRepPrimAPI_MakeSphere
- for points in [
-  [(-2.4,-4.65,41.0),(-2.2,-7.9,45.5),(-1.05,-7.45,52.0)],
-  [(-3.55,-2.10,41.4),(-6.95,-1.15,45.3),(-7.10,2.35,52.0)],
-  [(-1.85,-4.75,40.7),(-1.70,-7.85,43.5),(5.60,-5.05,52.0)]]:
-  for p,q in zip(points[:-1],points[1:]):
-   direction=np.subtract(q,p);length=np.linalg.norm(direction)
-   s=fusion(s,tube(p,direction/length,1.12,length))
-  s=fusion(s,BRepPrimAPI_MakeSphere(gp_Pnt(*points[1]),1.12).Shape())
  # Continuous fixed radial load lands; mate pockets are open sectors between the three lands.
  for deg in (0,120,240):
   ang=math.radians(deg);cs,sn=math.cos(ang),math.sin(ang)
@@ -116,9 +110,3 @@ def build():
   out[name]=finish(name,c)
  (D/"manufactured.json").write_text(json.dumps(out,indent=2));print(out)
 if __name__=="__main__":build()
-
-
-
-
-
-

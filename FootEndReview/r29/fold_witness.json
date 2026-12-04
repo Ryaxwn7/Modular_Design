@@ -1,0 +1,135 @@
+{
+  "sample_count": 720,
+  "yaw_step_deg": 5,
+  "mesh_deflection_mm": 0.015,
+  "min_sampled_stationary_gap_mm": 0.31127574066605845,
+  "min_sampled_carriage_gap_mm": 21.787396159755247,
+  "exact_intersection_witness": [
+    {
+      "pitch_deg": -120,
+      "tests": [
+        {
+          "group": "fixed",
+          "yaw_deg": 240,
+          "min_mesh_gap_mm": 0.31127574066605845,
+          "pairs": 4216,
+          "brep_candidates": 8,
+          "overlaps": []
+        },
+        {
+          "group": "co_rotating",
+          "yaw_deg": 0,
+          "min_mesh_gap_mm": 23.771016930835966,
+          "pairs": 1922,
+          "brep_candidates": 0,
+          "overlaps": []
+        }
+      ]
+    },
+    {
+      "pitch_deg": -110,
+      "tests": [
+        {
+          "group": "fixed",
+          "yaw_deg": 250,
+          "min_mesh_gap_mm": 4.187519967052501,
+          "pairs": 4216,
+          "brep_candidates": 0,
+          "overlaps": []
+        },
+        {
+          "group": "co_rotating",
+          "yaw_deg": 0,
+          "min_mesh_gap_mm": 25.51564809809679,
+          "pairs": 1922,
+          "brep_candidates": 0,
+          "overlaps": []
+        }
+      ]
+    },
+    {
+      "pitch_deg": -105,
+      "tests": [
+        {
+          "group": "fixed",
+          "yaw_deg": 250,
+          "min_mesh_gap_mm": 6.106064296165014,
+          "pairs": 4216,
+          "brep_candidates": 0,
+          "overlaps": []
+        },
+        {
+          "group": "co_rotating",
+          "yaw_deg": 0,
+          "min_mesh_gap_mm": 26.535992730143562,
+          "pairs": 1922,
+          "brep_candidates": 0,
+          "overlaps": []
+        }
+      ]
+    },
+    {
+      "pitch_deg": 105,
+      "tests": [
+        {
+          "group": "fixed",
+          "yaw_deg": 70,
+          "min_mesh_gap_mm": 9.01666690651436,
+          "pairs": 4216,
+          "brep_candidates": 0,
+          "overlaps": []
+        },
+        {
+          "group": "co_rotating",
+          "yaw_deg": 0,
+          "min_mesh_gap_mm": 21.855493703365042,
+          "pairs": 1922,
+          "brep_candidates": 0,
+          "overlaps": []
+        }
+      ]
+    },
+    {
+      "pitch_deg": 110,
+      "tests": [
+        {
+          "group": "fixed",
+          "yaw_deg": 70,
+          "min_mesh_gap_mm": 6.295120355732515,
+          "pairs": 4216,
+          "brep_candidates": 0,
+          "overlaps": []
+        },
+        {
+          "group": "co_rotating",
+          "yaw_deg": 0,
+          "min_mesh_gap_mm": 22.029955643131853,
+          "pairs": 1922,
+          "brep_candidates": 0,
+          "overlaps": []
+        }
+      ]
+    },
+    {
+      "pitch_deg": 120,
+      "tests": [
+        {
+          "group": "fixed",
+          "yaw_deg": 50,
+          "min_mesh_gap_mm": 2.463331066244149,
+          "pairs": 4216,
+          "brep_candidates": 1,
+          "overlaps": []
+        },
+        {
+          "group": "co_rotating",
+          "yaw_deg": 0,
+          "min_mesh_gap_mm": 22.682224408620595,
+          "pairs": 1922,
+          "brep_candidates": 0,
+          "overlaps": []
+        }
+      ]
+    }
+  ]
+}

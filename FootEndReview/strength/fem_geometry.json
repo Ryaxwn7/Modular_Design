@@ -1,7 +1,7 @@
 {
   "step": "spine.step",
-  "sha256": "868efd87d87ece7c10969744256f68f02a8a70e16658ae5e1a5a04f1b6e3ff09",
-  "local_size_mm": 0.18,
+  "sha256": "fc35f5a82e342ee907473477ce74e64abc5110a2eb9e2f080a2d005e9e4e79b3",
+  "local_size_mm": null,
   "hole_x_mm": 3.0,
   "hole_z_mm": 31.0,
   "hole_radius_mm": 0.8,

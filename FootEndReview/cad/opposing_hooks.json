@@ -1,0 +1,38 @@
+{
+  "Approach": {
+    "overlap_mm3": 0.0,
+    "minimum_gap_mm": 3.857084263840418
+  },
+  "Captured": {
+    "overlap_mm3": 0.0,
+    "minimum_gap_mm": 1.3069999982265017
+  },
+  "Ejected": {
+    "overlap_mm3": 0.0,
+    "minimum_gap_mm": 1.6405004581532836
+  },
+  "Inserted": {
+    "overlap_mm3": 0.0,
+    "minimum_gap_mm": 0.6069999982264989
+  },
+  "LoadedLocked": {
+    "overlap_mm3": 0.0,
+    "minimum_gap_mm": 0.6068866623753698
+  },
+  "Locked": {
+    "overlap_mm3": 0.0,
+    "minimum_gap_mm": 0.6128213287340615
+  },
+  "PilotGuided": {
+    "overlap_mm3": 0.0,
+    "minimum_gap_mm": 0.9569999982265074
+  },
+  "Released": {
+    "overlap_mm3": 0.0,
+    "minimum_gap_mm": 1.3069999982265017
+  },
+  "Withdrawn": {
+    "overlap_mm3": 0.0,
+    "minimum_gap_mm": 3.857084263840418
+  }
+}

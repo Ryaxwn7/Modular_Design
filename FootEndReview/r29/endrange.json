@@ -1,0 +1,53 @@
+{
+  "cells": 1139,
+  "yaw_deg": [
+    0,
+    360
+  ],
+  "pitch_intervals_deg": [
+    [
+      -120,
+      -106
+    ],
+    [
+      106,
+      120
+    ]
+  ],
+  "motion_radius_mm": 84.64318102899733,
+  "combined_mesh_allowance_mm": 0.06,
+  "minimum_sample": [
+    0.3479800549207468,
+    -119.9453125,
+    239.1015625
+  ],
+  "estimated_min_after_mesh_and_cell_motion_mm": 0.10005354218801854,
+  "stop_witnesses": [
+    {
+      "pitch_deg": -120.0,
+      "yaw_deg": 239.09999999999977,
+      "mesh_gap_mm": 0.3092888655639925,
+      "exact_gap_mm": 0.3091254036021969,
+      "moving_index": 0,
+      "original_bench_index": 0,
+      "exact_intersections": {
+        "pairs": 4216,
+        "brep_candidates": 8,
+        "overlaps": []
+      }
+    },
+    {
+      "pitch_deg": 120.0,
+      "yaw_deg": 50.70000000000008,
+      "mesh_gap_mm": 2.461395673439992,
+      "exact_gap_mm": 2.461272533379744,
+      "moving_index": 0,
+      "original_bench_index": 3,
+      "exact_intersections": {
+        "pairs": 4216,
+        "brep_candidates": 2,
+        "overlaps": []
+      }
+    }
+  ]
+}

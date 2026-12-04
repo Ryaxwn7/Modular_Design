@@ -1,0 +1,103 @@
+﻿分类,品名,点动观测用量,位置闭环用量,单位,备料条件,采购或制作参数,模型或依据（仓库根目录起）,CAD标识
+R29 外购,Yaw 编码减速电机,1,1,台,必备,Waveshare DCGM-N20-12V-EN-200RPM，SKU 26377，12 V，150∶1，200 rpm，AB 7 PPR。,R29_N20/外购件BOM.csv,
+R29 外购,Pitch 舵机,1,1,台,必备,Waveshare CF12-6，7.4 V，AMP2.0-3P。,R29_N20/外购件BOM.csv,
+Yaw 控制,Pololu Jrk G2 21v3,1,0,块,二选一,型号 #3142，USB 发占空比指令，带配套数据线。,FootEndReview/bench_compatibility.md,
+Yaw 控制,Raspberry Pi Pico RP2040,1,0,块,二选一,配 USB 数据线，3.3 V 给编码器供电，GP2/GP3 计数。,FootEndReview/bench_compatibility.md,
+Yaw 控制,Basicmicro RoboClaw 2x7A,0,1,块,二选一,34 VDC 型，M1 接 N20，5 V 供编码器，EN1 A/B 输入，配 USB 数据线。,FootEndReview/bench_compatibility.md,
+Yaw 控制,Basicmicro VClamp 及功率电阻,0,1,套,条件选配,用普通单向台式电源时配置，再生能量吸收型电源可省。,FootEndReview/bench_compatibility.md,
+R29 外购,Pitch 总线控制板,1,1,块,必备,Waveshare Servo Driver with ESP32，刷 CF 系列固件，配 USB 数据线。,R29_N20/外购件BOM.csv,
+R29 外购,台式限流电源,2,2,路,必备,12 V 给 Yaw，7.4 V 给 Pitch，正极分开。使用 RoboClaw 时另核回馈吸收。,R29_N20/外购件BOM.csv,
+R29 外购,N20 原配六芯线,1,1,根,必备,原厂侧插头配线，核电机对线、VCC、GND、A、B。,R29_N20/外购件BOM.csv,
+R29 外购,Pitch 线束,1,1,套,必备,CF12-6 的 AMP2.0-3P、旋转侧短外伸插头和固定侧引线，按 R15 测通。,R29_N20/外购件BOM.csv,
+R29 外购,六路滑环,1,1,只,必备,MOFLON MMC118-S06。两路 VP、两路 GND、一路 DATA、一路备用。,R29_N20/外购件BOM.csv,
+R29 外购,Yaw 法兰轴承,2,2,只,必备,DDLF-1280ZZ。,R29_N20/外购件BOM.csv,
+R29 外购,小齿轮支撑轴承,1,1,只,必备,MR63ZZ。,R29_N20/外购件BOM.csv,
+R29 外购,Yaw 主轴挡圈,1,1,只,必备,DSH-8。,R29_N20/外购件BOM.csv,
+R29 外购,Pitch 驱动侧法兰轴承,1,1,只,必备,DDLF-1050。,R29_N20/外购件BOM.csv,
+R29 外购,Pitch 支承侧法兰轴承,1,1,只,必备,DDLF-850。,R29_N20/外购件BOM.csv,
+R29 外购,Pitch 从动齿轮 E 形挡圈,1,1,只,必备,DIN 6799，3.2 mm 槽，装于驱动短轴齿轮侧。,swarm-bots/docs/mechanical_design/pitch_retention_r9.md,
+R29 外购,Pitch 驱动短轴横销,1,1,枚,必备,Ø1.50 × 10 mm，连接钢套。,swarm-bots/docs/mechanical_design/pitch_retention_r9.md,
+R29 外购,Pitch 支承短轴横销,1,1,枚,必备,Ø1.00 × 10 mm。,swarm-bots/docs/mechanical_design/pitch_retention_r9.md,
+R29 外购,Pitch 压盖螺钉,4,4,枚,必备,M1.6 × 2.5，左右各两枚。,swarm-bots/docs/mechanical_design/pitch_interfaces_r10.md,
+R29 外购,主轴法兰钢销,2,2,枚,必备,Ø1.20 × 3 mm。,R29_N20/外购件BOM.csv,
+R29 外购,Yaw 至 Pitch 接口防脱销,1,1,枚,必备,Ø1 × 8 mm 圆柱钢销，横向穿过支架与主轴浅槽。,swarm-bots/docs/mechanical_design/drive_lightening_r11.md,
+R29 外购,轮芯沉头螺钉,4,4,枚,必备,M1.6 × 4。,R29_N20/外购件BOM.csv,
+R29 外购,限位环连接紧固件,4,4,套,必备,每套 M1.6 × 6 低头螺钉、薄螺母和 0.15 mm 垫片各一件。,R29_N20/外购件BOM.csv,
+R29 外购,滑环支架螺钉,2,2,枚,必备,M1.6 × 4。,R29_N20/外购件BOM.csv,
+R29 外购,舵盘双销,2,2,枚,必备,Ø1.50 × 3 mm，原舵盘配钻。,R29_N20/外购件BOM.csv,
+R29 外购,舵盘中心螺钉,1,1,枚,必备,M2.5 × 6 候选，先取下主动侧原厂 2-5_4，再装此一枚，保留反侧螺钉。实测螺距、牙长和到底余量。,R29_N20/外购件BOM.csv,
+R29 外购,N20 前板螺钉,2,2,枚,必备,按齿箱实测牙深选长，计入面板 2 mm 与垫片 1.4 mm。,R29_N20/外购件BOM.csv,
+R29 外购,台架安装紧固件,1,1,套,必备,底板四个 Ø3.3 通孔，立柱、面板和轴承盖按图及实物牙深配套，按两侧压盖和装拆状态点数。,swarm-bots/docs/mechanical_design/yaw_bench_r5.md,
+R29 外购,Yaw 静载力臂夹爪螺钉,2,2,枚,静载夹具,M1.6 × 6，静载夹爪使用，旋转扫掠前卸下。,swarm-bots/docs/mechanical_design/dual_axis_bench_r14.md,
+R29 外购,MA600A 读头含定制小板,1,1,套,选配,输出侧验证齿隙用，PCB 占位 7.10 × 4.36 × 0.60 mm，另配 M1.6 × 4 齐平沉头螺钉换下相应盖螺钉。,swarm-bots/docs/mechanical_design/yaw_encoder_r17.md,
+R29 外购,输出侧磁环,1,1,枚,选配,外 Ø14.5、内 Ø9、厚 2 mm，N35 候选，单对极沿直径充磁，配 MA600A。,swarm-bots/docs/mechanical_design/yaw_encoder_r17.md,
+R29 外购,角度及加载测量附件,1,1,套,必备,外部量角基准、力计。动态扭矩测试按仪器接口另配制动器和联轴器。,R29_N20/外购件BOM.csv,
+R29 沿用件,电机前板,1,1,件,必备,XYZ 外廓 21.37 × 23.02 × 2 mm。按原材料及 STEP 制样。,R29_N20/yaw/motor_face_plate.step,motor_face_plate
+R29 沿用件,小齿轮外端轴承板,1,1,件,必备,XYZ 外廓 13.78 × 15.59 × 3.15 mm。按原材料及 STEP 制样。,R29_N20/yaw/outboard_bearing_plate.step,outboard_bearing_plate
+R29 沿用件,小齿轮支柱 1,1,1,件,必备,XYZ 外廓 3.3 × 3.3 × 6.7 mm。按原材料及 STEP 制样。,R29_N20/yaw/pinion_support_post_1.step,pinion_support_post_1
+R29 沿用件,小齿轮支柱 2,1,1,件,必备,XYZ 外廓 3.3 × 3.3 × 6.7 mm。按原材料及 STEP 制样。,R29_N20/yaw/pinion_support_post_2.step,pinion_support_post_2
+R29 沿用件,Yaw 主动齿轮,1,1,件,必备,XYZ 外廓 6.59 × 6.63 × 9.75 mm。14 齿，模数 0.4。,R29_N20/yaw/pinion.step,pinion
+R29 沿用件,Yaw 齿圈,1,1,件,必备,XYZ 外廓 28.56 × 28.55 × 3.5 mm。70 齿，模数 0.4。,R29_N20/yaw/toothed_ring.step,toothed_ring
+R29 沿用件,下限位环,1,1,件,必备,XYZ 外廓 26.2 × 26.2 × 0.6 mm。按原材料及 STEP 制样。,R29_N20/yaw/lower_rim_retainer.step,lower_rim_retainer
+R29 沿用件,上限位环,1,1,件,必备,XYZ 外廓 26.2 × 26.2 × 0.6 mm。按原材料及 STEP 制样。,R29_N20/yaw/upper_rim_retainer.step,upper_rim_retainer
+R29 沿用件,法兰空心主轴,1,1,件,必备,XYZ 外廓 14.56 × 14.56 × 26.7 mm。主轴首件 7075 铝。,R29_N20/yaw/flanged_spindle.step,flanged_spindle
+R29 沿用件,铝轮芯,1,1,件,必备,XYZ 外廓 25.07 × 25.07 × 3.5 mm。按原材料及 STEP 制样。,R29_N20/yaw/aluminum_hub.step,aluminum_hub
+R29 沿用件,内圈隔套,1,1,件,必备,XYZ 外廓 8.88 × 8.88 × 1.7 mm。按原材料及 STEP 制样。,R29_N20/yaw/inner_race_spacer.step,inner_race_spacer
+R29 沿用件,内侧轴承架,1,1,件,必备,XYZ 外廓 26.65 × 36.74 × 7.43 mm。首件按铝座加工。,R29_N20/yaw/cradle_inner.step,cradle_inner
+R29 沿用件,外侧轴承架,1,1,件,必备,XYZ 外廓 26.65 × 36.74 × 7.25 mm。首件按铝座加工。,R29_N20/yaw/cradle_outer.step,cradle_outer
+R29 沿用件,内侧压盖,1,1,件,必备,XYZ 外廓 18.74 × 13.96 × 0.55 mm。按原材料及 STEP 制样。,R29_N20/yaw/cradle_inner_cap.step,cradle_inner_cap
+R29 沿用件,外侧压盖,1,1,件,必备,XYZ 外廓 18.74 × 13.96 × 0.55 mm。按原材料及 STEP 制样。,R29_N20/yaw/cradle_outer_cap.step,cradle_outer_cap
+R29 沿用件,滑环定子支架,1,1,件,必备,XYZ 外廓 18.74 × 7.24 × 4.37 mm。按原材料及 STEP 制样。,R29_N20/slip_ring/fixed_carrier.step,fixed_carrier
+R29 沿用件,定子线夹,1,1,件,必备,XYZ 外廓 1.56 × 2.76 × 4.06 mm。按原材料及 STEP 制样。,R29_N20/slip_ring/stator_relief_clip.step,stator_relief_clip
+R29 沿用件,柔顺转子联接套,1,1,件,必备,XYZ 外廓 4.94 × 4.94 × 1.5 mm。按原材料及 STEP 制样。,R29_N20/slip_ring/compliant_rotor_coupling.step,compliant_rotor_coupling
+R29 沿用件,转子出线夹,1,1,件,必备,XYZ 外廓 2.3 × 2.86 × 2.8 mm。按原材料及 STEP 制样。,R29_N20/slip_ring/rotor_lead_clip.step,rotor_lead_clip
+R29 沿用件,读头支架,1,1,件,选配,XYZ 外廓 7.17 × 3.06 × 2.2 mm。按原材料及 STEP 制样。,R29_N20/encoder/reader_bracket.step,reader_bracket
+R29 沿用件,磁环轮毂,1,1,件,选配,XYZ 外廓 10.7 × 10.7 × 2.26 mm。按原材料及 STEP 制样。,R29_N20/encoder/bonded_hub.step,bonded_hub
+R29 沿用件,Pitch 主动轮,1,1,件,必备,XYZ 外廓 10.7 × 4.8 × 10 mm。18 齿，模数 0.5。,R29_N20/pitch/pinion_blank.step,pinion_blank
+R29 沿用件,Pitch 支架,1,1,件,必备,XYZ 外廓 20 × 39.55 × 43.5 mm。按原材料及 STEP 制样。,R29_N20/pitch/pitch_yoke.step,pitch_yoke
+R29 沿用件,Pitch 驱动短轴,1,1,件,必备,XYZ 外廓 4.98 × 10.15 × 4.98 mm。按原材料及 STEP 制样。,R29_N20/pitch/pitch_drive_stub_shaft.step,pitch_drive_stub_shaft
+R29 沿用件,Pitch 支承短轴,1,1,件,必备,XYZ 外廓 4.98 × 3.95 × 4.98 mm。按原材料及 STEP 制样。,R29_N20/pitch/pitch_support_stub_shaft.step,pitch_support_stub_shaft
+R29 沿用件,Pitch 双平面传扭钢套,1,1,件,必备,XYZ 外廓 8.3 × 2.35 × 6.6 mm。按原材料及 STEP 制样。,R29_N20/pitch/pitch_drive_key_sleeve.step,pitch_drive_key_sleeve
+R29 沿用件,Pitch 从动轮,1,1,件,必备,XYZ 外廓 10 × 3.1 × 9.9 mm。18 齿，模数 0.5。,R29_N20/pitch/driven_blank.step,driven_blank
+R29 沿用件,Pitch 驱动压盖,1,1,件,必备,XYZ 外廓 16.3 × 0.55 × 10.53 mm。按原材料及 STEP 制样。,R29_N20/pitch/pitch_drive_cap.step,pitch_drive_cap
+R29 沿用件,Pitch 支承压盖,1,1,件,必备,XYZ 外廓 14.3 × 0.55 × 9.4 mm。按原材料及 STEP 制样。,R29_N20/pitch/pitch_support_cap.step,pitch_support_cap
+R29 沿用件,Pitch 配钻舵盘,1,1,件,必备,XYZ 外廓 15.99 × 4 × 15.99 mm。用原件配钻。,R29_N20/pitch/pitch_drilled_horn.step,pitch_drilled_horn
+R29 沿用件,轴承架立柱 1,1,1,件,必备,XYZ 外廓 5.3 × 5.3 × 35.75 mm。按原材料及 STEP 制样。,R29_N20/stand/cradle_post_1.step,cradle_post_1
+R29 沿用件,轴承架立柱 2,1,1,件,必备,XYZ 外廓 5.3 × 5.3 × 35.75 mm。按原材料及 STEP 制样。,R29_N20/stand/cradle_post_2.step,cradle_post_2
+R29 沿用件,台架底板,1,1,件,必备,XYZ 外廓 86 × 68 × 5 mm。按原材料及 STEP 制样。,R29_N20/stand/base.step,base
+R29 沿用件,电机立柱 1,1,1,件,必备,XYZ 外廓 4.6 × 4.6 × 37 mm。按原材料及 STEP 制样。,R29_N20/stand/motor_post_1.step,motor_post_1
+R29 沿用件,电机立柱 2,1,1,件,必备,XYZ 外廓 4.6 × 4.6 × 37 mm。按原材料及 STEP 制样。,R29_N20/stand/motor_post_2.step,motor_post_2
+R29 沿用件,线夹立柱,1,1,件,必备,XYZ 外廓 10.9 × 8.05 × 22.57 mm。按原材料及 STEP 制样。,R29_N20/stand/wire_clip_stand.step,wire_clip_stand
+R29 沿用件,Yaw 静载力臂,1,1,件,静载夹具,XYZ 外廓 52.9 × 20.3 × 2.2 mm。按原材料及 STEP 制样。,R29_N20/yaw_load/yaw_load_arm.step,yaw_load_arm
+R29 沿用件,Yaw 静载力臂后夹爪,1,1,件,静载夹具,XYZ 外廓 6.45 × 20.3 × 2.2 mm。按原材料及 STEP 制样。,R29_N20/yaw_load/yaw_load_arm_rear_jaw.step,yaw_load_arm_rear_jaw
+R29 沿用件,N20 电机面垫片,1,1,件,必备,12 × 10 × 1.40 mm，量配后加工铝片，通孔 Ø5，孔距 9 mm。,R29_N20/face_spacer.step,face_spacer
+接口制造,R29 至 OE 一体转接叉,1,1,件,必备,PA12 SLS/MJF 试装，按 R29 轴耳及双销实测铰孔，承载能力另验。,FootEndReview/r29/r29_oe_fork.step,r29_oe_fork
+接口制造,OE 足头、榫与一体背座,1,1,件,功能足头,Ti-6Al-4V，一体机加工，双孔 Ø2.7 mm，距 8 mm。替代 AU 旧背壳。,FootEndReview/original/oe_head_spine.step,back_body
+接口制造,OE 带槽有头销,2,2,枚,功能足头,车制 Ø2.69 mm，槽底 Ø1.87、宽 0.56、端余 1.05 mm；实物量槽及装夹。,FootEndReview/original/oe_retained_pins.step,production_pin
+接口采购,双销止退 E 形卡簧,2,2,枚,功能足头,Rotor Clip DE-1.9ST PD，DIN 6799，按产品选购；安装外包络 Ø4.80 mm。,FootEndReview/original/retained_pins.json,production_E_ring
+足头采购,NdFeB 圆片磁体,6,6,枚,功能足头,N48，Ø2 × 1 mm，轴向充磁，N/S 交替各 3 处，焊后粘装并核极性。,solidworks/MagneticDock/Capture/README.md,magnet_1_N … magnet_6_S
+足头定制机械,外随动销,3,3,枚,功能足头,Ti-6Al-4V，托盘压入，复核保持力。,solidworks/MagneticDock/Loads/Qualification/BroadFit/RT28AU/Proof/Loads/candidate_geometry.csv,outer_follower_1 … 3
+足头定制机械,抗剪直销,3,3,枚,功能足头,Ti-6Al-4V，保留导向及抗扭尺寸。,solidworks/MagneticDock/Loads/Qualification/BroadFit/RT28AU/Proof/Loads/candidate_geometry.csv,shear_dowel_1 … 3
+足头定制机械,固定接收盘,1,1,件,功能足头,Ti-10V-2Fe-3Al，RT28AP 同型接收盘。,solidworks/MagneticDock/Loads/Qualification/BroadFit/RT28AU/Proof/Loads/candidate_geometry.csv,receiver_plate
+足头定制机械,带锁钩升降转盘,1,1,件,功能足头,MP35N，RT28AS 三钩一体。,solidworks/MagneticDock/Loads/Qualification/BroadFit/RT28AU/Proof/Loads/candidate_geometry.csv,lift_rotor
+足头工艺,周焊及毂部填焊,1,1,工序,功能足头,接收盘与背壳按 AU 图施焊。六处毂焊区和周焊体是工艺体积，按一单焊接验收。,solidworks/MagneticDock/Loads/Qualification/BroadFit/RT28AU/Proof/Loads/candidate_geometry.csv,hub_plug_weld_1 … 6 / rim_laser_weld
+足头工艺,磁体胶接及分度工装,1,1,套,功能足头,选胶、表面状态与抗拔复验，焊后装磁。,solidworks/MagneticDock/Capture/README.md,磁体装配耗材
+足头定制机械,凸轮铆销,2,2,件,功能足头,钢，压铆连接凸轮环和齿扇。 按最终 AU 几何及配合制件。,solidworks/MagneticDock/DriveJournal/Root016/drive.csv,cam_rivet_1 … 2
+足头定制机械,随动凸轮环,1,1,件,功能足头,钢，复核升程与自由回程。 按最终 AU 几何及配合制件。,solidworks/MagneticDock/DriveJournal/Root016/drive.csv,follower_cam_ring
+足头定制机械,后驱动轴套,1,1,件,功能足头,青铜。 按最终 AU 几何及配合制件。,solidworks/MagneticDock/DriveJournal/Root016/drive.csv,rear_drive_bush
+足头定制机械,顶开凸轮与齿扇,1,1,件,功能足头,钢，检查完整旋转及退锁行程。 按最终 AU 几何及配合制件。,solidworks/MagneticDock/DriveJournal/Root016/drive.csv,ejector_cam_and_sector
+足头定制机械,复合齿轮,1,1,件,功能足头,钢，51/12 齿。 按最终 AU 几何及配合制件。,solidworks/MagneticDock/DriveJournal/Root016/drive.csv,compound_51_12
+足头定制机械,电机小齿轮,1,1,件,功能足头,钢，13 齿，微细齿形按 AU 输入。 按最终 AU 几何及配合制件。,solidworks/MagneticDock/DriveJournal/Root016/drive.csv,motor_pinion_13
+足头定制机械,复合齿轮轴,1,1,件,功能足头,钢。 按最终 AU 几何及配合制件。,solidworks/MagneticDock/DriveJournal/Root016/drive.csv,compound_journal
+足头定制机械,小齿轮支承轴套,1,1,件,功能足头,青铜。 按最终 AU 几何及配合制件。,solidworks/MagneticDock/DriveJournal/Root016/drive.csv,pinion_support_bush
+足头定制机械,止位簧片,1,1,件,功能足头,弹簧钢，坐定及挠曲态为同一片。 按最终 AU 几何及配合制件。,solidworks/MagneticDock/DriveJournal/Root016/drive.csv,detent_leaf_seated
+足头定制机械,局部推力垫,1,1,件,功能足头,青铜。 按最终 AU 几何及配合制件。,solidworks/MagneticDock/DriveJournal/Root016/drive.csv,local_thrust_pad
+足头定制机械,足头电机架,1,1,件,功能足头,7075 铝。 按最终 AU 几何及配合制件。,solidworks/MagneticDock/DriveJournal/Root016/drive.csv,motor_carrier
+足头定制机械,顶开推杆,1,1,件,功能足头,钢。 按最终 AU 几何及配合制件。,solidworks/MagneticDock/DriveJournal/Root016/drive.csv,release_plunger
+足头定制机械,顶开滚轮,1,1,件,功能足头,钢。 按最终 AU 几何及配合制件。,solidworks/MagneticDock/DriveJournal/Root016/drive.csv,release_roller
+足头定制机械,滚轮小轴,1,1,件,功能足头,钢。 按最终 AU 几何及配合制件。,solidworks/MagneticDock/DriveJournal/Root016/drive.csv,release_axle
+足头定制机械,回位弹簧,1,1,件,功能足头,弹簧钢，收回与顶出态为同一只。 按最终 AU 几何及配合制件。,solidworks/MagneticDock/DriveJournal/Root016/drive.csv,return_spring_rest
+足头采购,锁紧电机与减速头总成,1,1,套,功能足头,FAULHABER 0308A003B 和原厂预装 03B 125，含输出轴和原配电机柔性尾线。,solidworks/MagneticDock/Electronics/README.md,motor_0308_03B_envelope / motor_output_shaft / controller_motor_flex
+足头电子订制,锁紧控制 PCBA,1,1,套,功能足头,订制板 6.50 × 10.30 × 0.50 mm 含板耳。MCU STM32G031G8U6、三相桥 STSPIN233、降压 TPS62160 及电感、输入/输出电容、无源件与采样网络随 PCBA 报价。制板资料与换相需先完成，CAD 仅作器件包络。,solidworks/MagneticDock/Electronics/README.md,controller_substrate / mcu / bridge / buck / inductor / input_caps / output_caps / logic_passives / current_shunts / sense_network
+足头电子订制,板用绝缘座、胶膜与压夹,1,1,套,功能足头,一件绝缘座、内外胶膜各一层、一件电机柔性尾线固定压夹。,solidworks/MagneticDock/Electronics/README.md,controller_insulator / controller_bond_film / controller_bond_outer / controller_flex_clamp
+足头电子订制,足头临时供电及通信线束,1,1,套,功能足头,独立临时引线、应力释放和外部限流。仅在零位或经实物确认的有限 Yaw 角操作。随货电机三相软线接专用板。,FootEndReview/bench_compatibility.md,独立台架线束

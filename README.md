@@ -4,6 +4,8 @@
 
 | 用途 | 入口 |
 | --- | --- |
+| 单足控制台架首件 · Waveshare 编码器 N20 | [完整打样包](R29_功能足单足打样包.zip) · [单台采购、控制板和接线](FootEndReview/bench_compatibility.md) · [功能足适配与测试限制](FootEndReview/README.md) |
+| 足末端设计与强度复核 | [装配、行程与强度结果](FootEndReview/README.md) · [原机紧凑足端](FootEndReview/original/README.md) · [CF12 B 足端](FootEndReview/cad/README.md) |
 | 当前八舵机紧凑结构设计 | [原机碰撞包络、关节坐标和首轮器件容纳检查](solidworks/OriginalEnvelope/README.md) |
 | 磁吸＋螺旋锁紧足端 | [四腿 SolidWorks 总装](solidworks/MagneticDock/MD_FourLeg.SLDASM) · [双足对接副](solidworks/MagneticDock/MD_Docking_Pair.SLDASM) · [设计迭代与数字验证](solidworks/MagneticDock/README.md) |
 | 四腿整机 | [打开原生 SolidWorks 总装](solidworks/FourLeg/FourLeg_Robot.SLDASM) · [数字集成验收](solidworks/FourLeg/README.md) · [R18 几何基线 STEP](swarm-bots/runs/mechanical_design_300g/r18_foot_datum/r18_four_leg_datum_assembly.step) |

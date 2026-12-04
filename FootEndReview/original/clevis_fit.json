@@ -1,0 +1,17 @@
+{
+  "clevis_mm3": 1301.7252745369472,
+  "pins_mm3": 110.77063274007578,
+  "root_pairs_common_mm3": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "entry_plane_z_mm": 8,
+  "shaft_axis": "original Pitch Y through (0,0,0)",
+  "hub_inboard_mm": 4.8,
+  "web_and_cheek_max_cross_radius_mm": 9.829038610159184,
+  "positive_keep_needed": "retaining rings to be selected against actual pin groove and press/tool access"
+}

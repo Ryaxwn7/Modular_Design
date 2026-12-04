@@ -1,0 +1,20 @@
+{
+  "upper_step_sha256": "9995786fa0cb637d01be31905fc152456ea57351e5a126ab26d75a678ba1493a",
+  "installed_sha256": "4ff3707bf3a5d219463b10257c04f1c12239c77a5af3dabda1bf021320eda4f9",
+  "stock_upper_radius_mm": 10.0,
+  "upper_height_mm": 20.6,
+  "finish_volume_mm3": 2939.540722313603,
+  "proximal_y_range_mm": [
+    -7.49,
+    1.85
+  ],
+  "flank_lower_mm": 0.6999999999999997,
+  "distal_lower_mm": 8.101091729080181,
+  "proximal_radius_mm": 31.697833963912796,
+  "floor_sample_min_mm": 2.93576374326305,
+  "floor_min_pitch_deg": -121,
+  "floor_continuous_lower_mm": 2.653148836780858,
+  "lower_all_pitch_mm": 0.6999999999999997,
+  "lower_with_assembly_budget_mm": 0.4999999999999997,
+  "budget_mm": 0.2
+}

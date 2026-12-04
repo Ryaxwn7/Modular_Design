@@ -1,0 +1,17 @@
+{
+  "r19_stages": 17,
+  "unique_pair_tests": 10372,
+  "radius_mm": 54.86005059516051,
+  "source_sha256": {
+    "oe_foot.step": "4c97e062d0c29bcfda3b2b4224781a1b0b08caaa686e83d31d233b7673a5f14e",
+    "oe_retained_pins.step": "fde8da85b0c8fa7df5e5d90f70a20c854386447ceceff5ebb11acddcb8c8fb45",
+    "oe_square_clevis.step": "4a61cc36516cd076c67cbb9e6f635d773cd6010b5f5d10c2de59f955eb8946e2",
+    "r19_verified_motion.json": "0223a6a265902b81154d3e7ea4d4e61bb84065deaf0898c7e12ee71ff2e733fb"
+  },
+  "own_upper": "upper_installed_retained.json",
+  "worst_lower_mm": {
+    "head_head": 9.263797129013893,
+    "other_upper": 14.29763683763779,
+    "sphere": 5.5142711446269495
+  }
+}

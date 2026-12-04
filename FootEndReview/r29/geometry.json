@@ -1,0 +1,51 @@
+{
+  "source_sha256": {
+    "R29_N20\\bench_N20.step": "c7d5a1a940ef6c5ff2f8294c569aad1373e0b6c8a310a1661f76e854038ddf0b",
+    "R29_N20\\pitch\\pitch_fork.step": "389659198f75145b4d7a94f584b278d3531fbebc1bc7bce4e9977c824f27478f",
+    "FootEndReview\\original\\oe_foot.step": "4c97e062d0c29bcfda3b2b4224781a1b0b08caaa686e83d31d233b7673a5f14e",
+    "FootEndReview\\original\\oe_retained_pins.step": "fde8da85b0c8fa7df5e5d90f70a20c854386447ceceff5ebb11acddcb8c8fb45"
+  },
+  "manufactured_step_sha256": "796fd0786f4d5715ded535c97cd069c3b4f579e8748134719ab8ec5aaab0ee69",
+  "stl_sha256": "e4ae0d3b954fe9799fe904417cc99fd6d74fb05e0f0ef860754fc4f80eadad29",
+  "assembly_sha256": "f468b639285df540c5a52f2888dffa319fd09afef64e406b78fe78d855dae7c6",
+  "assembly_solids": 165,
+  "removed_original_bench_indices": [
+    68,
+    92,
+    96,
+    97
+  ],
+  "neutral_bounds_mm": [
+    -43.0,
+    -29.0,
+    -50.0,
+    43.0,
+    39.0,
+    104.21000000000001
+  ],
+  "corrected_datum_step_sha256": "e2308431525d5ce1e661a26702ff5383c4ba64ebb6e427fa5255edddc25990d8",
+  "corrected_datum_solids": 108,
+  "corrected_datum_removed_indices": [
+    68
+  ],
+  "neutral_contact_face_pitch_z_mm": 83.21,
+  "neutral_contact_face_bench_z_mm": 103.81,
+  "neutral_ground_lands_pitch_z_mm": 83.61,
+  "original_fork_volume_mm3": 2115.0044778735823,
+  "adapter_volume_mm3": 2699.2109605051005,
+  "mass_estimate": {
+    "included": "OE head, PA12 fork and steel pins/rings; excludes R29 carried gearing and loose cables",
+    "fork_material_density_g_cm3": 1.03,
+    "steel_density_g_cm3": 7.85,
+    "ti64_density_g_cm3": 4.43,
+    "fork_mass_g": 2.7801872893202537,
+    "old_fork_mass_same_density_g": 2.17845461220979,
+    "total_mass_g": 11.781106039073702,
+    "com_pitch_mm": [
+      -0.8241481013305105,
+      -1.2799080884576066,
+      53.937388272567794
+    ],
+    "peak_gravity_pitch_Nm": 0.0062322855767040705
+  }
+}

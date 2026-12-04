@@ -1,0 +1,3 @@
+# The offline kit and whole-assembly audit record hashes of these exact byte streams.
+r29/assembly_contacts.csv -text whitespace=trailing-space,space-before-tab,cr-at-eol
+r29_bom.csv -text whitespace=trailing-space,space-before-tab,cr-at-eol

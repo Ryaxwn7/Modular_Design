@@ -16,14 +16,14 @@
   "independent_leg_pair_gap_bound_mm": 67.88775870278027,
   "moving_leg_swept_centered_diameter_bound_mm": 328.10849593946404,
   "part_sha256": {
-    "cheek_left.step": "4bfcc321327c5aee5bf4dc5d2d8898e85bfff4031bc7cee85c71de7871714f23",
-    "cheek_right.step": "5cb412b641feb0166dee8aaf67070cf9a2cd801d4c6e5faa3a500d8511632d37",
-    "fasteners.step": "9afe135cbe5489e78d3ceef495ca20a8ebf2f95657816a9485a53953b6b532a8",
-    "spine.step": "868efd87d87ece7c10969744256f68f02a8a70e16658ae5e1a5a04f1b6e3ff09"
+    "cheek_left.step": "ce05d1a52d70b999dd0b2da29f3b5e7b1d50eda60d74793642ec40df0b0b8f95",
+    "cheek_right.step": "16c707320f7dc5e31f64bbb7fe2f76537315233369e9f125825e6245d2945b60",
+    "fasteners.step": "3e958f569c30bac305202afd5fbe64a56278aa3668eff07b7fd6dbaf2f856c66",
+    "spine.step": "9c5235e94833fb70033c9fa364d271ec22e2cfc2cb0b116b0d1ad3801be8f201"
   },
   "native_mesh_index_sha256": {
-    "parts.tsv": "e821078ec90a84d0d96c7ad49989b35f8330d7857e4c19988d41b255dfec3a5a",
-    "B.tsv": "e239cd9aaa609ece8705f16061d7f6849ff1f4f7409d39f47320f42a6dcd064d"
+    "parts.tsv": "12f8928a28e8a7f9e1caff140f8620cf237e0f8c2c15a9e23260802abc67a141",
+    "B.tsv": "2465d3aee46862b6fe46215bcb9e3376a642a39a69df94b890db52b2045ee26f"
   },
   "native_assembly_sha256": "fde38f78b207df647d2700c479687c065fd47e87c844f91c48c7d4d9f63ae827",
   "pitch_deg": [

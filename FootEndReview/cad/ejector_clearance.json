@@ -1,0 +1,14 @@
+{
+  "incremental_spine_sha256": "9c5235e94833fb70033c9fa364d271ec22e2cfc2cb0b116b0d1ad3801be8f201",
+  "native_cam_sha256": "7755ab23ecd2272a619d8befb8c429d167fb9c17f736a1510727558fa900f45d",
+  "angles_deg": [
+    -45,
+    56
+  ],
+  "samples": 405,
+  "min_sample_angle_deg": -42.0,
+  "mesh_gap_mm": 0.39943835033373104,
+  "max_half_step_motion_mm": 0.013744465133672659,
+  "combined_mesh_allowance_mm": 0.04,
+  "estimated_gap_after_sampling_and_mesh_mm": 0.3456938852000584
+}

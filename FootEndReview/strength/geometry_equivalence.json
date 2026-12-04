@@ -1,0 +1,25 @@
+{
+  "final_spine_sha256": "9c5235e94833fb70033c9fa364d271ec22e2cfc2cb0b116b0d1ad3801be8f201",
+  "reconstructed_archived_sha256": "868efd87d87ece7c10969744256f68f02a8a70e16658ae5e1a5a04f1b6e3ff09",
+  "reconstructed_before_clearance_sha256": "fc35f5a82e342ee907473477ce74e64abc5110a2eb9e2f080a2d005e9e4e79b3",
+  "added_mm3": 0.0,
+  "removed_mm3": 1.7803452515192948,
+  "removed_bounds_mm": [
+    -1.663200750085,
+    -5.250000000000069,
+    47.946799249914996,
+    5.717648576819556e-15,
+    -4.63,
+    51.023200750085
+  ],
+  "removed_volume_in_reused_domains_mm3": {
+    "lower_bridge_to_z43.5": 0.0,
+    "land_0": 0.0,
+    "land_120": 0.0,
+    "land_240": 0.0
+  },
+  "land_fem_rows": 27,
+  "archived_land_csv_sha256": "384f40a6fb90dac6dcaf41e4c1e8755ae85bb9eac0cac6a2bafa3f78101798d7",
+  "archived_lower_local_fem_csv_sha256": "2b6f0e0811dfd12b8cd9dce956c0c756dcc82a69673eb1e0058c653fa9597416",
+  "geometry_rule": "Only the pre-clearance witness reproduces the historical entire-file hashes. The final geometry is equivalent solely within the four named clipped domains."
+}

@@ -3,7 +3,7 @@ import csv,hashlib,json,sys
 from pathlib import Path
 from backbone_fem import (np,gmsh,Basis,FacetBasis,MeshTet,ElementTetP2,ElementVector,
                          linear_elasticity,factor_spd,ref,operator_norm,HERE,FACE_Z,W,COM_RADIUS_MM)
-def run(step,h):
+def run(step,h,face_radius_mm=FACE_Z,check_distal_cog=False):
     gmsh.initialize()
     try:
         gmsh.option.setNumber("General.Terminal",0);gmsh.option.setNumber("General.NumThreads",1)
@@ -48,7 +48,7 @@ def run(step,h):
                     vm_upper_MPa=stress[q],p99_vm_MPa=ref.weighted_quantile(stress,weight,.99),
                     max_xyz_mm=xyz[q].tolist(),simultaneous_wrench_N_Nmm="",away_from_clamp_vm_MPa=stress[xyz[:,2]>cutz+1].max()))
     G=np.array([evaluate(facebasis,w) for w in np.eye(6)])
-    unit=np.column_stack([np.eye(3),np.cross([0,0,-FACE_Z],np.eye(3))])
+    unit=np.column_stack([np.eye(3),np.cross([0,0,-face_radius_mm],np.eye(3))])
     T=np.einsum("ij,jkn->ikn",unit,G)
     cog=(COM_RADIUS_MM+.15)*operator_norm(G[3:])
     # One realizable direction at zero COM offset for the nominal machine envelope.
@@ -60,6 +60,15 @@ def run(step,h):
     check = np.linalg.norm(np.einsum("i,ijk->jk",applied,G),axis=0)
     record("realizable_gravity_600g_zero_cog",check)
     rows[-1]["simultaneous_wrench_N_Nmm"] = applied.tolist()
+    if check_distal_cog:
+        # Feasible COM offset of 5 mm away from the interface, rather than independent wrench bounds.
+        span=np.column_stack([np.eye(3),np.cross([0,0,-face_radius_mm-COM_RADIUS_MM],np.eye(3))])
+        trial=np.einsum("ij,jkn->ikn",span,G)
+        idx=int(operator_norm(trial).argmax())
+        d=np.linalg.svd(trial[:,:,idx],full_matrices=False)[0][:,0]
+        wrench=(W*d)@span
+        record("realizable_gravity_COM_5mm_away",np.linalg.norm(np.einsum("i,ijk->jk",wrench,G),axis=0))
+        rows[-1]["simultaneous_wrench_N_Nmm"]=wrench.tolist()
     record("all_gravity_rim",W*(operator_norm(T)+cog))
     record("5deg_gravity_rim",W*(np.linalg.norm(T[2],axis=0)+np.sin(np.radians(5))*operator_norm(T[:2])+cog))
     record("supported_rim",8*np.linalg.norm(G[2],axis=0)+2*operator_norm(G[:2])+20*operator_norm(G[3:5])+10*np.linalg.norm(G[5],axis=0))
@@ -84,5 +93,3 @@ if __name__=="__main__":
             w=csv.DictWriter(stream,fieldnames=list(records[0]));w.writeheader();w.writerows(records)
         print([(r["case"],round(r["vm_upper_MPa"],2)) for r in records[-6:]],flush=True)
     (HERE/"housing_geometry.json").write_text(json.dumps(dict(file=f.name,sha256=hashlib.sha256(f.read_bytes()).hexdigest()),indent=2))
-
-

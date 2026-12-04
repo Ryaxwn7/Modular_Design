@@ -1,0 +1,20 @@
+{
+  "input_sha256": {
+    "oe_foot.step": "4c97e062d0c29bcfda3b2b4224781a1b0b08caaa686e83d31d233b7673a5f14e",
+    "oe_square_clevis.step": "4a61cc36516cd076c67cbb9e6f635d773cd6010b5f5d10c2de59f955eb8946e2",
+    "oe_retained_pins.step": "fde8da85b0c8fa7df5e5d90f70a20c854386447ceceff5ebb11acddcb8c8fb45",
+    "oe_upper_clearance.step": "9995786fa0cb637d01be31905fc152456ea57351e5a126ab26d75a678ba1493a"
+  },
+  "oe_retained_foot": {
+    "solids": 60,
+    "volume_mm3": 3210.1694962890265,
+    "volume_roundtrip_difference_mm3": 4.249613994034007e-09,
+    "sha256": "bd2ee223e9f8069f8ff45e1eb0504f19dbbc5a1670130679ea9d0aefc73896db"
+  },
+  "oe_four_leg": {
+    "solids": 245,
+    "volume_mm3": 96117.86316264216,
+    "volume_roundtrip_difference_mm3": 2.5114379241131246e-05,
+    "sha256": "b47755838e8c88d92a0d756e08f7169d23f6bdb7237b7667edd88b58fdc6ccf7"
+  }
+}

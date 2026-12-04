@@ -1,0 +1,10 @@
+head_state,inspected_non_spine_parts,minimum_axial_gap_to_fork_end_mm,limiting_part
+Approach,54,8.889999999999993,controller_motor_flex
+PilotGuided,54,8.889999999999993,controller_motor_flex
+Captured,54,8.889999999999993,controller_motor_flex
+Inserted,54,8.889999999999993,controller_motor_flex
+Locked,54,8.889999999999993,controller_motor_flex
+LoadedLocked,54,8.889999999999993,controller_motor_flex
+Released,54,8.889999999999993,controller_motor_flex
+Ejected,54,8.889999999999993,controller_motor_flex
+Withdrawn,54,8.889999999999993,controller_motor_flex

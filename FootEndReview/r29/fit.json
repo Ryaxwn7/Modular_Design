@@ -1,0 +1,92 @@
+{
+  "adapter_sha256": "796fd0786f4d5715ded535c97cd069c3b4f579e8748134719ab8ec5aaab0ee69",
+  "assembly_sha256": "f468b639285df540c5a52f2888dffa319fd09afef64e406b78fe78d855dae7c6",
+  "checks": {
+    "fork_to_head_and_pins": {
+      "pairs": 59,
+      "brep_candidates": 5,
+      "overlaps": []
+    },
+    "head_to_hardware": {
+      "pairs": 220,
+      "brep_candidates": 4,
+      "overlaps": []
+    },
+    "hardware_0": {
+      "pairs": 3,
+      "brep_candidates": 1,
+      "overlaps": []
+    },
+    "hardware_1": {
+      "pairs": 2,
+      "brep_candidates": 1,
+      "overlaps": []
+    },
+    "hardware_2": {
+      "pairs": 1,
+      "brep_candidates": 0,
+      "overlaps": []
+    },
+    "hardware_3": {
+      "pairs": 0,
+      "brep_candidates": 0,
+      "overlaps": []
+    },
+    "added_vs_existing_bench": {
+      "pairs": 6300,
+      "brep_candidates": 0,
+      "overlaps": []
+    }
+  },
+  "insertion": {
+    "head_direction": "from distal +Z, straight approach",
+    "head_lug_to_cheek_min_mm": 0.17999999999999972,
+    "head_lug_to_floor_mm": 0.10000000000000142,
+    "other_head_solids_to_fork_end_mm": 8.889999999999993,
+    "head_to_other_old_bench_z_gap_mm": 4.149999999999494,
+    "pin_and_retainer": [
+      {
+        "z_mm": 43.65,
+        "straight_pin_path_mm": 12.0,
+        "pin_shank_to_fork_radial_mm": 0.03,
+        "pin_shank_to_lug_radial_mm": 0.005,
+        "clip_exterior_path_mm": 13.0,
+        "swept_clip_to_fork_mm3": 0.0,
+        "swept_clip_to_head_mm3": 0.0
+      },
+      {
+        "z_mm": 51.65,
+        "straight_pin_path_mm": 12.0,
+        "pin_shank_to_fork_radial_mm": 0.03,
+        "pin_shank_to_lug_radial_mm": 0.005,
+        "clip_exterior_path_mm": 13.0,
+        "swept_clip_to_fork_mm3": 0.0,
+        "swept_clip_to_head_mm3": 0.0
+      }
+    ]
+  },
+  "rigid_motion": {
+    "yaw_deg": "all",
+    "certified_symmetric_pitch_deg": [
+      -106,
+      106
+    ],
+    "checked_pitch_deg": [
+      -120,
+      120
+    ],
+    "angle_step_deg": 0.5,
+    "min_conservative_clearance_mm": 0.3464705997694784,
+    "worst_certified_pitch_deg": -106.0,
+    "worst_new_region": "fork_addition",
+    "worst_original_index": 1,
+    "working_model": "Rigid bench, OE head, full installed ring envelopes. Bounds use enclosing B-rep boxes, entire Yaw revolution, and half-step Pitch travel; flexible test wires and tools excluded."
+  },
+  "stl": {
+    "components": 1,
+    "watertight": true,
+    "consistent_winding": true,
+    "triangles": 9174,
+    "absolute_volume_error_mm3": 0.025848774416772358
+  }
+}

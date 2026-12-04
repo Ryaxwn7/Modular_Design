@@ -1,4 +1,10 @@
 {
+  "part_sha256": {
+    "spine": "9c5235e94833fb70033c9fa364d271ec22e2cfc2cb0b116b0d1ad3801be8f201",
+    "fasteners": "3e958f569c30bac305202afd5fbe64a56278aa3668eff07b7fd6dbaf2f856c66",
+    "cheek_left": "ce05d1a52d70b999dd0b2da29f3b5e7b1d50eda60d74793642ec40df0b0b8f95",
+    "cheek_right": "16c707320f7dc5e31f64bbb7fe2f76537315233369e9f125825e6245d2945b60"
+  },
   "distal": {
     "pairs_checked": 234,
     "overlap_mm3": {},
@@ -15,9 +21,7 @@
     },
     "Ejected": {
       "pairs_checked": 161,
-      "overlap_mm3": {
-        "RT28AU_Common_Head-1/RT28AU_ejector_cam_and_sector-1 / RT28AU_Common_Head-1/RT28AU_back_body-1": 0.02275754
-      }
+      "overlap_mm3": {}
     },
     "Inserted": {
       "pairs_checked": 161,

@@ -1,0 +1,62 @@
+{
+  "units": "mm, mm3",
+  "scope": "Neutral position; nominal STEP solids; positive volumes include three independent assembly levels: supply internals, intended mechanical interfaces and cross-component clashes.",
+  "models": {
+    "functional_165": {
+      "file": "bench_oe_head.step",
+      "sha256": "f468b639285df540c5a52f2888dffa319fd09afef64e406b78fe78d855dae7c6",
+      "solids": 165,
+      "total_pairs": 13530,
+      "aabb_candidates": 541,
+      "positive_pairs": 9,
+      "unresolved_pairs": 0,
+      "classification_counts": {
+        "mating_spline": 1,
+        "mating_thread": 1,
+        "vendor_internal": 7
+      }
+    },
+    "datum_108": {
+      "file": "bench_datum_corrected.step",
+      "sha256": "e2308431525d5ce1e661a26702ff5383c4ba64ebb6e427fa5255edddc25990d8",
+      "solids": 108,
+      "total_pairs": 5778,
+      "aabb_candidates": 343,
+      "positive_pairs": 9,
+      "unresolved_pairs": 0,
+      "classification_counts": {
+        "mating_spline": 1,
+        "mating_thread": 1,
+        "vendor_internal": 7
+      }
+    }
+  },
+  "archived_control": {
+    "file": null,
+    "sha256": "cb67b956ebe1eb13960d52ad58925e674004544e062d86e29c5333806100725e",
+    "solids": 166,
+    "total_pairs": 13695,
+    "aabb_candidates": 548,
+    "positive_pairs": 11,
+    "unresolved_pairs": 1,
+    "classification_counts": {
+      "vendor_internal": 8,
+      "mating_spline": 1,
+      "mating_thread": 1,
+      "resolved_duplicate": 1
+    },
+    "status": "superseded; duplicate removed in both released assemblies"
+  },
+  "aabb_axis_epsilon_mm": 1e-08,
+  "common_reporting_threshold_mm3": 1e-08,
+  "alternative_fuzzy_mm": 1e-06,
+  "measurements_per_candidate": 4,
+  "source_oem": {
+    "file": "swarm-bots/runs/mechanical_design_300g/vendor_inputs/cf12.step",
+    "sha256": "d2487dae72a9f8096b51e3755115a55569e57d467281bbda5849aa0ca99d75ad",
+    "solids": 14,
+    "pairs": 91,
+    "positive_pairs": 9
+  },
+  "csv_sha256": "f267a95d0c784a59d7a0cf14e680e74f8253b5e5edb6a416d3b78275b595ad3f"
+}

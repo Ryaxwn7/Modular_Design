@@ -2,7 +2,7 @@
 from design import *
 from itertools import combinations
 from functools import lru_cache
-import os
+import os,hashlib
 snapshot=Path(os.environ["TEMP"])/"FE_current_snapshot"
 original={"CC_Fork_cheek","CC_Driven_cheek","CC_Fork_bridge","CC_Tube_socket","CC_Tube_extension","MD_lower_tube","RT28AU_back_body"}
 @lru_cache(None)
@@ -23,7 +23,7 @@ def main():
  nodes=list(rows(snapshot/"CC_Distal_Neutral.tsv"));assert len(nodes)>60
  base={n:pose(shape(k),R,t) for n,k,R,t in nodes if k not in original}
  changed={k:read(PART/(k+".step")) for k in ("spine","fasteners","cheek_left","cheek_right")}
- parts={**base,**changed};report={"distal":check(parts,set(changed))}
+ parts={**base,**changed};report={"part_sha256":{k:hashlib.sha256((PART/(k+".step")).read_bytes()).hexdigest() for k in changed},"distal":check(parts,set(changed))}
  write(D/"distal.step",group(parts.values()));report["distal"]["readback_solids"]=len(solids(read(D/"distal.step")))
  print(report,flush=True)
  # Only supplemental volume relative to the AU back concerns prevalidated internal motion.

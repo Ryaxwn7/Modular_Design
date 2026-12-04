@@ -1,0 +1,121 @@
+{
+  "foot_step_sha256": "4c97e062d0c29bcfda3b2b4224781a1b0b08caaa686e83d31d233b7673a5f14e",
+  "path_source_sha256": "0223a6a265902b81154d3e7ea4d4e61bb84065deaf0898c7e12ee71ff2e733fb",
+  "radius_mm": 54.86005059516051,
+  "r19_stages": 17,
+  "unique_pair_tests": 11996,
+  "first_convex_contacts": [
+    {
+      "stage": 1,
+      "leg": 1,
+      "yaw_deg": -45.0,
+      "pitch_deg": -53.999999999999986,
+      "phase": 0.45
+    },
+    {
+      "stage": 2,
+      "leg": 1,
+      "yaw_deg": -45.0,
+      "pitch_deg": -53.999999999999986,
+      "phase": 0.45
+    },
+    {
+      "stage": 3,
+      "leg": 1,
+      "yaw_deg": -45.0,
+      "pitch_deg": -53.999999999999986,
+      "phase": 0.45
+    },
+    {
+      "stage": 4,
+      "leg": 1,
+      "yaw_deg": -45.0,
+      "pitch_deg": -53.999999999999986,
+      "phase": 0.45
+    },
+    {
+      "stage": 5,
+      "leg": 1,
+      "yaw_deg": -45.0,
+      "pitch_deg": -53.999999999999986,
+      "phase": 0.45
+    },
+    {
+      "stage": 6,
+      "leg": 1,
+      "yaw_deg": -45.0,
+      "pitch_deg": -53.999999999999986,
+      "phase": 0.45
+    },
+    {
+      "stage": 7,
+      "leg": 1,
+      "yaw_deg": -45.0,
+      "pitch_deg": -53.999999999999986,
+      "phase": 0.45
+    },
+    {
+      "stage": 8,
+      "leg": 1,
+      "yaw_deg": -45.0,
+      "pitch_deg": -53.999999999999986,
+      "phase": 0.45
+    },
+    {
+      "stage": 9,
+      "leg": 2,
+      "yaw_deg": 135.0,
+      "pitch_deg": -53.999999999999986,
+      "phase": 0.45
+    },
+    {
+      "stage": 10,
+      "leg": 2,
+      "yaw_deg": 135.0,
+      "pitch_deg": -53.999999999999986,
+      "phase": 0.45
+    },
+    {
+      "stage": 11,
+      "leg": 2,
+      "yaw_deg": 135.0,
+      "pitch_deg": -53.999999999999986,
+      "phase": 0.45
+    },
+    {
+      "stage": 12,
+      "leg": 2,
+      "yaw_deg": 135.0,
+      "pitch_deg": -53.999999999999986,
+      "phase": 0.45
+    },
+    {
+      "stage": 13,
+      "leg": 3,
+      "yaw_deg": -75.0,
+      "pitch_deg": -53.999999999999986,
+      "phase": 0.45
+    },
+    {
+      "stage": 14,
+      "leg": 3,
+      "yaw_deg": -75.0,
+      "pitch_deg": -53.999999999999986,
+      "phase": 0.45
+    },
+    {
+      "stage": 15,
+      "leg": 4,
+      "yaw_deg": 165.0,
+      "pitch_deg": -53.999999999999986,
+      "phase": 0.45
+    },
+    {
+      "stage": 16,
+      "leg": 1,
+      "yaw_deg": -45.0,
+      "pitch_deg": 69.99999999999999,
+      "phase": 0.5833333333333334
+    }
+  ]
+}

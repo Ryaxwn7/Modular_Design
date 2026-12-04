@@ -6,7 +6,18 @@ from OCP.STEPControl import STEPControl_Writer,STEPControl_AsIs
 import tempfile
 
 @lru_cache(maxsize=None)
-def cached(path):return triangles(path)
+def cached(path):
+ try:
+  return triangles(path)
+ except AttributeError as exc:
+  if "NbNodes" not in str(exc):raise
+  # Use the native part facets already exported from the same SolidWorks document.
+  with (native_mesh/"parts.tsv").open(encoding="utf-8-sig") as f:
+   matches=[r for r in csv.DictReader(f,delimiter="\t") if Path(r["path"]).stem==path.stem]
+  if len(matches)!=1:raise ValueError(f"No unique native facets for {path}") from exc
+  src=native_mesh/(matches[0]["id"]+".f32")
+  print("Native surface facets",path.stem,src.name,flush=True)
+  return np.fromfile(src,dtype=np.float32).reshape(-1,3,3)
 
 def load(path):
  r=STEPControl_Reader();assert r.ReadFile(str(path))==IFSelect_RetDone and r.TransferRoots();return r.OneShape()
@@ -40,4 +51,5 @@ def inspect(folder):
   w=csv.writer(f);w.writerow(["state","clock_deg","new_active_to_peer_mm","new_peer_to_active_mm","new_to_new_mm"]);w.writerows(records)
  assert len(records)==27
  print(min(min(x[2:]) for x in records))
-if __name__=="__main__":inspect(Path(sys.argv[1]))
+if __name__=="__main__":
+ native_mesh=Path(sys.argv[2]); inspect(Path(sys.argv[1]))

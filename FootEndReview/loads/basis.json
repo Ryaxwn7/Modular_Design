@@ -1,13 +1,13 @@
 {
   "reference_mass_kg": 0.5208662761481069,
-  "analysis_mass_kg": 0.5698358119892583,
+  "analysis_mass_kg": 0.5698042642677824,
   "com_mm": [
-    -2.3640165471512646,
-    -0.8462441985829736,
-    -1.124641099907047
+    -2.3639209483803953,
+    -0.846291051648055,
+    -1.1247033666649584
   ],
   "port_radius_mm": 162.56,
-  "delta_per_foot_g": 12.242383960287848,
-  "changed_volume_sha256": "9942d29ec1bc964bd125a789eff0a8d4bb5102e97591bfa6bd0c1999b66edb99",
+  "delta_per_foot_g": 12.234497029918895,
+  "changed_volume_sha256": "5a437d6cfdfcf99e061a6c33cc05421bfb7dfa73d4ccf772f14703cd0cbd6bdc",
   "mass_basis": "Budget from native volume and selected densities, old back shell subtracted from lumped head ledger"
 }

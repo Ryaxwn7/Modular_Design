@@ -1,6 +1,8 @@
 # R29 单足及四腿工装
 
-单足首件打开 bench_N20.step。四腿台架打开 four_leg_N20.step，均为 SolidWorks 可导入的毫米单位 STEP，零位装配。机器人中央机架和新增厚度垫片均有 STL。打样说明.md 给出电机、线束与角度观测的调试方法。
+**单足首件请使用[校正版基准足总装](../FootEndReview/r29/bench_datum_corrected.step)和[最新单足打样包](../R29_功能足单足打样包.zip)。** 安装 Pitch 主动轮前，拆下正侧原厂舵盘中心螺钉，再用一枚配套 M2.5×6 夹紧配钻舵盘和主动轮；另一侧原厂螺钉保留。本目录的历史 `bench_N20.step` 把正侧两枚螺钉同时放入，不能用于判断该处装配。四腿旧总装采用同一 Pitch 组件，装每条腿时也应执行此更换。[功能足专用叉与装配记录](../FootEndReview/r29/README.md)
+
+单足与四腿来源模型均为 SolidWorks 可导入的毫米单位零位 STEP。组装四腿基准足试验机时使用[已按每腿一枚主动侧中心螺钉修订的四腿总装](../FootEndReview/chassis/four_leg_datum_corrected.step)。机器人中央机架和新增厚度垫片均有 STL。打样说明.md 给出电机、线束与角度观测的调试方法。
 
 ## 四腿装配
 
