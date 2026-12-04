@@ -1,0 +1,12 @@
+{
+  "design_mass_bound_kg": 0.6,
+  "neutral_COM_radius_limit_mm": 5.0,
+  "gravity_multiplier": 1.5,
+  "face_radius_mm": 162.56,
+  "single_lip_nominal_yield_screen_MPa": 1103.0,
+  "section_only_max_cone_deg": 31.264008939329457,
+  "section_only_residual_weight_factor": 0.5473918420243155,
+  "section_only_residual_factored_force_N": 4.831272186828977,
+  "required_support_at_COM_factored_N": 3.994712813171022,
+  "required_support_at_COM_static_N": 2.663141875447348
+}

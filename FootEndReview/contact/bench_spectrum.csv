@@ -1,0 +1,5 @@
+block,initial_cycles,frequency_Hz,condition,load,metric
+A_ground,600,1,"stowed, level, each of three outer lands in turn on spherical fixture; separate 600 cycles for each land",0 to 5.884 N per land,"load/deflection both directions, marks, residual offset, protected components clear"
+B_ground_peak,1,0,"stowed, 3 deg and level, each land in turn; single static qualification ramp",0 to 8.826 N per land,"under-load recession <= 0.070 mm, no hook contact"
+C_dock,60,0.1,"two modules carried in guides, approach / lock / unload / release / eject; at least 60 each for 60,180,300 deg","module weight supported, externally applied tensile/shear/moment nominal zero","six-axis interface residual and maximum cam torque, displacement and release success"
+D_repeat,1,0,repeat B and nine-state dimensions after blocks A-C,as above,"no cracks or pads tearing, retained geometric gap under worst stack; note excursions"

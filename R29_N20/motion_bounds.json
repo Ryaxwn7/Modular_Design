@@ -1,0 +1,15 @@
+{
+  "yaw_deg": "all",
+  "pitch_deg": [
+    -120,
+    120
+  ],
+  "pitch_step_deg": 0.5,
+  "minimum_clearance_lower_estimate_mm": 0.3611569140168899,
+  "worst_R23_solid_new_part_pitch_deg": [
+    97,
+    9,
+    -118.5
+  ],
+  "method": "Per-triangle radial/Z envelopes under full yaw; subtract half-step travel and 0.10 mm mesh allowance"
+}

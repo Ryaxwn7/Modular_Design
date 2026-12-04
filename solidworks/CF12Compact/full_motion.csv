@@ -1,0 +1,8 @@
+option,configuration,total_hits,cross_subassembly_hits,top_level_box_x_mm,top_level_box_y_mm,top_level_box_z_mm
+B_FourLeg,Step_04,0,0,223.787,221.195,217.469
+B_FourLeg,Step_12,0,0,208.939,223.619,201.884
+B_FourLeg,Folded,0,0,198.325,217.267,200.828
+B_FourLeg,Neutral,0,0,223.787,218.771,219.433
+B_Pair,Face,0,0,470.267,472.952,478.655
+B_Pair,Retreat,0,0,473.154,475.839,481.542
+B_Pair,Approach,0,0,471.999,474.684,480.387

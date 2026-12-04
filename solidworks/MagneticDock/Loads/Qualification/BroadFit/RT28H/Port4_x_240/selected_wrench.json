@@ -1,0 +1,24 @@
+{
+  "wrench": {
+    "port": "4",
+    "side": "entering",
+    "site_deg": "240",
+    "shear_path": "first_guide",
+    "criterion": "axial_plus_shear_0",
+    "Fx_N": "-0.3213618456531622",
+    "Fy_N": "-4.5956885023268255",
+    "Fz_N": "0.06774827100130996",
+    "Mx_Nmm": "-461.2743450603213",
+    "My_Nmm": "32.24375822875638",
+    "Mz_Nmm": "-0.7927274975885261",
+    "axial_N": "62.04805758109406",
+    "radial_N": "4.6069107052623215",
+    "tangential_N": "-0.05316750486844579",
+    "score": "1.8226325117902098"
+  },
+  "inputs": {
+    "hook_wrenches.csv": "6aad82e41a2c5e182747df791e0a33cadc789d88b5fa0b1146edfc4038390425",
+    "parameters.json": "a8a27e15644f817e92a4546ad9dc5c8a286c557333e0b92d2007b47e9138c4bf",
+    "hook_wrenches.py": "db2dbe24d688d2fabf2a5dc0faad9c661442e88534a89d6fcd503f2876ffe837"
+  }
+}

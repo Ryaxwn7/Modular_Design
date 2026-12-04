@@ -65,19 +65,23 @@ def partition_chassis(sweep):
     return {"cells":len(extents),"volume_difference_mm3":change}
 
 
-def run(native, enclosures=False):
+def run(native, enclosures=False, candidate_path=None, output=None, cover_top=53.565):
     source = RUN / "r20_fold_tolerance/r20_half_degree_verified.json"
     profile = json.loads(source.read_bytes())
     allowance = PoseAllowance(**profile["allowance"])
     margin = profile["margin_mm"]
-    sweep, _, all_pairs, stages, inputs, verify_inputs = inventory(native)
+    if candidate_path and output is None:
+        raise ValueError("Select a separate result file for this candidate")
+    candidate=json.loads(candidate_path.read_bytes()) if candidate_path else None
+    sweep, _, all_pairs, stages, inputs, verify_inputs = inventory(native,candidate)
     sweep.margin = margin
     sweep.allowance = allowance
-    output = HERE / ("fold_enclosure_result.json" if enclosures else "fold_tolerances.json")
+    if output is None:
+        output = HERE / ("fold_enclosure_result.json" if enclosures else "fold_tolerances.json")
     cover_info = {}
     if enclosures:
         from fold_enclosures import chassis_cells, stowed_cover
-        sweep, all_pairs, cover_info = stowed_cover(sweep, all_pairs)
+        sweep, all_pairs, cover_info = stowed_cover(sweep, all_pairs,candidate,cover_top)
         verify_inputs()
         sweep.allowance = allowance
         sources = [Path(__file__), HERE / "fold_enclosures.py", Path(sys.modules["check_continuous"].__file__),
@@ -162,5 +166,8 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--native", required=True, type=Path)
     parser.add_argument("--enclosures", action="store_true", help="reuse a certified whole-foot enclosure after internal revisions")
+    parser.add_argument("--candidate",type=Path,help="Candidate CAD inventory with part hashes")
+    parser.add_argument("--output",type=Path)
+    parser.add_argument("--cover-top",type=float,default=53.565)
     args = parser.parse_args()
-    run(args.native, args.enclosures)
+    run(args.native,args.enclosures,args.candidate,args.output,args.cover_top)

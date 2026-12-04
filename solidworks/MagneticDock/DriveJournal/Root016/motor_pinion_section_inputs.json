@@ -1,0 +1,12 @@
+{
+  "sources": {
+    "motor_pinion_13.step": "6ae5cb957cc6ce0d0c8f79f29d09ea7e377d7c34eb3cc1393fe799ba33f603be",
+    "gears.json": "a883fffacf038df9599755bc6c23e15cd1e6b374479b108a8437b2baeb5fbc39",
+    "pinion_section.py": "4babc68655c96aaf5a55bc9f8515be661b1a0b9cbea00c27229a7216355cb4e3"
+  },
+  "support": "fully secured rigid bore",
+  "material_law": "isotropic linear plane stress",
+  "E_MPa": 200000.0,
+  "poisson": 0.29,
+  "scope": "tooth bending and thin wall; shaft attachment, contact indentation, fatigue and face misalignment separate"
+}

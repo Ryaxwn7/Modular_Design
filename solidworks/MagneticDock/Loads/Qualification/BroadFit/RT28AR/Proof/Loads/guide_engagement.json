@@ -1,0 +1,82 @@
+{
+  "baseline_gap_mm": 0.155,
+  "reference_min_mm": 0.31,
+  "retained_axial_allowance_mm": 0.014999999999990299,
+  "force_upper_N": 6.550846567746634,
+  "seats": [
+    {
+      "seating": "full_head_check",
+      "gap_upper_mm": 0.151533203125,
+      "minimum_contact_length_mm": 0.31346679687500284,
+      "arm_upper_mm": 0.77,
+      "bearing_MPa": 30.73243478985277,
+      "von_mises_upper_MPa": 168.62988638150975
+    },
+    {
+      "seating": "Release_positive",
+      "gap_upper_mm": 0.14529296874999997,
+      "minimum_contact_length_mm": 0.31970703125000227,
+      "arm_upper_mm": 0.77,
+      "bearing_MPa": 30.132580619447918,
+      "von_mises_upper_MPa": 168.62988638150975
+    }
+  ],
+  "full_diameter_geometry": {
+    "pin_radius_mm": 0.345,
+    "bore_radius_mm": 0.38,
+    "pitch_radius_mm": 4.28,
+    "pin_angles_deg": [
+      98,
+      218,
+      338
+    ],
+    "bore_angles_deg": [
+      82,
+      202,
+      322
+    ],
+    "pin_z_mm": [
+      [
+        52.015,
+        53.37
+      ],
+      [
+        52.015,
+        53.37
+      ],
+      [
+        52.015,
+        53.37
+      ]
+    ],
+    "bore_z_mm": [
+      [
+        52.965,
+        53.4
+      ],
+      [
+        52.965,
+        53.4
+      ],
+      [
+        52.965,
+        53.4
+      ]
+    ],
+    "face_z_mm": 53.56
+  },
+  "scope": "Full-diameter engagement at measured seating gaps, centered and supplied eccentric seats; same inherited axial manufacturing allowance.",
+  "sources": {
+    "Geometry\\Parts\\shear_dowel_1.step": "208d5aab758a4d2489bf77a616d0459636a8a77d9cfa5e9d6e10e1858515ecdb",
+    "Geometry\\Parts\\shear_dowel_2.step": "43c8fe64781b76bc8b10f6693bab1fd8d6d2ff5a926e73e156890106e1755661",
+    "Geometry\\Parts\\shear_dowel_3.step": "ffcfc8cf42e71b0af754d34b05ae6038e8635c54044916e8ffa42b6bc7af7323",
+    "Loads\\Qualification\\BroadFit\\RT28AR\\receiver_plate.step": "2dc520dbd430fece9f0842c10bd007ae7001b6c72f686b6518cb4f0e3659e436",
+    "Geometry\\Parts\\receiver_plate.step": "cd93fbe92b23387703d871a07a924d0eb154fe68f53bd7630a97b66229eb4c67",
+    "Loads\\Qualification\\BroadFit\\RT28AR\\Proof\\Loads\\cad_inputs.json": "ee53d59c226468ff94e61069d17417b9f150b29d39e798bfa41f30b18eed912f",
+    "Geometry\\poses.json": "5782d5381aed55be4c63f19433407384b03a5849e1df8a0481acd48f7a286931",
+    "Loads\\Qualification\\BroadFit\\RT28AR\\Proof\\SeatedPair\\full_head_check.json": "92b00e34ce83b34220656fa8f93f40134830bd28bbc47b6e743d9e27dfdafda3",
+    "Loads\\Qualification\\BroadFit\\RT28AR\\Release_positive.json": "3adaf12797e0ad65cabdf070681154d6bbadc3c962890d16988353e3076cdc9e",
+    "Loads\\Qualification\\BroadFit\\RT28AR\\Proof\\Loads\\port_strength.csv": "a9a16bd1c988097493167acf8cacf9822cff9d13d0c676b484a6cbd07a3b1b8c",
+    "Loads\\guide_engagement.py": "36dce77586a0031cc52b4a99dc54100bfc146f7de526bf50a227ee719d58e3bf"
+  }
+}

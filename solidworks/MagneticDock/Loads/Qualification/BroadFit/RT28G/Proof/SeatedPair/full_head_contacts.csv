@@ -1,0 +1,16 @@
+state,peer_clock_deg,first,other_side,second,intersection_mm3
+Inserted,60,lift_rotor,1,cam_rivet_1,0.0008977399097283085
+Inserted,60,lift_rotor,1,cam_rivet_2,0.0008977399098645303
+Inserted,60,lift_rotor,1,follower_cam_ring,0.030857973333774893
+Inserted,180,lift_rotor,1,cam_rivet_1,0.0008977399097313965
+Inserted,180,lift_rotor,1,cam_rivet_2,0.0008977399098649474
+Inserted,180,lift_rotor,1,follower_cam_ring,0.03085797337546273
+Inserted,300,lift_rotor,1,cam_rivet_1,0.0008977399097318259
+Inserted,300,lift_rotor,1,cam_rivet_2,0.0008977399098614264
+Inserted,300,lift_rotor,1,follower_cam_ring,0.03085797333380381
+Locked,60,lift_rotor,1,follower_cam_ring,0.03192911822648962
+Locked,180,lift_rotor,1,follower_cam_ring,0.03192911822627738
+Locked,300,lift_rotor,1,follower_cam_ring,0.03192911822636037
+LoadedLocked,60,lift_rotor,1,follower_cam_ring,0.017906973197317495
+LoadedLocked,180,lift_rotor,1,follower_cam_ring,0.01790697319719845
+LoadedLocked,300,lift_rotor,1,follower_cam_ring,0.017906973197244994

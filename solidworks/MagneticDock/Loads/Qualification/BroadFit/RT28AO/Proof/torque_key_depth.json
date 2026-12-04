@@ -1,0 +1,18 @@
+{
+  "measured_minimum_mm": 0.0745,
+  "tested_radii_mm": [
+    4.82,
+    4.95,
+    5.09,
+    5.23,
+    5.36
+  ],
+  "lift_mm": 0.83,
+  "step_mm": 0.0005,
+  "inputs": {
+    "nominal.step": "fa74b22625da2f067f21df0525cf36664e6259c6e393c82bfae204c4be024647",
+    "receiver_plate.step": "2e9652ce1067a2f04d21a37ca93a1ff715773eeb90b35316a81019af133ef22f",
+    "full_head_check.json": "b4108e74e58d31f38036afc72f4494e235df1637d5a42bad2fa9a224b3351d07",
+    "key_engagement_at_stop.py": "59a373c8b0738a28688a77aee053cc73dca269c4f478d9c374090689e668b428"
+  }
+}

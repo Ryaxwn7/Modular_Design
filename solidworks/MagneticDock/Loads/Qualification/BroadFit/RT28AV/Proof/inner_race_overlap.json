@@ -1,0 +1,10 @@
+{
+  "inputs": {
+    "nominal.step": "fdec3a5d0ca18435895761e61f8eb716a4b1be5dcd418054830377d503141957",
+    "receiver_plate.step": "89c20ebff9f3bba5092e5e73a8f1ac54930e51d2ea917ca5ad9f6ed467fdc051",
+    "model.json": "6d6215fc167bf907b8aa5ac42f506c3438a41d91abb2705c2838a733d49a0d07",
+    "inner_race_overlap.py": "0abb5908a168daa89791fc5fbd36ecbc55e6b3cc4eaf9f9b9f905814edf05d6a"
+  },
+  "nominal_ring_mm2": 2.8764422336268187,
+  "scope": "Projected area of the planar race only; pressure and load sharing require the elastic contact solution."
+}

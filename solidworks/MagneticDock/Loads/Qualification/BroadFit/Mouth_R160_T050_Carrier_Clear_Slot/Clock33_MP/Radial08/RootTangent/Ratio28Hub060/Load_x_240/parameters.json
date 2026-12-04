@@ -1,0 +1,29 @@
+{
+  "model": "solidworks\\MagneticDock\\Loads\\Qualification\\BroadFit\\Mouth_R160_T050_Carrier_Clear_Slot\\Clock33_MP\\Radial08\\RootTangent\\model.json",
+  "output": "solidworks\\MagneticDock\\Loads\\Qualification\\BroadFit\\Mouth_R160_T050_Carrier_Clear_Slot\\Clock33_MP\\Radial08\\RootTangent\\Ratio28Hub060\\Load_x_240",
+  "mesh": 0.15,
+  "face_mesh": 0.06,
+  "radial_offset": -0.064,
+  "tangential_offset": 0.02,
+  "roll": 0.16,
+  "active_site": 240.0,
+  "passive_site": 240.0,
+  "load": 64.0,
+  "radial_cells": 7,
+  "arc_cells": 16,
+  "extra_bow": [],
+  "crown": 0.0,
+  "beta_cap": true,
+  "rotor_alloy": "solidworks\\MagneticDock\\Loads\\rotor_alloy_comparison.json",
+  "rotor_nu": null,
+  "distributed_stops": true,
+  "master_side": "receiver",
+  "shear_xy": [
+    5.4,
+    0.0
+  ],
+  "design_face": false,
+  "design_stress_face": false,
+  "face_profile": null,
+  "formed_rotor": "solidworks\\MagneticDock\\Loads\\Qualification\\BroadFit\\Mouth_R160_T050_Carrier_Clear_Slot\\Clock33_MP\\Radial08\\RootTangent\\limit.step"
+}

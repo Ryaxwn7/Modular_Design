@@ -1,0 +1,82 @@
+{
+  "density_g_cm3": {
+    "ti64": 4.43,
+    "ti1023": 4.65,
+    "al7075": 2.8,
+    "ndfeb": 7.5,
+    "steel": 7.8,
+    "bronze": 8.8,
+    "spring_steel": 7.8,
+    "wire_envelope": 8.96,
+    "dp460": 1.16,
+    "mp35n": 8.41
+  },
+  "rotor_material": {
+    "name": "MP35N, full-strength cold-worked and aged AMS 5845 round bar",
+    "E_MPa": 234800,
+    "nu": 0.4502779493514515,
+    "yield_MPa": 1585
+  },
+  "bond_layers": [
+    {
+      "part": "inner_key_bond",
+      "outer_mm": 2.4,
+      "inner_mm": 2.2,
+      "z0_mm": 44.5,
+      "z1_mm": 51.15
+    },
+    {
+      "part": "outer_sleeve_bond",
+      "outer_mm": 4.2,
+      "inner_mm": 4.0,
+      "z0_mm": 44.0,
+      "z1_mm": 51.5
+    }
+  ],
+  "purchased_mass_g": {
+    "motor_0308_03B_envelope": 0.53
+  },
+  "load_factor": 1.5,
+  "angular_step_deg": 1,
+  "mating_clock_deg": 60,
+  "locked_tray_deg": 26.0,
+  "center_uncertainty_mm": 0.15,
+  "preload_uncertainty_N": 0.0,
+  "terminal_ramp_deg": 1.0,
+  "worst_dimensions_mm": {
+    "stud_circle_min": 4.97,
+    "stud_neck_width_min": 1.13,
+    "stud_unbraced_max": 1.17,
+    "outer_shoulder_eccentricity_max": 0.8,
+    "head_d_min": 1.53,
+    "slot_width_max": 1.27,
+    "slot_miscenter_max": 0.05,
+    "T_contact_length_min": 1.76,
+    "head_cantilever_max": 0.22,
+    "head_thickness_min": 0.305,
+    "lip_cantilever_max": 0.28,
+    "lip_thickness_min": 0.33,
+    "stop_radius_min": 4.25,
+    "stop_d_min": 0.68,
+    "stop_arm_max": 0.77,
+    "stop_contact_length_min": 0.31,
+    "dog_radius_min": 4.8,
+    "dog_face_width_min": 0.54,
+    "dog_depth_min": 0.0445,
+    "dog_root_tangent_min": 0.4,
+    "dog_arm_max": 0.135,
+    "tray_one_shoulder_area_min": 1.8,
+    "weld_radius_min": 6.27,
+    "weld_throat_min": 0.2,
+    "key_side_min": 2.18,
+    "face_to_key_root_max": 2.09,
+    "tube_outside_min": 3.96,
+    "tube_inside_max": 2.44,
+    "bond_length_min": 6.8
+  },
+  "torque_key_fit": {
+    "source_sha256": "248f038803f4097a42258974f14aae1155ce4b367d261eac1edcf381124da43c",
+    "measured_minimum_mm": 0.0745,
+    "assumed_axial_allowance_mm": 0.03
+  }
+}

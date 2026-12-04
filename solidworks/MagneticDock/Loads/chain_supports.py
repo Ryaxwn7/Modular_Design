@@ -1,14 +1,16 @@
 """Statically balanced four-body support at chassis 1 and 3, with an unloaded middle cut."""
-import csv
+import argparse
 import json
 from itertools import product
+from pathlib import Path
 import numpy as np
 from analyze import BASE, HERE, GRAVITY, input_data, rotation, table
 
 
-def main():
-    meta=json.loads((HERE/"mass_and_inputs.json").read_text())
-    cfg=json.loads((HERE/"assumptions.json").read_text())
+def main(load_dir=HERE):
+    meta=json.loads((load_dir/"mass_and_inputs.json").read_text())
+    config="assumptions.json" if load_dir.resolve()==HERE.resolve() else "candidate_assumptions.json"
+    cfg=json.loads((load_dir/config).read_text())
     W=meta["revised_mass_g"]*GRAVITY*cfg["load_factor"]/1000.
     com=np.array(meta["revised_com_mm"])
     delta=meta["active_passive_com_shift_bound_mm"]+cfg["center_uncertainty_mm"]
@@ -31,8 +33,11 @@ def main():
                          support_couple_upper_Nmm=W*(np.linalg.norm(arm)+2*delta),
                          suspended_cut_force_N=W,middle_cut_force_N=0.,middle_cut_moment_Nmm=0.,
                          check_residual=max_resid))
-    table(HERE/"chain_supported_pairs.csv",rows)
+    table(load_dir/"chain_supported_pairs.csv",rows)
     print(f"48 motifs; F={2*W:.6f} N; M <= {max(r['support_couple_upper_Nmm'] for r in rows):.3f} Nmm")
 
 
-if __name__=="__main__":main()
+if __name__=="__main__":
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--load-dir",type=Path,default=HERE)
+    main(parser.parse_args().load_dir)

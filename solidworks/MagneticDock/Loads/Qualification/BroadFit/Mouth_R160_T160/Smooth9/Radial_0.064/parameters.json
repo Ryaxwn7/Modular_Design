@@ -1,0 +1,21 @@
+{
+  "model": "solidworks\\MagneticDock\\Loads\\Qualification\\BroadFit\\Mouth_R160_T160\\model.json",
+  "output": "solidworks\\MagneticDock\\Loads\\Qualification\\BroadFit\\Mouth_R160_T160\\Smooth9\\Radial_0.064",
+  "mesh": 0.19,
+  "face_mesh": 0.085,
+  "radial_offset": 0.064,
+  "tangential_offset": 0.02,
+  "roll": 0.16,
+  "active_site": 0.0,
+  "passive_site": 0.0,
+  "load": 64.0,
+  "radial_cells": 5,
+  "arc_cells": 12,
+  "extra_bow": [],
+  "crown": 0.0,
+  "beta_cap": true,
+  "design_face": false,
+  "design_stress_face": false,
+  "face_profile": null,
+  "formed_rotor": "solidworks\\MagneticDock\\Loads\\Qualification\\BroadFit\\Mouth_R160_T160\\Smooth9\\lift_rotor.step"
+}

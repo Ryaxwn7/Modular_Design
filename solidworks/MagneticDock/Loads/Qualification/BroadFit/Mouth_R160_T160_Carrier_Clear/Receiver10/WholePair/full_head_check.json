@@ -1,0 +1,66 @@
+{
+  "states": [
+    {
+      "state": "Approach",
+      "candidate_pairs": 82,
+      "positive_intersections": 1
+    },
+    {
+      "state": "PilotGuided",
+      "candidate_pairs": 154,
+      "positive_intersections": 1
+    },
+    {
+      "state": "Captured",
+      "candidate_pairs": 151,
+      "positive_intersections": 1
+    },
+    {
+      "state": "Inserted",
+      "candidate_pairs": 193,
+      "positive_intersections": 11
+    },
+    {
+      "state": "Locked",
+      "candidate_pairs": 193,
+      "positive_intersections": 5
+    },
+    {
+      "state": "LoadedLocked",
+      "candidate_pairs": 172,
+      "positive_intersections": 4
+    },
+    {
+      "state": "Released",
+      "candidate_pairs": 151,
+      "positive_intersections": 1
+    },
+    {
+      "state": "Ejected",
+      "candidate_pairs": 85,
+      "positive_intersections": 2
+    },
+    {
+      "state": "Withdrawn",
+      "candidate_pairs": 82,
+      "positive_intersections": 1
+    }
+  ],
+  "baseline_geometry": "2a4e88575ae54d70589e7d36d4b170184d8bc57782848ad75d4e6e54101f602e",
+  "unique_intersections": 616,
+  "replacements": {
+    "lift_rotor": {
+      "source": "nominal.step",
+      "sha256": "be37788a3c93209e2a42497300a8a6f218802f2904a1d8500499016c02ec8155"
+    },
+    "receiver_plate": {
+      "source": "receiver_plate.step",
+      "sha256": "ef4f05135b6007153f50c181454dd0c3d64321ab13bc2e977c2693bb062124e5"
+    },
+    "back_body": {
+      "source": "broadfitworst26_back_body.step",
+      "sha256": "e408285ea7f9dfc76c71deefe555548c59b6351ee52c9cef805f95f075112aff"
+    }
+  },
+  "threshold_mm3": 1e-06
+}

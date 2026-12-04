@@ -1,0 +1,35 @@
+{
+  "states": [
+    {
+      "fraction": 0.0,
+      "tested": 34,
+      "positive": 0
+    },
+    {
+      "fraction": 0.25,
+      "tested": 34,
+      "positive": 0
+    },
+    {
+      "fraction": 0.5,
+      "tested": 34,
+      "positive": 1
+    },
+    {
+      "fraction": 0.75,
+      "tested": 41,
+      "positive": 1
+    },
+    {
+      "fraction": 1.0,
+      "tested": 47,
+      "positive": 1
+    }
+  ],
+  "inputs": {
+    "cad_inputs.json": "b616b1cdc568bba41e5acfe8b16234f69a6aeba405dfdb28ab90ba963fa9dfc9",
+    "rim_reactions.json": "a18cfeec8ade1359f809ec6d858e086db21764e5432a07d2b739a0c70725a75d",
+    "tilted_lock_check.py": "a807c8a078facdaebc5a6675236e689640de11b10ada405d1e3265d0d53cf892"
+  },
+  "scope": "Inter-head intersections along the nominal loaded tilt, including intended contacts. Positive volumes locate surfaces requiring contact or elasticity in a coupled model."
+}

@@ -21,6 +21,9 @@ WELD_FILES=[]
 BEARING_LENGTH=1.50
 START_DEG=25.
 OUTER_ONLY=False
+INNER_LAND=False
+INNER_EXTENSION=0.
+REFINE_PEER_LANDS=False
 BEARING_WIDTH=.080
 SHEAR_BOUND=0.
 RIM_MESH=0.
@@ -28,6 +31,15 @@ RIM_IN=6.27
 RIM_OUT=6.49
 OUTER_EDGE=5.625
 LIP_MESH=0.
+
+
+def node_indices(tags,order,connectivity):
+    ordered=tags[order]
+    index=np.searchsorted(ordered,connectivity)
+    if not len(ordered) or np.any(index==len(ordered)) or np.any(ordered[index]!=connectivity):
+        missing=np.setdiff1d(connectivity,ordered)
+        raise ValueError(f"Gmsh connectivity refers to undefined nodes {missing[:12]}")
+    return order[index]
 
 
 def radial_range(points,disp,target,reference):
@@ -41,7 +53,7 @@ def radial_range(points,disp,target,reference):
     return float(dr.min()),float(dr.max())
 
 
-def grid(h,rotation):
+def grid(h,rotation,*,split_flat=True,joint_lands=False,local_mesh=None,surface_algorithm=None):
     gmsh.initialize()
     try:
         gmsh.option.setNumber("General.Terminal",0)
@@ -58,10 +70,10 @@ def grid(h,rotation):
         # alone can change the effective footprint when a stripe is narrower than h.
         patches=[]
         z=53.56-LIP_THICKNESS
-        center=occ.addPoint(0.,0.,z)
         outer=(OUTER_EDGE,OUTER_EDGE+BEARING_WIDTH,OUTER_EDGE)
         footprint=[outer] if OUTER_ONLY else [(4.375-BEARING_WIDTH,4.375,4.375),outer]
-        for ri,ro,edge in footprint:
+        for ri,ro,edge in (footprint if split_flat else []):
+            center=occ.addPoint(0.,0.,z)
             a,b=math.radians(START_DEG), math.radians(START_DEG)+BEARING_LENGTH/edge
             p=[occ.addPoint(r*math.cos(t),r*math.sin(t),z) for r,t in ((ri,a),(ro,a),(ro,b),(ri,b))]
             contour=occ.addCurveLoop([occ.addLine(p[0],p[1]),occ.addCircleArc(p[1],center,p[2]),
@@ -75,23 +87,43 @@ def grid(h,rotation):
         _,assoc=occ.fragment(parts,patches)
         occ.synchronize()
         ring_mesh=RIM_MESH or (.10 if BACK and "journalpeg" in BACK.name else 0.)
-        gmsh.option.setNumber("Mesh.MeshSizeMin",min(v for v in (h,ring_mesh,LIP_MESH) if v))
+        if local_mesh is not None:
+            cx,cy,cz,radius,target=local_mesh
+            if not 0<target<radius:raise ValueError("Local element size must be positive and smaller than its core radius")
+        gmsh.option.setNumber("Mesh.MeshSizeMin",min(v for v in (h,ring_mesh,LIP_MESH,local_mesh[-1] if local_mesh else None) if v))
+        if surface_algorithm is not None:gmsh.option.setNumber("Mesh.Algorithm",surface_algorithm)
         gmsh.option.setNumber("Mesh.MeshSizeMax",.56)
         gmsh.option.setNumber("Mesh.MeshSizeExtendFromBoundary",0)
         box=gmsh.model.mesh.field.add("Box")
         for k,v in dict(XMin=2.9,XMax=5.3,YMin=1.65,YMax=4.25,ZMin=52.82,ZMax=53.57,
                         VIn=h,VOut=.56,Thickness=.35).items():gmsh.model.mesh.field.setNumber(box,k,v)
         gmsh.model.mesh.field.setAsBackgroundMesh(box)
-        if ring_mesh or LIP_MESH:
+        if ring_mesh or LIP_MESH or local_mesh:
             # The worst peg window at R6.264 lies only 0.006 mm inside the
             # circumferential weld at R6.270. Resolve both curved surfaces so
             # their linearized chords cannot cross near the fusion floor.
             def fine_ring(dim,tag,x,y,z,lc):
                 r=math.hypot(x,y)
+                if joint_lands and 13.<math.degrees(math.atan2(y,x))%120.<51. and 3.81<r<6.:
+                    if 52.99<z<53.58:
+                        bearing=(r<4.49 or r>5.45) and (53.10<z<53.21 or z>53.50)
+                        lc=min(lc,LIP_MESH if bearing else h)
                 if ring_mesh and min(6.21,RIM_IN-.06)<r<RIM_IN+.07 and 52.62<z<52.97:lc=min(lc,ring_mesh)
-                if LIP_MESH and OUTER_EDGE-.028<r<6.0 and 53.175<z<53.38:
+                lip_z=53.56-LIP_THICKNESS
+                if INNER_LAND and LIP_MESH and 4.06-INNER_EXTENSION<r<4.40 and lip_z-.16<z<lip_z+.16:
+                    # The identical seats at the two unloaded sites also need
+                    # enough facets to keep the thin ground transitions disjoint.
+                    angle=math.degrees(math.atan2(y,x))%360.
+                    if REFINE_PEER_LANDS and 13.<angle%120.<47.:
+                        lc=min(lc,LIP_MESH if angle<47. else max(.066,LIP_MESH))
+                    elif 14.<angle<46.:
+                        lc=min(lc,LIP_MESH)
+                if LIP_MESH and OUTER_EDGE-.028<r<6.0 and lip_z-.051<z<lip_z+.154:
                     angle=math.degrees(math.atan2(y,x))
                     if START_DEG-2.2<angle<START_DEG+math.degrees(BEARING_LENGTH/OUTER_EDGE)+2.2:lc=min(lc,LIP_MESH)
+                if local_mesh:
+                    distance=math.sqrt((x-cx)**2+(y-cy)**2+(z-cz)**2)
+                    lc=min(lc,target+.45*max(0.,distance-radius))
                 return lc
             gmsh.model.mesh.setSizeCallback(fine_ring)
         if "MAGDOCK_GMSH_ALGORITHM" in os.environ:
@@ -112,7 +144,7 @@ def grid(h,rotation):
             local=[]
             for i in vol:
                 _,el=gmsh.model.mesh.getElementsByType(4,i)
-                local.append(order[np.searchsorted(tags[order],el)].reshape(-1,4))
+                local.append(node_indices(tags,order,el).reshape(-1,4))
             groups.append(np.concatenate(local))
         coords=coords.reshape(-1,3)
         if BACK:

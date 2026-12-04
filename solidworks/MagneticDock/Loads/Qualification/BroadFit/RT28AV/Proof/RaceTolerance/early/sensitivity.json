@@ -1,0 +1,54 @@
+{
+  "per_feature_axial_allowance_mm": 0.008,
+  "rotor_top_mm": 52.143,
+  "receiver_ceiling_mm": 52.958,
+  "cases": [
+    {
+      "journal_sign": 0,
+      "turn_clear": true,
+      "first_stop_mm": [
+        0.81498046875,
+        0.8150146484375
+      ],
+      "release_positions": 24,
+      "max_intersection_mm3": 0.0,
+      "release_clear": true
+    },
+    {
+      "journal_sign": -1,
+      "turn_clear": true,
+      "first_stop_mm": [
+        0.81498046875,
+        0.8150146484375
+      ],
+      "release_positions": 24,
+      "max_intersection_mm3": 1.126864053898669e-09,
+      "release_clear": true
+    },
+    {
+      "journal_sign": 1,
+      "turn_clear": true,
+      "first_stop_mm": [
+        0.81498046875,
+        0.8150146484375
+      ],
+      "release_positions": 24,
+      "max_intersection_mm3": 0.0,
+      "release_clear": true
+    }
+  ],
+  "geometry": {
+    "rotor": {
+      "volume_change_mm3": 0.24118357046789995,
+      "stock_sha256": "690b86876d310c4cfef965fe2bc5024296223735a857d4d3173731968318c1fc",
+      "result_sha256": "4c349029d0740b0858aa683de77e531bb9fd0028e3b1c2ba86664b66e878e5f7"
+    },
+    "receiver": {
+      "volume_change_mm3": -0.12884367503056637,
+      "stock_sha256": "6494db3b21bfc17cbd478b56cf71279368963587e718f1c17f1d52546b0aac7c",
+      "result_sha256": "a0c610d94b11b2a61f751cd619f5d12d72e34bdb2be65f206b1bd4a70b78a17c"
+    }
+  },
+  "candidate_sha256": "6d6215fc167bf907b8aa5ac42f506c3438a41d91abb2705c2838a733d49a0d07",
+  "scope": "Opposed height changes of two machined features on identical feet. The allowance is a design sensitivity; manufacturing capability requires measurement."
+}

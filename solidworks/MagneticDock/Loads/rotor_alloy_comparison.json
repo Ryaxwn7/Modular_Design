@@ -1,0 +1,11 @@
+{
+  "name": "MP35N, full-strength cold-worked and aged AMS 5845 round bar",
+  "E_MPa": 234800,
+  "G_MPa": 80950,
+  "density_kg_m3": 8410,
+  "minimum_yield_MPa": 1585,
+  "notes": "Isotropic screening equivalent from room-temperature axial and shear moduli, with a separate Poisson ratio sensitivity. Machine the rotor from certified full-strength bar. Transverse properties, residual stress, local magnetic permeability and finished-part behavior require verification. No welded part is changed by this comparison.",
+  "manufacturer_elastic_properties": "https://www.carpentertechnology.com/hubfs/7407324/Material%20Saftey%20Data%20Sheets/MP35N.pdf",
+  "supplier_guaranteed_minimum_230_ksi": "https://broder-metals-group.com/wp-content/uploads/2025/03/MP35N-AMS-Data-Sheet-NEW-18.07.2023.pdf",
+  "density": "https://fwmetals.com/what-we-do/materials/high-performance-alloys/mp35n-alloy"
+}

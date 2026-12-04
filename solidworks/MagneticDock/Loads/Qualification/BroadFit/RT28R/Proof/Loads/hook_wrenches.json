@@ -1,0 +1,11 @@
+{
+  "rows": 864,
+  "seat_radius_mm": 4.97,
+  "locked_angle_deg": 26.0,
+  "scope": "Nominal COM, signed axial seats including face compression. Shared and first-guide in-plane paths. Separate clearance redistribution and COM tolerance proofs still apply.",
+  "inputs": {
+    "candidate_assumptions.json": "dfa1dcf45532cdf3ed7cc61404b4dbd90d58bd712eb2015ad7778502a323ce8a",
+    "cut_frames.csv": "40ba41e765b539bac4fe910d6ff7963707a6c65682176d6d65dc4ba6007145f7",
+    "hook_wrenches.py": "db2dbe24d688d2fabf2a5dc0faad9c661442e88534a89d6fcd503f2876ffe837"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "scenario": 0,
+  "turn_clear": true,
+  "rotor_sha256": "ed262096fea91755d0c878f54dfd620337b02d984c17ee38cacd6ca3bf1b4b0c",
+  "cap_sha256": "6aaddf0cb7fa3963cd7f74e5b786dc9d3472e8a559b3b175a2dc7e3b8ef0e5fc",
+  "lift_mm": [
+    0.8299853515625,
+    0.83001953125
+  ],
+  "free_travel_above_0p70_mm": 0.12998535156250002,
+  "measured_face_separation_mm": 0.15344003906250003,
+  "peer_bracket_mm": [
+    0.15349003906250003,
+    0.15353398437500004
+  ]
+}

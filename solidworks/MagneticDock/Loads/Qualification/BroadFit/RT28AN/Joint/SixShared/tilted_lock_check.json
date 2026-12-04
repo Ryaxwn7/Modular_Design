@@ -1,0 +1,84 @@
+{
+  "states": [
+    {
+      "fraction": 0.0,
+      "tested": 34,
+      "positive": 0
+    },
+    {
+      "fraction": 0.25,
+      "tested": 47,
+      "positive": 0
+    },
+    {
+      "fraction": 0.5,
+      "tested": 51,
+      "positive": 0
+    },
+    {
+      "fraction": 0.75,
+      "tested": 58,
+      "positive": 1
+    },
+    {
+      "fraction": 1.0,
+      "tested": 59,
+      "positive": 2
+    }
+  ],
+  "cam_intersections": [],
+  "cam_clearance": [
+    {
+      "fraction": 0.0,
+      "separation_mm": 0.08860332031250095,
+      "rotor_cad_point_mm": [
+        -3.992701004734,
+        4.255063299975,
+        53.533
+      ]
+    },
+    {
+      "fraction": 0.25,
+      "separation_mm": 0.07568021611161706,
+      "rotor_cad_point_mm": [
+        -1.695595132346,
+        -5.608308803019,
+        53.533
+      ]
+    },
+    {
+      "fraction": 0.5,
+      "separation_mm": 0.06271684000450263,
+      "rotor_cad_point_mm": [
+        -1.695595132346,
+        -5.608308803019,
+        53.533
+      ]
+    },
+    {
+      "fraction": 0.75,
+      "separation_mm": 0.049714683909527484,
+      "rotor_cad_point_mm": [
+        -1.695595132346,
+        -5.608308803019,
+        53.533
+      ]
+    },
+    {
+      "fraction": 1.0,
+      "separation_mm": 0.036675243414048556,
+      "rotor_cad_point_mm": [
+        -1.695595132346,
+        -5.608308803019,
+        53.533
+      ]
+    }
+  ],
+  "inputs": {
+    "cad_inputs.json": "b60dab4a367b90bdf52f98ae7178dd11963731eab5cc0b087ca8d93eae598d65",
+    "rim_reactions.json": "c32165b1a1c4c81bdbe0ab1fe6b7ac2d020ae41e75ea05b2c9406d314930cb2b",
+    "tilted_lock_check.py": "3f86659a7d73aa7130a02dca0804ffd0ed78da836cc5d35f4503e4f256204cc7",
+    "joint_faces.json": "386167d24be2397e358ca76930067aa011ec389c7adc103dceb88150aa7807b0"
+  },
+  "scope": "Inter-head intersections along the nominal loaded tilt, including intended contacts. The rotor follows its fitted elastic hub pose; local deformation is excluded."
+}

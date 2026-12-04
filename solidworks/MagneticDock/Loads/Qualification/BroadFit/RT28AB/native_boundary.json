@@ -1,0 +1,39 @@
+{
+  "passed": true,
+  "volume_mm3": [
+    27.472872478766917,
+    27.47292562292602
+  ],
+  "delta_volume_mm3": 5.3144159103624133e-05,
+  "centroid_shift_mm": 2.8139879699605307e-06,
+  "faces": [
+    370,
+    308
+  ],
+  "bidirectional": [
+    {
+      "sample_count": 18950,
+      "maximum_mm": 0.00035756285865664754,
+      "at_mm": [
+        4.32744775,
+        0.92296776,
+        52.39537038
+      ]
+    },
+    {
+      "sample_count": 15852,
+      "maximum_mm": 0.0003576256782613002,
+      "at_mm": [
+        -2.96303735,
+        3.2861958,
+        52.39537034
+      ]
+    }
+  ],
+  "sources": {
+    "nominal.step": "a12658178259d8681d7ff4dfcdb4b743217da9f4162a2b74f0a4684a4c3968b1",
+    "RT28AB_cold_open_export.step": "fa292bb0651b88e1111a4f0b3fcb6fc2ae661fb0faa964726253a40372fb0ff7",
+    "MD_Compact_Hook_Study.SLDPRT": "fac7b5bced871d9c5e2406fd9ea563ca5fbc18d8058d9d9cf751728ca024ec04",
+    "compare_healed_boundary.py": "2657ff341200f9328f035302fce23c7fc1df770673b8faffa083ff8bb20aa88f"
+  }
+}

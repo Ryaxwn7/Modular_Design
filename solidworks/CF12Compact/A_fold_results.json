@@ -1,0 +1,52 @@
+{
+  "variant": "A",
+  "central_and_fixed_shoulders_xyz_mm": [
+    138.86005065651,
+    144.05430418338602,
+    146.0671184997297
+  ],
+  "neutral": {
+    "xyz_mm": [
+      218.72065083504333,
+      216.96477741677012,
+      216.96477741677057
+    ],
+    "centered_diameter_mm": 357.52342711172287
+  },
+  "folded": {
+    "xyz_mm": [
+      191.75593294724098,
+      218.7691815393601,
+      196.47457009938807
+    ],
+    "centered_diameter_mm": 302.45257479479255
+  },
+  "full_swept_centered_diameter_mm": 357.91155204487444,
+  "moving_leg_sphere_radius_mm": 62.31564817106955,
+  "independent_leg_pair_gap_lower_mm": 79.49284888979243,
+  "non_head_recess_at_selected_port_mm": 2.060000000000409,
+  "neutral_port_face_mm": [
+    103.09166406649959,
+    103.09166406649959,
+    103.09166406649959
+  ],
+  "poses_deg": [
+    [
+      -180,
+      100
+    ],
+    [
+      -180,
+      100
+    ],
+    [
+      0,
+      100
+    ],
+    [
+      0,
+      100
+    ]
+  ],
+  "segments": 17
+}

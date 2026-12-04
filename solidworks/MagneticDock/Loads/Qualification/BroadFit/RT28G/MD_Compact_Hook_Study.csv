@@ -1,0 +1,5 @@
+stage,editable_dimension_mm,volume_mm3,material,density_kg_m3
+blank,,26.584581858271886,,
+as_designed,0.025,26.83897597600054,,
+edit_and_rebuild,0.034999999999999996,26.940733026485898,,
+restore_save_and_reopen,0.025,26.838975976000697,MP35N full-strength aged bar (AMS 5845),8410

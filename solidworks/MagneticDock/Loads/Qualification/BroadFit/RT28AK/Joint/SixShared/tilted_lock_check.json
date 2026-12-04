@@ -1,0 +1,55 @@
+{
+  "states": [
+    {
+      "fraction": 0.0,
+      "tested": 34,
+      "positive": 0
+    },
+    {
+      "fraction": 0.25,
+      "tested": 47,
+      "positive": 0
+    },
+    {
+      "fraction": 0.5,
+      "tested": 51,
+      "positive": 0
+    },
+    {
+      "fraction": 0.75,
+      "tested": 58,
+      "positive": 1
+    },
+    {
+      "fraction": 1.0,
+      "tested": 59,
+      "positive": 3
+    }
+  ],
+  "cam_intersections": [
+    {
+      "fraction": 1.0,
+      "active": "lift_rotor",
+      "peer": "follower_cam_ring",
+      "active_cad_bounds_mm": [
+        [
+          -4.009140429510001,
+          -5.608308903020001,
+          53.572523999515134
+        ],
+        [
+          -1.6377337014786961,
+          -4.130129688748994,
+          53.578000100000004
+        ]
+      ]
+    }
+  ],
+  "inputs": {
+    "cad_inputs.json": "68e3908779fc228531577462d51785d0248a009584d6a68e0a300ec068ffad34",
+    "rim_reactions.json": "00d8326e6d8285614e528abbeaf05f89a19ba59277699d790f14d6c67a046ae9",
+    "tilted_lock_check.py": "a807c8a078facdaebc5a6675236e689640de11b10ada405d1e3265d0d53cf892",
+    "joint_faces.json": "7e19d2b4db34606e062d186acdcedd980c1cb5a886290559ec4f608c57af07e2"
+  },
+  "scope": "Inter-head intersections along the nominal loaded tilt, including intended contacts. The rotor follows its fitted elastic hub pose; local deformation is excluded."
+}

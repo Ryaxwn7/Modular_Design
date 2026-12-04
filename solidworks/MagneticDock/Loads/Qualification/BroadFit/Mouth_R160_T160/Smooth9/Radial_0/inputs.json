@@ -1,0 +1,17 @@
+{
+  "model.json": "49ed8c5147115539c8d9f7f8d0ea58b689320eac40f56882a78a33be87c3ad1a",
+  "lift_rotor.step": "5e8402daec35ea09f7d9ad43a4b926c62eca4904ba526923e07251fcc92eaf50",
+  "receiver_plate.step": "0e9154e961779399fe68a5b7a4cf22301e47a17330a53cd8e66841baa8dd1180",
+  "broadfitworst26_back_body.step": "e408285ea7f9dfc76c71deefe555548c59b6351ee52c9cef805f95f075112aff",
+  "broadfitworst26_rim_laser_weld.step": "698bd9d727456b7b714d0a94da4379272ee5837ed2f2cecbe3f5e4044ca1a866",
+  "broadfitworst26_hub_plug_weld_1.step": "d29cdd3c9acd64964cb6596c442d0b94e8c6adf4d49829532501f9077f8d4531",
+  "broadfitworst26_hub_plug_weld_2.step": "5e908dfc688c93908f2f0dbf6675dda347e0eeb93b1b3f6843b840c5c74c08b4",
+  "broadfitworst26_hub_plug_weld_3.step": "2c0fb60d6ab76e0cfb0bccf15101ddfcba2207daf82d45bc1de92526536ecc91",
+  "broadfitworst26_hub_plug_weld_4.step": "360ff2760770d2b5633fc845b6ead2df88008c350f140f6b1e0f6b066a094cab",
+  "broadfitworst26_hub_plug_weld_5.step": "e074443c3d675e2fa28946e57818898dc88429a7db7ecd9e046b8385315fa831",
+  "broadfitworst26_hub_plug_weld_6.step": "34be8d226929c2fd1825c97f69c3f19135821c33d488cb211ce415ff3edbefad",
+  "mating_contact.py": "9b6da7d8b3485aadff4f386e72a72f4cc5ee4a5b3c405cbc4ea7d262e4b5d8e1",
+  "rotor_contact.py": "a50d9a4687debac0af2804d540a4fadb2c2d32535fc1e23155caf62e1fad1df8",
+  "receiver_lip_fem.py": "e018b4370f258e31db1763b20d5b348987cff1dd950a74e3556658af717026f9",
+  "back_body_fem.py": "e274eb4c315a58961f4225a8fcb96c9267c8cf269e5237eef5c896ef878b506c"
+}

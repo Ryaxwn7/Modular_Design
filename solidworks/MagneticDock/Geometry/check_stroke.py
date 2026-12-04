@@ -47,11 +47,18 @@ def input_fingerprint():
     return hashlib.sha256(json.dumps(records, sort_keys=True).encode()).hexdigest()
 
 
-def load():
+def drive_manifest(candidate=None):
+    if candidate:
+        anchor=HERE.parent/candidate["motor_carrier"]["path"]
+        return anchor.parent.parent/"drive.csv"
+    return HERE.parent/"Drive/drive.csv"
+
+
+def load(candidate=None):
     parts = {}
     for path in [
         HERE / "geometry.csv",
-        HERE.parent / "Drive/drive.csv",
+        drive_manifest(candidate),
         HERE.parent / "Electronics/electronics.csv",
     ]:
         if not path.is_file():
@@ -80,7 +87,7 @@ def active(group, angle):
     return True
 
 
-def transform(group, angle):
+def transform(group, angle,gear_ratios=(6.,-18.)):
     drive = angle
     slide = max(0.0, min(1.0, drive / 30)) * LIFT
     rot = max(0.0, drive - 30)
@@ -94,18 +101,18 @@ def transform(group, angle):
     if group == "drive":
         return rz(drive), np.zeros(3)
     if group in ("compound", "pinion"):
-        r = rz(drive * (6 if group == "compound" else -18))
+        r = rz(drive * gear_ratios[0 if group=="compound" else 1])
         o = C if group == "compound" else M
         return r, o - r @ o
     return np.eye(3), np.zeros(3)
 
 
-def transform_state(group, drive, lift, turn):
+def transform_state(group, drive, lift, turn,gear_ratios=(6.,-18.)):
     if group == "tray":
         return rz(turn), np.array([0.0, 0.0, lift])
     if group == "plunger":
         return np.eye(3), np.array([0.0, 0.0, lift])
-    return transform(group, drive)
+    return transform(group, drive,gear_ratios)
 
 
 def interference(a, b):
@@ -117,11 +124,7 @@ def interference(a, b):
     return p.Mass()
 
 
-def run(angles, suffix, loaded=False, guided=False):
-    fingerprint = input_fingerprint()
-    model = load()
-    history = {}
-    records = []
+def stroke_states(angles, loaded=False, guided=False, seated_gap=None):
     states = [
         (
             angle,
@@ -150,14 +153,13 @@ def run(angles, suffix, loaded=False, guided=False):
     if loaded:
         # Quasistatic separation first closes the gap at the receiver lip.
         # During unloading the compliant links move the two faces back together.
-        shoulder_gap = (
-            next(
+        if seated_gap is None:
+            seated_gap=next(
                 s["face_gap_mm"]
                 for s in json.loads((HERE / "poses.json").read_bytes())
                 if s["name"] == "LoadedLocked"
             )
-            - 0.130
-        )
+        shoulder_gap = seated_gap - 0.130
         lock_angle = 30.0 + TURN
         states = [(lock_angle, LIFT, TURN, 0.0)] + [
             (lock_angle, LIFT + dz, TURN, shoulder_gap + dz)
@@ -183,6 +185,15 @@ def run(angles, suffix, loaded=False, guided=False):
             )
         for rot in (TURN - 0.35, TURN - 0.7, TURN - 1.5, 18.0, 12.0, 6.0, 2.0, 0.0):
             states.append((30 + rot - 3.72, LIFT - 0.010, rot, 0.0))
+    return states
+
+
+def run(angles, suffix, loaded=False, guided=False):
+    fingerprint = input_fingerprint()
+    model = load()
+    history = {}
+    records = []
+    states = stroke_states(angles,loaded,guided)
     for angle, lift, turn, gap in states:
         # At negative angles the plunger takes up its 0.04 mm recess before pushing.
         active_names = [n for n, (_, g, _) in model.items() if active(g, angle)]

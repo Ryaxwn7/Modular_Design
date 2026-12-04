@@ -4,6 +4,7 @@
 
 | 用途 | 入口 |
 | --- | --- |
+| 当前八舵机紧凑结构设计 | [原机碰撞包络、关节坐标和首轮器件容纳检查](solidworks/OriginalEnvelope/README.md) |
 | 磁吸＋螺旋锁紧足端 | [四腿 SolidWorks 总装](solidworks/MagneticDock/MD_FourLeg.SLDASM) · [双足对接副](solidworks/MagneticDock/MD_Docking_Pair.SLDASM) · [设计迭代与数字验证](solidworks/MagneticDock/README.md) |
 | 四腿整机 | [打开原生 SolidWorks 总装](solidworks/FourLeg/FourLeg_Robot.SLDASM) · [数字集成验收](solidworks/FourLeg/README.md) · [R18 几何基线 STEP](swarm-bots/runs/mechanical_design_300g/r18_foot_datum/r18_four_leg_datum_assembly.step) |
 | 足端连接器承载 | [整机载荷与锁止要求](solidworks/FourLeg/ConnectorLoads/README.md) · [试件有限元与端面接触测试](solidworks/FourLeg/ConnectorLoads/Elasticity/README.md) |

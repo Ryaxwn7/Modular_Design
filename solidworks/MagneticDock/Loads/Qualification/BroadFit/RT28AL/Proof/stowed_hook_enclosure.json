@@ -1,0 +1,137 @@
+{
+  "center_radius_mm": 5.083749250982249,
+  "tip_circle_radius_mm": 1.5454145309692582,
+  "tip_height_mm": 0.11900010000024486,
+  "bulk_radius_height_mm": [
+    [
+      9.688363043677056,
+      0.0010001000003635454
+    ],
+    [
+      10.577987049362768,
+      -2.0590000000000024
+    ],
+    [
+      21.502872111237203,
+      -15.128999900000002
+    ],
+    [
+      25.91327701302994,
+      -40.61900000000001
+    ]
+  ],
+  "radial_mount_allowance_each_mm": 0.02875,
+  "axial_mount_allowance_each_mm": 0.008,
+  "site_angles_deg": [
+    0,
+    120,
+    240
+  ],
+  "local_boxes_mm": {
+    "240": [
+      [
+        4.308473697898414,
+        -1.3357260423653743,
+        53.559999899999994
+      ],
+      [
+        5.85902480406621,
+        1.335726042367728,
+        53.67800010000006
+      ]
+    ],
+    "0": [
+      [
+        4.308473697898716,
+        -1.3357260423650001,
+        53.559999899999994
+      ],
+      [
+        5.859024804066,
+        1.3357260423650004,
+        53.67800010000025
+      ]
+    ],
+    "120": [
+      [
+        4.30847369789829,
+        -1.3357260423677242,
+        53.559999899999994
+      ],
+      [
+        5.859024804065927,
+        1.3357260423653765,
+        53.67800010000021
+      ]
+    ]
+  },
+  "stowed_bulk_sources": {
+    "Loads\\Qualification\\BroadFit\\journalpeg26_outer_follower_1.step": "b18d48f6a2da434a5cf1ecb1202f73e30f13de0d12c891c36c5a4ec83d17d007",
+    "Geometry\\Parts\\shear_dowel_1.step": "208d5aab758a4d2489bf77a616d0459636a8a77d9cfa5e9d6e10e1858515ecdb",
+    "Loads\\Qualification\\BroadFit\\journalpeg26_outer_follower_2.step": "e067a5d0acfe0b453370b927a3780282edf2bd6f6984ddfb7026e9e71235a1c3",
+    "Geometry\\Parts\\shear_dowel_2.step": "43c8fe64781b76bc8b10f6693bab1fd8d6d2ff5a926e73e156890106e1755661",
+    "Loads\\Qualification\\BroadFit\\journalpeg26_outer_follower_3.step": "5af44b96e7241f7d0b2232e04884aea75e134e46aa91fdd3207f107b942b39eb",
+    "Geometry\\Parts\\shear_dowel_3.step": "ffcfc8cf42e71b0af754d34b05ae6038e8635c54044916e8ffa42b6bc7af7323",
+    "Geometry\\Parts\\magnet_1_N.step": "02a41b932103bbe1a041c873cb9991224fc7a6241426ca2e7a4a0f07c32a90a9",
+    "Geometry\\Parts\\magnet_2_S.step": "0e5922996ffb9ef8b42b9505f4e12b4dd5a5ed2e45b18db8e913fed896a04e93",
+    "Geometry\\Parts\\magnet_3_N.step": "25346a776e06ecdd01a5e388ef7b5565ede1db8d00f1251027c21c482c71deb8",
+    "Geometry\\Parts\\magnet_4_S.step": "641b2cd5dfbef5728de18979514acc066fece8946b26dfc3daef9f916b022d4b",
+    "Geometry\\Parts\\magnet_5_N.step": "de1a94acbd5adc7331ca81c3190edc4170f2030e1a172c222c5f8794558b9314",
+    "Geometry\\Parts\\magnet_6_S.step": "6b6ad42e8207ca33dfc5fe5babeac0a9dd76adfc49291839fa20472b60ff8070",
+    "Loads\\Qualification\\BroadFit\\broadfitworst26_hub_plug_weld_1.step": "d29cdd3c9acd64964cb6596c442d0b94e8c6adf4d49829532501f9077f8d4531",
+    "Loads\\Qualification\\BroadFit\\broadfitworst26_hub_plug_weld_2.step": "5e908dfc688c93908f2f0dbf6675dda347e0eeb93b1b3f6843b840c5c74c08b4",
+    "Loads\\Qualification\\BroadFit\\broadfitworst26_hub_plug_weld_3.step": "2c0fb60d6ab76e0cfb0bccf15101ddfcba2207daf82d45bc1de92526536ecc91",
+    "Loads\\Qualification\\BroadFit\\broadfitworst26_hub_plug_weld_4.step": "360ff2760770d2b5633fc845b6ead2df88008c350f140f6b1e0f6b066a094cab",
+    "Loads\\Qualification\\BroadFit\\broadfitworst26_hub_plug_weld_5.step": "e074443c3d675e2fa28946e57818898dc88429a7db7ecd9e046b8385315fa831",
+    "Loads\\Qualification\\BroadFit\\broadfitworst26_hub_plug_weld_6.step": "34be8d226929c2fd1825c97f69c3f19135821c33d488cb211ce415ff3edbefad",
+    "Loads\\Qualification\\BroadFit\\RT28J\\Nominal\\revised_rim_laser_weld.step": "5eb17e89ac54b53161f58a141b240652ad6070a197aecfebae27b826e9daa0ca",
+    "Loads\\Qualification\\BroadFit\\RT28J\\Nominal\\broadfit26_back_body.step": "5f2c7fab1a3960e7aa5968cb1111b4dac754a74b9c4ccf91b3b5d9b526ad693a",
+    "Loads\\Qualification\\BroadFit\\RT28AL\\receiver_plate.step": "1513f63ab23e38891c9fc03340b4bf49719e49630b4eed64820dd70ea60836cb",
+    "DriveJournal\\Root016\\Parts\\cam_rivet_1.step": "5f416012d25dcc08d13807c71f4673445b15294f0d964749f0cdb6c24ba05d0b",
+    "DriveJournal\\Root016\\Parts\\cam_rivet_2.step": "7ada6978e91783c767582c2156ade608dd40ab7e14c0bd70bd8e46f5aace7b78",
+    "DriveJournal\\Root016\\Parts\\follower_cam_ring.step": "9c0c4652d063451a8eed32c3b74b518d5eb9782e56511556bc8cf6737af250ae",
+    "DriveJournal\\Root016\\Parts\\rear_drive_bush.step": "2d134f91bd222c4d543449b77db091e551fef41badcda1eb8f025b85b2c7b6a9",
+    "DriveJournal\\Root016\\Parts\\ejector_cam_and_sector.step": "29c3a3a54d32d6b7a4aa477aede4f646c17d0045cdc5323b991c26754cf06ba0",
+    "DriveJournal\\Root016\\Parts\\compound_51_12.step": "50323d8fa12af64a703d8421acbcb259f8bd00ce94d2ddb8272ff186fb35f1e0",
+    "DriveJournal\\Root016\\Parts\\motor_pinion_13.step": "6ae5cb957cc6ce0d0c8f79f29d09ea7e377d7c34eb3cc1393fe799ba33f603be",
+    "DriveJournal\\Root016\\Parts\\compound_journal.step": "b6b13288501d80bd2a6ec76f03ef04b481bef63b84345081e024eb36e533af70",
+    "DriveJournal\\Root016\\Parts\\motor_0308_03B_envelope.step": "dc96e0a13c1d568bb07e6c13a931ac655f3b587ccf0010ba8a242d8cc648a9d7",
+    "DriveJournal\\Root016\\Parts\\motor_output_shaft.step": "27aa6aa3ad785513f656c8751e4dd5e4cb1cef2ccb21ed98e6e828d2cd70b2b2",
+    "DriveJournal\\Root016\\Parts\\pinion_support_bush.step": "810a0faf01e6128e348be201f02745ef413bd665ec406f985c72141be9d7843d",
+    "DriveJournal\\Root016\\Parts\\detent_leaf_seated.step": "c6c80751fe8593fa951b197b60bd5913bf10fba560f0aa6e9914cb80514368b4",
+    "DriveJournal\\Root016\\Parts\\local_thrust_pad.step": "3aeef5963effc6dcdbaef04d5ff830815e3aec28a21b77874016bf3701158d11",
+    "DriveJournal\\Root016\\Parts\\motor_carrier.step": "39e7cf824ec5d6fb1cfd92c0b7bdee3a5085ed6d56c707ae9dcfb04e7c694929",
+    "DriveJournal\\Root016\\Parts\\release_plunger.step": "960845b20c3a592f69847efc16e90060e63cc93d9d836865a415dfa01f93dd28",
+    "DriveJournal\\Root016\\Parts\\release_roller.step": "b28cebfcb45b80f83124c62ade6ebb85a011a9787868be67c3bfd657e7fe408a",
+    "DriveJournal\\Root016\\Parts\\release_axle.step": "0b38eb8d364aef592b9780b0f3d3b946659cf55cc2657ede5ca8c37bbb164798",
+    "DriveJournal\\Root016\\Parts\\return_spring_rest.step": "0ba1dd8e332f43db8b82e8c712ef38c301572186a2ac3918112fd5baf40b36a3",
+    "Electronics\\Parts\\controller_substrate.step": "60fb5997f577419e624d57d8ad3632843a5947d502cdfefb732a5a7b99f44287",
+    "Electronics\\Parts\\controller_bond_film.step": "56b323ab39e96bdfabd3d8de7721fe799937232f57c4da79d72b7c750222f75c",
+    "Electronics\\Parts\\controller_insulator.step": "b489089ea5cd875e00a6c44d9661abd8ea90396381a7c571c2a3d09feb7e3ec0",
+    "Electronics\\Parts\\controller_bond_outer.step": "d59725f42483f2bf5aac990c7d813ddf936d9ba17f9ff8918645679f339101a4",
+    "Electronics\\Parts\\controller_mcu.step": "e10d4a05684ae73360caabc63e1692830401fbf13e42974abf68276f7e51b355",
+    "Electronics\\Parts\\controller_bridge.step": "b5a567e256ecfba18247479d9e8b4244112d3260e6ec182556876e021423bc96",
+    "Electronics\\Parts\\controller_buck.step": "5f3686b8df99999a0caf1fca9166ac1e73cfaa0a25e963163da0a4f4cd6538f3",
+    "Electronics\\Parts\\controller_inductor.step": "d21bdce11d4fd9245474e830a393a5f8e6f059e5161e0bbe9eed346ee992db3b",
+    "Electronics\\Parts\\controller_input_caps.step": "061e3f41e05e9fb30d1093305bca7a09fe047a98be2fb569fcfc8405b844f0f6",
+    "Electronics\\Parts\\controller_output_caps.step": "8f864006afb50a9eceee01dd1871e7de217e85a8bffacddc0e489500700b2e70",
+    "Electronics\\Parts\\controller_logic_passives.step": "174602f915179a9ce3d6cb1ec28b3abb16bb35c6f5e5e1e9ae4d1d17b63907f8",
+    "Electronics\\Parts\\controller_current_shunts.step": "24ee956bd8fe9e13167184d14578461b1ac2b5e175d63a895dd46c30d66c5535",
+    "Electronics\\Parts\\controller_sense_network.step": "d3acc5a4d84cf66c2daf02129e984bb0be6d4289b6850b7d509e535e232e7d21",
+    "Electronics\\Parts\\controller_flex_clamp.step": "a5cbab8db75cc3e634f7f902587b7f6e247032dcbcd7c2879a77f79fafcaf580",
+    "Electronics\\Parts\\controller_motor_flex.step": "2e2eb1d4e1f81ae3319fe46c53957131187d1aca57f0cf5a50d457547c939634",
+    "Electronics\\BusParts\\pitch_bus_guide.step": "831566199c3b75f2ff5cecfaa9d861efe26cdb17d57026fa045ac65190ece24a",
+    "Electronics\\BusParts\\pitch_bus_rotor.step": "011543b8ac4a4c94ab1fd503740fef94651389c99f432ca4de66a0245c0e8082",
+    "Electronics\\BusParts\\pitch_bus_moving_tail.step": "6339c66520febe500073f010af51602bc8ea458f623f100e6fc0998dff0a1988",
+    "Electronics\\BusParts\\pitch_bus_fixed_tail.step": "969f448f8db3b4d247b4a696eee35fe310361891f48cf6b57de592ddaee2f46d",
+    "Electronics\\BusParts\\pitch_bus_fork_clip_1.step": "9550332f20bd801ba550409c10cd102d6dfa5b243aa6fa818afe8e68b240c8ef",
+    "Electronics\\BusParts\\pitch_bus_fork_clip_2.step": "54afdfc42383523d9bd7af51b786826b51e6c12aced6fea01f1895945d2ae912",
+    "Electronics\\BusParts\\pitch_bus_flex_neutral.step": "95bb2611cde51d940b1bd67a75d53c8281b705db291c0339a2893ebaa0be94ca"
+  },
+  "inputs": {
+    "cad_inputs.json": "b616b1cdc568bba41e5acfe8b16234f69a6aeba405dfdb28ab90ba963fa9dfc9",
+    "nominal.step": "ee21d90d64f75f10857845edde5b139f1496290b26a8c7b73ba6999aaef593ad",
+    "package_occupancy.csv": "6fa5a0396e059fc45e1e55905fc2927e5b655d8329a01a1695bf402be719df52",
+    "stowed_hook_enclosure.py": "dd28fad0ded63f2c51ec24533d11362b98138c184d872d6cd13a6b1e80a4d739"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "new_part_bounds_mm": [
+    [
+      -6.85,
+      -24.0,
+      -7.0
+    ],
+    [
+      10.3,
+      20.0,
+      53.96
+    ]
+  ],
+  "new_part_radius_from_pitch_mm": 54.934247969732006,
+  "full_leg_radius_upper_mm": 54.934247969732006,
+  "independent_leg_pair_gap_bound_mm": 67.88775870278027,
+  "moving_leg_swept_centered_diameter_bound_mm": 328.10849593946404,
+  "part_sha256": {
+    "cheek_left.step": "4bfcc321327c5aee5bf4dc5d2d8898e85bfff4031bc7cee85c71de7871714f23",
+    "cheek_right.step": "5cb412b641feb0166dee8aaf67070cf9a2cd801d4c6e5faa3a500d8511632d37",
+    "fasteners.step": "9afe135cbe5489e78d3ceef495ca20a8ebf2f95657816a9485a53953b6b532a8",
+    "spine.step": "868efd87d87ece7c10969744256f68f02a8a70e16658ae5e1a5a04f1b6e3ff09"
+  },
+  "native_mesh_index_sha256": {
+    "parts.tsv": "e821078ec90a84d0d96c7ad49989b35f8330d7857e4c19988d41b255dfec3a5a",
+    "B.tsv": "e239cd9aaa609ece8705f16061d7f6849ff1f4f7409d39f47320f42a6dcd064d"
+  },
+  "native_assembly_sha256": "fde38f78b207df647d2700c479687c065fd47e87c844f91c48c7d4d9f63ae827",
+  "pitch_deg": [
+    -104,
+    104
+  ],
+  "yaw_deg": "full revolution",
+  "allowances_mm": {
+    "combined_part_outgrowth": 0.2,
+    "combined_mesh_estimate": 0.04
+  }
+}

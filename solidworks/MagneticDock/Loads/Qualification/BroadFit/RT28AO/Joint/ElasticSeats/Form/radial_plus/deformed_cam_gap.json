@@ -1,0 +1,16 @@
+{
+  "exact_box_queries": 417,
+  "unresolved_patches": 0,
+  "minimum_proven_mm": 0.005787406923722926,
+  "margin_mm": 0.005,
+  "verified": true,
+  "total_surface_triangles": 18580,
+  "scope": "Solved elastic mesh surface at full applied load against the rigid cam CAD solid. CAD-to-mesh chord error, cam compliance, and manufacturing offsets beyond the input geometry are excluded.",
+  "inputs": {
+    "follower_cam_ring.step": "9c0c4652d063451a8eed32c3b74b518d5eb9782e56511556bc8cf6737af250ae",
+    "deformed_rotor_surface.npz": "a69099ddea1d13f851a6f3242b6541384f3bf5da7008a58cb58b7672db8954e1",
+    "joint_faces.json": "a7a17424849642752c8a4bd1b609c3d4220e3fd8bfa183f9a60dfbbd599d9ea0",
+    "cad_inputs.json": "31b70e07a03f2dfb61f535de8e5eb0b23a2abd1573edec0e20785f7b28506d0b",
+    "deformed_cam_gap.py": "6e455e635a050a23ee3d32b950134a0e33d8c2a0843662b6ee03d4e5b06d4aaa"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "model": "solidworks\\MagneticDock\\Loads\\Qualification\\BroadFit\\RT28E\\Rim030\\model.json",
+  "output": "solidworks\\MagneticDock\\Loads\\Qualification\\BroadFit\\RT28E\\Port4_x_240",
+  "mesh": 0.135,
+  "face_mesh": 0.045,
+  "radial_offset": -0.064,
+  "tangential_offset": 0.02,
+  "roll": 0.16,
+  "active_site": 240.0,
+  "passive_site": 240.0,
+  "load": 62.04648666752761,
+  "radial_cells": 9,
+  "arc_cells": 18,
+  "extra_bow": [],
+  "crown": 0.0,
+  "beta_cap": true,
+  "rotor_alloy": "solidworks\\MagneticDock\\Loads\\rotor_alloy_comparison.json",
+  "rotor_nu": null,
+  "vertex_stress": true,
+  "distributed_stops": true,
+  "master_side": "receiver",
+  "shear_xy": [
+    4.606793526140945,
+    -0.053167504963491374
+  ],
+  "design_face": false,
+  "design_stress_face": false,
+  "face_profile": null,
+  "formed_rotor": "solidworks\\MagneticDock\\Loads\\Qualification\\BroadFit\\RT28D\\mesh_limit.step"
+}

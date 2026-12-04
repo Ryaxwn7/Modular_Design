@@ -1,0 +1,47 @@
+{
+  "distal": {
+    "pairs_checked": 234,
+    "overlap_mm3": {},
+    "readback_solids": 64
+  },
+  "pair_states": {
+    "Approach": {
+      "pairs_checked": 161,
+      "overlap_mm3": {}
+    },
+    "Captured": {
+      "pairs_checked": 161,
+      "overlap_mm3": {}
+    },
+    "Ejected": {
+      "pairs_checked": 161,
+      "overlap_mm3": {
+        "RT28AU_Common_Head-1/RT28AU_ejector_cam_and_sector-1 / RT28AU_Common_Head-1/RT28AU_back_body-1": 0.02275754
+      }
+    },
+    "Inserted": {
+      "pairs_checked": 161,
+      "overlap_mm3": {}
+    },
+    "LoadedLocked": {
+      "pairs_checked": 161,
+      "overlap_mm3": {}
+    },
+    "Locked": {
+      "pairs_checked": 161,
+      "overlap_mm3": {}
+    },
+    "PilotGuided": {
+      "pairs_checked": 161,
+      "overlap_mm3": {}
+    },
+    "Released": {
+      "pairs_checked": 161,
+      "overlap_mm3": {}
+    },
+    "Withdrawn": {
+      "pairs_checked": 161,
+      "overlap_mm3": {}
+    }
+  }
+}

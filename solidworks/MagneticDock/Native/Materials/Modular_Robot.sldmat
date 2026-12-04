@@ -10,5 +10,14 @@
         <SIGYLD displayname="Minimum 0.2% yield strength" value="1103000000" />
       </physicalproperties>
     </material>
+    <material name="MP35N full-strength aged bar (AMS 5845)" matid="2">
+      <physicalproperties>
+        <EX displayname="Elastic modulus" value="234800000000" />
+        <NUXY displayname="Equivalent isotropic Poisson's ratio" value="0.4502779493514515" />
+        <GXY displayname="Shear modulus" value="80950000000" />
+        <DENS displayname="Mass density" value="8410" />
+        <SIGYLD displayname="Minimum 0.2% yield strength" value="1585000000" />
+      </physicalproperties>
+    </material>
   </classification>
 </mstns:materials>

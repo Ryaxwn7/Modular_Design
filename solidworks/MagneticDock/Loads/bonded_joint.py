@@ -1,5 +1,6 @@
 """Compliant three-material joint. Uniformly perfect flank bonding, open tube rim."""
 from __future__ import annotations
+import argparse
 import csv
 import hashlib
 import json
@@ -17,15 +18,17 @@ def plug_inputs():
     return sorted(TI.parent.glob("hub_plug_weld_*.step")) if (TI.parent/"rim_laser_weld.step").exists() else []
 
 
-def mesh_joint(h: float, offset: tuple[float,float], clamp_z: float=36.10) -> tuple:
+def mesh_joint(h: float, offset: tuple[float,float], clamp_z: float=36.10,
+               back_part=TI,weld_plugs=None) -> tuple:
     gmsh.initialize()
     try:
         gmsh.option.setNumber("General.Terminal",0)
         gmsh.option.setNumber("General.NumThreads",1)
         occ=gmsh.model.occ
-        ti=occ.importShapes(str(TI))
-        if (TI.parent/"rim_laser_weld.step").exists():
-            plugs=[s for path in plug_inputs() for s in occ.importShapes(str(path))]
+        ti=occ.importShapes(str(back_part))
+        plugs_to_use=plug_inputs() if weld_plugs is None else weld_plugs
+        if plugs_to_use:
+            plugs=[s for path in plugs_to_use for s in occ.importShapes(str(path))]
             lower=occ.addBox(-7.,-7.,40.,14.,14.,12.85)
             plugs,_=occ.intersect(plugs,[(3,lower)])
             ti,_=occ.fuse(ti,plugs)
@@ -101,7 +104,7 @@ def strain(grad: np.ndarray) -> np.ndarray:
 
 
 def solve(h: float,mesh: MeshTet,groups: np.ndarray,adh_mod: float,axial_mod: float,loads: list,
-          extremes: list, cuts: list, uncertainty: float,offset: tuple,clamp_z: float=36.10) -> list:
+          extremes: list, cuts: list, uncertainty: float,offset: tuple,clamp_z: float=36.10,rim=None) -> list:
     element=ElementVector(ElementTetP2())
     basis=Basis(mesh,element,intorder=2)
     D=[elastic(114000.,114000.,.34,.34,114000./2.68),elastic(10000.,axial_mod,.30,.27,4200.),
@@ -109,7 +112,7 @@ def solve(h: float,mesh: MeshTet,groups: np.ndarray,adh_mod: float,axial_mod: fl
     cells=[np.flatnonzero(groups==i) for i in range(3)]
     cache_dir = Path(tempfile.gettempdir()) / "magdock-fem-cache"
     cache_dir.mkdir(exist_ok=True)
-    stamp = hashlib.sha256(b"fem-v5"+groups.tobytes()+mesh.p.tobytes()+mesh.t.tobytes()).hexdigest()[:20]
+    stamp = hashlib.sha256(b"fem-v5"+(str(rim).encode() if rim else b"")+groups.tobytes()+mesh.p.tobytes()+mesh.t.tobytes()).hexdigest()[:20]
     cache = cache_dir / f"{stamp}-{adh_mod}-{axial_mod}.npz"
     if cache.exists():
         with np.load(cache) as z:
@@ -127,7 +130,13 @@ def solve(h: float,mesh: MeshTet,groups: np.ndarray,adh_mod: float,axial_mod: fl
         if len(fixed)<9:raise ValueError(f"No physical tube clamp section at {clamp_z} mm")
         free=np.setdiff1d(np.arange(basis.N),fixed)
         factor=factor_spd(K.tocsc()[free][:,free])
-        facets,area_limits=weld_facets(mesh)
+        if rim:
+            z,inner,outer,area=rim
+            facets=mesh.facets_satisfying(lambda x: np.isclose(x[2],z,atol=1e-6) &
+                          (np.hypot(x[0],x[1])>inner-.06)&(np.hypot(x[0],x[1])<outer+.01),boundaries_only=True)
+            area_limits=(.975*area,1.025*area)
+        else:
+            facets,area_limits=weld_facets(mesh)
         face=FacetBasis(mesh,element,facets=facets,intorder=3)
         if not area_limits[0]<face.dx.sum()<area_limits[1]:raise ValueError(f"Weld patch area {face.dx.sum()}")
         dofs=np.stack(basis.split_indices()); support=np.isin(dofs[0],fixed)
@@ -196,34 +205,76 @@ def solve(h: float,mesh: MeshTet,groups: np.ndarray,adh_mod: float,axial_mod: fl
     return result
 
 
-def main() -> None:
-    paths=[TI,TUBE,HERE/"port_strength.csv",HERE/"cut_frames.csv",HERE/"mass_and_inputs.json",HERE/"assumptions.json",HERE/"tube_material.json",*plug_inputs()]
+def main(candidate=None) -> None:
+    folder=candidate or HERE
+    settings=folder/("candidate_assumptions.json" if candidate else "assumptions.json")
+    back,plugs,rim=TI,plug_inputs(),None
+    extra=[]
+    if candidate:
+        inputs=folder/"cad_inputs.json"
+        cad=json.loads(inputs.read_bytes())
+        def source(name):
+            path=HERE.parent/cad[name]["path"]
+            if hashlib.sha256(path.read_bytes()).hexdigest()!=cad[name]["sha256"]:
+                raise ValueError("Changed candidate part: "+name)
+            return path
+        back=source("back_body")
+        plugs=[source("hub_plug_weld_"+str(i)) for i in range(1,7)]
+        band=source("rim_laser_weld")
+        gmsh.initialize()
+        try:
+            gmsh.option.setNumber("General.Terminal",0)
+            occ=gmsh.model.occ
+            solid=occ.importShapes(str(band))[0];occ.synchronize()
+            flat=[]
+            for dim,tag in gmsh.model.getBoundary([solid],oriented=False):
+                box=gmsh.model.getBoundingBox(dim,tag)
+                if box[5]-box[2]<1e-5:
+                    flat.append(((box[2]+box[5])/2,max(box[3],box[4]),occ.getMass(dim,tag)))
+            ends={}
+            for z,edge,area in flat:
+                # STEP can retain the circle between the original band and an
+                # inboard fusion extension as a partition on each plane end.
+                key=round(z,6)
+                prior_outer,prior_area=ends.get(key,(0.,0.))
+                ends[key]=max(edge,prior_outer),prior_area+area
+            if len(ends)!=2:raise ValueError("Expected two plane ends on the annular weld")
+            z,other=sorted(ends)
+            outer,area=ends[z]
+            if not np.allclose(ends[z],ends[other],rtol=1e-6) or not np.isclose(
+                    occ.getMass(*solid),area*(other-z),rtol=1e-5):
+                raise ValueError("Weld solid is not a constant-section band")
+            inner=np.sqrt(outer**2-area/np.pi)
+            rim=tuple(map(float,(z,inner,outer,area)))
+        finally:gmsh.finalize()
+        extra=[inputs,band,Path(__file__)]
+    paths=[back,TUBE,folder/"port_strength.csv",folder/"cut_frames.csv",folder/"mass_and_inputs.json",settings,HERE/"tube_material.json",*plugs,*extra]
     hashes={p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in paths}
-    with (HERE/"port_strength.csv").open() as f:
+    with (folder/"port_strength.csv").open() as f:
         cases=[r for r in csv.DictReader(f) if r["case"]=="two_module" and r["metric"] in
                ("face_bend_Nmm","key_vm_upper_MPa","one_stud_tension_N","one_stud_tangential_N")]
     rows=[];extremes=[]
-    with (HERE/"cut_frames.csv").open() as f:
+    with (folder/"cut_frames.csv").open() as f:
         cuts=[r for r in csv.DictReader(f) if r["case"]=="two_module"]
-    uncertainty=json.loads((HERE/"assumptions.json").read_text())["center_uncertainty_mm"]+json.loads(
-        (HERE/"mass_and_inputs.json").read_text())["active_passive_com_shift_bound_mm"]
+    uncertainty=json.loads(settings.read_text())["center_uncertainty_mm"]+json.loads(
+        (folder/"mass_and_inputs.json").read_text())["active_passive_com_shift_bound_mm"]
     tube=json.loads((HERE/"tube_material.json").read_text())
     e_lo=tube["room_dry_axial_compressive_modulus_MPa"];e_hi=tube["room_dry_axial_tensile_modulus_MPa"]
     levels=[(.92,(0.,0.),36.10),(.72,(0.,0.),36.10),(.58,(0.,0.),36.10),(.72,(0.,0.),40.)]
     levels.extend((.92,(dx,dy),36.10) for dx in (-.025,.025) for dy in (-.025,.025))
     for h,offset,clamp_z in levels:
-        mesh,groups=mesh_joint(h,offset,clamp_z)
+        mesh,groups=mesh_joint(h,offset,clamp_z,back,plugs)
         variants=[(2700.,e_lo)]
         if h==.72 and clamp_z==36.10:
             variants.extend([(1600.,e_lo),(3400.,e_lo),(1600.,e_hi),(3400.,e_hi),(2700.,e_hi)])
         for ea,ec in variants:
-            rows.extend(solve(h,mesh,groups,ea,ec,cases,extremes,cuts,uncertainty,offset,clamp_z))
+            rows.extend(solve(h,mesh,groups,ea,ec,cases,extremes,cuts,uncertainty,offset,clamp_z,rim))
             print(h,mesh.nelements,ea,ec,offset,flush=True)
     if any(hashes[p.name]!=hashlib.sha256(p.read_bytes()).hexdigest() for p in paths):
         raise ValueError("Input changed during calculation")
-    with (HERE/"bonded_joint.csv").open("w",newline="") as f:
+    with (folder/"bonded_joint.csv").open("w",newline="") as f:
         w=csv.DictWriter(f,fieldnames=rows[0]);w.writeheader();w.writerows(rows)
-    with (HERE/"bonded_all_attitudes.csv").open("w",newline="") as f:
+    with (folder/"bonded_all_attitudes.csv").open("w",newline="") as f:
         w=csv.DictWriter(f,fieldnames=extremes[0]);w.writeheader()
         w.writerows(r for r in extremes if not r["metric"].endswith("_index"))
     interactions=[]
@@ -231,10 +282,12 @@ def main() -> None:
         if r["metric"].endswith("_index"):
             interactions.append({k.removesuffix("_MPa") if k in ("peak_upper_MPa","p99_upper_MPa","p999_upper_MPa") else k:v
                                  for k,v in r.items() if k!="above_828_volume_fraction"})
-    with (HERE/"joint_interaction.csv").open("w",newline="") as f:
+    with (folder/"joint_interaction.csv").open("w",newline="") as f:
         w=csv.DictWriter(f,fieldnames=interactions[0]);w.writeheader();w.writerows(interactions)
-    (HERE/"bonded_inputs.json").write_text(json.dumps(hashes,indent=2)+"\n")
+    (folder/"bonded_inputs.json").write_text(json.dumps(hashes,indent=2)+"\n")
 
 
 if __name__=="__main__":
-    main()
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--candidate-load-dir",type=Path)
+    main(parser.parse_args().candidate_load_dir)

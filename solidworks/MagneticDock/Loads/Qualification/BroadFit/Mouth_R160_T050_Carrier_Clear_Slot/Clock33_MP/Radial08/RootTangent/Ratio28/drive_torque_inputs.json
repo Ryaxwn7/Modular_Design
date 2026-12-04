@@ -1,0 +1,16 @@
+{
+  "guide_trajectories": 29808,
+  "leaf_nominal_mm": 0.095,
+  "leaf_upper_mm": 0.1,
+  "full_offset_mm": 12.6,
+  "front_rear_collar_mu": 0.18,
+  "slide_mu": 0.25,
+  "sources": {
+    "guide_float.csv": "dc285b85dc920f18b62d83ecb6d3933ad776f767575c3c2794d2ea4cd4338b68",
+    "drive_trace.csv": "858b5e9e0d4488c246ed48bca563c58966b7f223cd18f551aee4eaf077c2bdc7",
+    "journal_torque.py": "140dd35ce80a082dedda92aae9764add131dd43a126b60777bfa895de0382bbe",
+    "drive_torque.py": "c6682e1ef9a5388b96c1527f7129481c24bba5a9e51e5dd1c752866a62cefaaf",
+    "candidate_drive.py": "b92a330470238582063b72ccffe7e9c8341a502f2de7c41b805b9ab74a06fa52",
+    "gears.json": "cc9470a57eba72d53db989d746a1be3a11c416d6563b8ac0cbf535e7a6501c40"
+  }
+}

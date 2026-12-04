@@ -30,7 +30,8 @@ class Trial:
     azimuth_deg:float
 
 
-def run(trial, *, guided=True, dt=DT, trace=False, handoff_gap=0., magnetic_case="weak", gains=None):
+def run(trial, *, guided=True, dt=DT, trace=False, handoff_gap=0., magnetic_case="weak", gains=None,
+        stowed_projection_mm=0., tip_enclosure=None):
     angle=np.deg2rad(trial.azimuth_deg)
     xy=trial.lateral_mm*np.array([np.cos(angle),np.sin(angle)])
     axis=np.array([-np.sin(angle),np.cos(angle)])
@@ -38,6 +39,13 @@ def run(trial, *, guided=True, dt=DT, trace=False, handoff_gap=0., magnetic_case
     roll=np.deg2rad(trial.roll_deg)
     gap=trial.gap_mm
     peak_servo=0.
+    min_clearance=float("inf")
+    def free_gap():
+        tilt=np.linalg.norm(tiltvec)
+        if tip_enclosure is not None:
+            from stowed_clearance import clearance
+            return clearance(gap,np.linalg.norm(xy),tilt,roll,tip_enclosure)
+        return gap-6.85*np.sin(tilt)-2*stowed_projection_mm
     stage='approach'
     output=[]
     field,scale=FIELDS[magnetic_case]
@@ -46,7 +54,9 @@ def run(trial, *, guided=True, dt=DT, trace=False, handoff_gap=0., magnetic_case
     for i in range(math.ceil(3/dt)):
         angle_deg=np.rad2deg(np.arctan2(-tiltvec[0],tiltvec[1]))
         tilt=np.linalg.norm(tiltvec)
-        if gap<6.85*np.sin(tilt)-1e-7:
+        clearance=free_gap()
+        min_clearance=min(min_clearance,clearance)
+        if clearance < -1e-7:
             stage='premature_rim_contact'
             break
         w=gain*wrench(*xy,gap,np.rad2deg(tilt),np.rad2deg(roll),angle_deg,**field)
@@ -69,6 +79,11 @@ def run(trial, *, guided=True, dt=DT, trace=False, handoff_gap=0., magnetic_case
         elif stage!='register':
             gap=max(handoff_gap,6.85*np.sin(np.linalg.norm(tiltvec)),gap-speed*dt)
         if gap<handoff_gap+.010:
+            clearance=free_gap()
+            min_clearance=min(min_clearance,clearance)
+            if clearance < -1e-7:
+                stage="premature_rim_contact"
+                break
             # Worst projected pin mismatch before allocating manufacturing tolerance.
             mismatch=np.linalg.norm(xy)+2*5*np.sin(abs(roll)/2)+.9*np.sin(np.linalg.norm(tiltvec))
             stage=('pilot_handoff' if handoff_gap else 'registered') if mismatch<=.025 and np.linalg.norm(tiltvec)<np.deg2rad(.08) else 'misregistered_contact'
@@ -79,6 +94,8 @@ def run(trial, *, guided=True, dt=DT, trace=False, handoff_gap=0., magnetic_case
     result=dict(**asdict(trial),magnetic_case=magnetic_case,alignment_gain=align,axial_gain=axial,tilt_gain=tilt_gain,guided=guided,status=stage,time_s=i*dt,final_gap_mm=gap,
                 pin_mismatch_mm=np.linalg.norm(xy)+2*5*np.sin(abs(roll)/2)+.9*np.sin(np.linalg.norm(tiltvec)),
                 residual_tilt_deg=np.rad2deg(np.linalg.norm(tiltvec)),peak_tilt_control_Nmm=peak_servo)
+    if stowed_projection_mm:
+        result["minimum_approach_clearance_mm"]=min_clearance
     return result,output
 
 

@@ -1,0 +1,455 @@
+{
+  "native_source": {
+    "source_step_sha256": "41d55fa2e724cc189478905c9fb05f0e02bb6faaa3b04d8e979a7904b82f2dec",
+    "source_step": "fourleg_neutral_verified.step",
+    "matched_solids": 394,
+    "max_centroid_difference_mm": 0.012219282809335688,
+    "max_relative_volume_difference": 0.0008633877156897919
+  },
+  "head_sha256": "2a4e88575ae54d70589e7d36d4b170184d8bc57782848ad75d4e6e54101f602e",
+  "bus_parts_sha256": {
+    "pitch_bus_guide": "831566199c3b75f2ff5cecfaa9d861efe26cdb17d57026fa045ac65190ece24a",
+    "pitch_bus_rotor": "011543b8ac4a4c94ab1fd503740fef94651389c99f432ca4de66a0245c0e8082",
+    "pitch_bus_moving_tail": "6339c66520febe500073f010af51602bc8ea458f623f100e6fc0998dff0a1988",
+    "pitch_bus_fixed_tail": "969f448f8db3b4d247b4a696eee35fe310361891f48cf6b57de592ddaee2f46d",
+    "pitch_bus_fork_clip_1": "9550332f20bd801ba550409c10cd102d6dfa5b243aa6fa818afe8e68b240c8ef",
+    "pitch_bus_fork_clip_2": "54afdfc42383523d9bd7af51b786826b51e6c12aced6fea01f1895945d2ae912"
+  },
+  "candidate_parts": {
+    "lift_rotor": {
+      "path": "Loads/Qualification/BroadFit/RT28X/nominal.step",
+      "sha256": "b083d9618f58be3fbd5ed77cc2cf36139456e55e09a77f2782af5ae26700043d"
+    },
+    "receiver_plate": {
+      "path": "Loads/Qualification/BroadFit/RT28Y/receiver_plate.step",
+      "sha256": "2bba3b12353befbd56a54e9f2a54a61b98c3ecbf5cc1a53787bca95f8a84f13b"
+    },
+    "back_body": {
+      "path": "Loads/Qualification/BroadFit/RT28J/Nominal/broadfit26_back_body.step",
+      "sha256": "5f2c7fab1a3960e7aa5968cb1111b4dac754a74b9c4ccf91b3b5d9b526ad693a"
+    },
+    "rim_laser_weld": {
+      "path": "Loads/Qualification/BroadFit/RT28J/Nominal/revised_rim_laser_weld.step",
+      "sha256": "5eb17e89ac54b53161f58a141b240652ad6070a197aecfebae27b826e9daa0ca"
+    },
+    "hub_plug_weld_1": {
+      "path": "Loads/Qualification/BroadFit/broadfitworst26_hub_plug_weld_1.step",
+      "sha256": "d29cdd3c9acd64964cb6596c442d0b94e8c6adf4d49829532501f9077f8d4531"
+    },
+    "hub_plug_weld_2": {
+      "path": "Loads/Qualification/BroadFit/broadfitworst26_hub_plug_weld_2.step",
+      "sha256": "5e908dfc688c93908f2f0dbf6675dda347e0eeb93b1b3f6843b840c5c74c08b4"
+    },
+    "hub_plug_weld_3": {
+      "path": "Loads/Qualification/BroadFit/broadfitworst26_hub_plug_weld_3.step",
+      "sha256": "2c0fb60d6ab76e0cfb0bccf15101ddfcba2207daf82d45bc1de92526536ecc91"
+    },
+    "hub_plug_weld_4": {
+      "path": "Loads/Qualification/BroadFit/broadfitworst26_hub_plug_weld_4.step",
+      "sha256": "360ff2760770d2b5633fc845b6ead2df88008c350f140f6b1e0f6b066a094cab"
+    },
+    "hub_plug_weld_5": {
+      "path": "Loads/Qualification/BroadFit/broadfitworst26_hub_plug_weld_5.step",
+      "sha256": "e074443c3d675e2fa28946e57818898dc88429a7db7ecd9e046b8385315fa831"
+    },
+    "hub_plug_weld_6": {
+      "path": "Loads/Qualification/BroadFit/broadfitworst26_hub_plug_weld_6.step",
+      "sha256": "34be8d226929c2fd1825c97f69c3f19135821c33d488cb211ce415ff3edbefad"
+    },
+    "outer_follower_1": {
+      "path": "Loads/Qualification/BroadFit/journalpeg26_outer_follower_1.step",
+      "sha256": "b18d48f6a2da434a5cf1ecb1202f73e30f13de0d12c891c36c5a4ec83d17d007"
+    },
+    "outer_follower_2": {
+      "path": "Loads/Qualification/BroadFit/journalpeg26_outer_follower_2.step",
+      "sha256": "e067a5d0acfe0b453370b927a3780282edf2bd6f6984ddfb7026e9e71235a1c3"
+    },
+    "outer_follower_3": {
+      "path": "Loads/Qualification/BroadFit/journalpeg26_outer_follower_3.step",
+      "sha256": "5af44b96e7241f7d0b2232e04884aea75e134e46aa91fdd3207f107b942b39eb"
+    },
+    "cam_rivet_1": {
+      "path": "DriveJournal/Root016/Parts/cam_rivet_1.step",
+      "sha256": "5f416012d25dcc08d13807c71f4673445b15294f0d964749f0cdb6c24ba05d0b"
+    },
+    "cam_rivet_2": {
+      "path": "DriveJournal/Root016/Parts/cam_rivet_2.step",
+      "sha256": "7ada6978e91783c767582c2156ade608dd40ab7e14c0bd70bd8e46f5aace7b78"
+    },
+    "follower_cam_ring": {
+      "path": "DriveJournal/Root016/Parts/follower_cam_ring.step",
+      "sha256": "9c0c4652d063451a8eed32c3b74b518d5eb9782e56511556bc8cf6737af250ae"
+    },
+    "rear_drive_bush": {
+      "path": "DriveJournal/Root016/Parts/rear_drive_bush.step",
+      "sha256": "2d134f91bd222c4d543449b77db091e551fef41badcda1eb8f025b85b2c7b6a9"
+    },
+    "ejector_cam_and_sector": {
+      "path": "DriveJournal/Root016/Parts/ejector_cam_and_sector.step",
+      "sha256": "29c3a3a54d32d6b7a4aa477aede4f646c17d0045cdc5323b991c26754cf06ba0"
+    },
+    "compound_51_12": {
+      "path": "DriveJournal/Root016/Parts/compound_51_12.step",
+      "sha256": "50323d8fa12af64a703d8421acbcb259f8bd00ce94d2ddb8272ff186fb35f1e0"
+    },
+    "motor_pinion_13": {
+      "path": "DriveJournal/Root016/Parts/motor_pinion_13.step",
+      "sha256": "6ae5cb957cc6ce0d0c8f79f29d09ea7e377d7c34eb3cc1393fe799ba33f603be"
+    },
+    "compound_journal": {
+      "path": "DriveJournal/Root016/Parts/compound_journal.step",
+      "sha256": "b6b13288501d80bd2a6ec76f03ef04b481bef63b84345081e024eb36e533af70"
+    },
+    "motor_0308_03B_envelope": {
+      "path": "DriveJournal/Root016/Parts/motor_0308_03B_envelope.step",
+      "sha256": "dc96e0a13c1d568bb07e6c13a931ac655f3b587ccf0010ba8a242d8cc648a9d7"
+    },
+    "motor_output_shaft": {
+      "path": "DriveJournal/Root016/Parts/motor_output_shaft.step",
+      "sha256": "27aa6aa3ad785513f656c8751e4dd5e4cb1cef2ccb21ed98e6e828d2cd70b2b2"
+    },
+    "pinion_support_bush": {
+      "path": "DriveJournal/Root016/Parts/pinion_support_bush.step",
+      "sha256": "810a0faf01e6128e348be201f02745ef413bd665ec406f985c72141be9d7843d"
+    },
+    "detent_leaf_seated": {
+      "path": "DriveJournal/Root016/Parts/detent_leaf_seated.step",
+      "sha256": "c6c80751fe8593fa951b197b60bd5913bf10fba560f0aa6e9914cb80514368b4"
+    },
+    "detent_leaf_flex": {
+      "path": "DriveJournal/Root016/Parts/detent_leaf_flex.step",
+      "sha256": "d31520aa51a11c6bb6c2b77e1a07adf91da96f706553f869cbcaa26bd0c7b95a"
+    },
+    "local_thrust_pad": {
+      "path": "DriveJournal/Root016/Parts/local_thrust_pad.step",
+      "sha256": "3aeef5963effc6dcdbaef04d5ff830815e3aec28a21b77874016bf3701158d11"
+    },
+    "motor_carrier": {
+      "path": "DriveJournal/Root016/Parts/motor_carrier.step",
+      "sha256": "39e7cf824ec5d6fb1cfd92c0b7bdee3a5085ed6d56c707ae9dcfb04e7c694929"
+    },
+    "release_plunger": {
+      "path": "DriveJournal/Root016/Parts/release_plunger.step",
+      "sha256": "960845b20c3a592f69847efc16e90060e63cc93d9d836865a415dfa01f93dd28"
+    },
+    "release_roller": {
+      "path": "DriveJournal/Root016/Parts/release_roller.step",
+      "sha256": "b28cebfcb45b80f83124c62ade6ebb85a011a9787868be67c3bfd657e7fe408a"
+    },
+    "release_axle": {
+      "path": "DriveJournal/Root016/Parts/release_axle.step",
+      "sha256": "0b38eb8d364aef592b9780b0f3d3b946659cf55cc2657ede5ca8c37bbb164798"
+    },
+    "return_spring_rest": {
+      "path": "DriveJournal/Root016/Parts/return_spring_rest.step",
+      "sha256": "0ba1dd8e332f43db8b82e8c712ef38c301572186a2ac3918112fd5baf40b36a3"
+    },
+    "return_spring_ejected": {
+      "path": "DriveJournal/Root016/Parts/return_spring_ejected.step",
+      "sha256": "e93a42aee98bb25f21cda02b4ff86b59a07917948d570beea514b1bb83ddc27a"
+    }
+  },
+  "solver_sha256": "b490c32a3c98fc0cc22c420b91f93f23a66341a216affc9e18213f91e0ba093d",
+  "foot_cover": {
+    "covered_parts": [
+      "back_body",
+      "cam_rivet_1",
+      "cam_rivet_2",
+      "detent_leaf_seated",
+      "ejector_cam_and_sector",
+      "follower_cam_ring",
+      "hub_plug_weld_1",
+      "hub_plug_weld_2",
+      "hub_plug_weld_3",
+      "hub_plug_weld_4",
+      "hub_plug_weld_5",
+      "hub_plug_weld_6",
+      "lift_rotor",
+      "local_thrust_pad",
+      "magnet_1_N",
+      "magnet_2_S",
+      "magnet_3_N",
+      "magnet_4_S",
+      "magnet_5_N",
+      "magnet_6_S",
+      "outer_follower_1",
+      "outer_follower_2",
+      "outer_follower_3",
+      "rear_drive_bush",
+      "receiver_plate",
+      "release_axle",
+      "release_plunger",
+      "release_roller",
+      "return_spring_rest",
+      "rim_laser_weld",
+      "shear_dowel_1",
+      "shear_dowel_2",
+      "shear_dowel_3"
+    ],
+    "uncovered_part_sha256": {
+      "compound_51_12": "50323d8fa12af64a703d8421acbcb259f8bd00ce94d2ddb8272ff186fb35f1e0",
+      "motor_pinion_13": "6ae5cb957cc6ce0d0c8f79f29d09ea7e377d7c34eb3cc1393fe799ba33f603be",
+      "compound_journal": "b6b13288501d80bd2a6ec76f03ef04b481bef63b84345081e024eb36e533af70",
+      "motor_0308_03B_envelope": "dc96e0a13c1d568bb07e6c13a931ac655f3b587ccf0010ba8a242d8cc648a9d7",
+      "motor_output_shaft": "27aa6aa3ad785513f656c8751e4dd5e4cb1cef2ccb21ed98e6e828d2cd70b2b2",
+      "pinion_support_bush": "810a0faf01e6128e348be201f02745ef413bd665ec406f985c72141be9d7843d",
+      "motor_carrier": "39e7cf824ec5d6fb1cfd92c0b7bdee3a5085ed6d56c707ae9dcfb04e7c694929",
+      "controller_substrate": "60fb5997f577419e624d57d8ad3632843a5947d502cdfefb732a5a7b99f44287",
+      "controller_bond_film": "56b323ab39e96bdfabd3d8de7721fe799937232f57c4da79d72b7c750222f75c",
+      "controller_insulator": "b489089ea5cd875e00a6c44d9661abd8ea90396381a7c571c2a3d09feb7e3ec0",
+      "controller_bond_outer": "d59725f42483f2bf5aac990c7d813ddf936d9ba17f9ff8918645679f339101a4",
+      "controller_mcu": "e10d4a05684ae73360caabc63e1692830401fbf13e42974abf68276f7e51b355",
+      "controller_bridge": "b5a567e256ecfba18247479d9e8b4244112d3260e6ec182556876e021423bc96",
+      "controller_buck": "5f3686b8df99999a0caf1fca9166ac1e73cfaa0a25e963163da0a4f4cd6538f3",
+      "controller_inductor": "d21bdce11d4fd9245474e830a393a5f8e6f059e5161e0bbe9eed346ee992db3b",
+      "controller_input_caps": "061e3f41e05e9fb30d1093305bca7a09fe047a98be2fb569fcfc8405b844f0f6",
+      "controller_output_caps": "8f864006afb50a9eceee01dd1871e7de217e85a8bffacddc0e489500700b2e70",
+      "controller_logic_passives": "174602f915179a9ce3d6cb1ec28b3abb16bb35c6f5e5e1e9ae4d1d17b63907f8",
+      "controller_current_shunts": "24ee956bd8fe9e13167184d14578461b1ac2b5e175d63a895dd46c30d66c5535",
+      "controller_sense_network": "d3acc5a4d84cf66c2daf02129e984bb0be6d4289b6850b7d509e535e232e7d21",
+      "controller_flex_clamp": "a5cbab8db75cc3e634f7f902587b7f6e247032dcbcd7c2879a77f79fafcaf580",
+      "controller_motor_flex": "2e2eb1d4e1f81ae3319fe46c53957131187d1aca57f0cf5a50d457547c939634"
+    },
+    "pair_scope_sha256": "ecc16e2501d3d806671a1f9f2c2f6dfe223bf38179ab3cc3ac7dec7a1f219923",
+    "pair_count": 48649,
+    "physical_pair_count": 115081,
+    "cover_top_pitch_mm": 53.691,
+    "motion_sha256": "dc1a692f58f979e2bff83c2b52b1d5b9d14424be2a97f2288f82d523ee5f085e"
+  },
+  "chassis_volume_partition": {
+    "method": "padded face enclosures and exact inside/outside classification",
+    "boxes": 37,
+    "pitch_mm": 8.0
+  },
+  "allowance": {
+    "yaw_error_deg": 0.5,
+    "pitch_error_deg": 0.5,
+    "part_error_mm": 0.1
+  },
+  "required_remaining_gap_mm": 0.1,
+  "cross_leg_chassis_scope": "all new stowed solids, fixed wiring and moving flex annulus against other legs and chassis; includes same-leg head against unshared stationary parts",
+  "cross_leg_chassis_stages": [
+    {
+      "stage": 0,
+      "motion_pairs": 42853,
+      "reused_pairs": 0,
+      "exact_boolean_calls": 0,
+      "full_turn_enclosures_evaluated": 1,
+      "witnesses": [],
+      "verified": true,
+      "maximum_yaw_displacement_mm": 0.32781667413499516,
+      "maximum_pitch_displacement_mm": 0.5048283239255159,
+      "clearance_lower_bound_mm": 0.1003346197757864
+    },
+    {
+      "stage": 1,
+      "motion_pairs": 42853,
+      "reused_pairs": 0,
+      "exact_boolean_calls": 289,
+      "full_turn_enclosures_evaluated": 1,
+      "witnesses": [],
+      "verified": true,
+      "maximum_yaw_displacement_mm": 0.5050702682170436,
+      "maximum_pitch_displacement_mm": 0.504828323925516,
+      "clearance_lower_bound_mm": 0.10055513137677341
+    },
+    {
+      "stage": 2,
+      "motion_pairs": 42853,
+      "reused_pairs": 31127,
+      "exact_boolean_calls": 9,
+      "full_turn_enclosures_evaluated": 1,
+      "witnesses": [],
+      "verified": true,
+      "maximum_yaw_displacement_mm": 0.5050702682170436,
+      "maximum_pitch_displacement_mm": 0.504828323925516,
+      "clearance_lower_bound_mm": 0.10055513137677341
+    },
+    {
+      "stage": 3,
+      "motion_pairs": 42853,
+      "reused_pairs": 31127,
+      "exact_boolean_calls": 9,
+      "full_turn_enclosures_evaluated": 1,
+      "witnesses": [],
+      "verified": true,
+      "maximum_yaw_displacement_mm": 0.5050702682170436,
+      "maximum_pitch_displacement_mm": 0.504828323925516,
+      "clearance_lower_bound_mm": 0.10055513228433899
+    },
+    {
+      "stage": 4,
+      "motion_pairs": 42853,
+      "reused_pairs": 41638,
+      "exact_boolean_calls": 0,
+      "full_turn_enclosures_evaluated": 1,
+      "witnesses": [],
+      "verified": true,
+      "maximum_yaw_displacement_mm": 0.5050702682170436,
+      "maximum_pitch_displacement_mm": 0.504828323925516,
+      "clearance_lower_bound_mm": 0.1007008164041423
+    },
+    {
+      "stage": 5,
+      "motion_pairs": 42853,
+      "reused_pairs": 31127,
+      "exact_boolean_calls": 76,
+      "full_turn_enclosures_evaluated": 1,
+      "witnesses": [],
+      "verified": true,
+      "maximum_yaw_displacement_mm": 0.5050702682170436,
+      "maximum_pitch_displacement_mm": 0.504828323925516,
+      "clearance_lower_bound_mm": 0.10055513137677341
+    },
+    {
+      "stage": 6,
+      "motion_pairs": 42853,
+      "reused_pairs": 41638,
+      "exact_boolean_calls": 0,
+      "full_turn_enclosures_evaluated": 1,
+      "witnesses": [],
+      "verified": true,
+      "maximum_yaw_displacement_mm": 0.5050702682170436,
+      "maximum_pitch_displacement_mm": 0.504828323925516,
+      "clearance_lower_bound_mm": 0.10055513137677341
+    },
+    {
+      "stage": 7,
+      "motion_pairs": 42853,
+      "reused_pairs": 41638,
+      "exact_boolean_calls": 79,
+      "full_turn_enclosures_evaluated": 1,
+      "witnesses": [],
+      "verified": true,
+      "maximum_yaw_displacement_mm": 0.5050702682170436,
+      "maximum_pitch_displacement_mm": 0.504828323925516,
+      "clearance_lower_bound_mm": 0.1007008164041423
+    },
+    {
+      "stage": 8,
+      "motion_pairs": 42853,
+      "reused_pairs": 42853,
+      "exact_boolean_calls": 0,
+      "full_turn_enclosures_evaluated": 1,
+      "witnesses": [],
+      "verified": true,
+      "maximum_yaw_displacement_mm": 0.5050702682170436,
+      "maximum_pitch_displacement_mm": 0.504828323925516,
+      "clearance_lower_bound_mm": 0.1007008164041423
+    },
+    {
+      "stage": 9,
+      "motion_pairs": 42853,
+      "reused_pairs": 31131,
+      "exact_boolean_calls": 0,
+      "full_turn_enclosures_evaluated": 1,
+      "witnesses": [],
+      "verified": true,
+      "maximum_yaw_displacement_mm": 0.5050702682170436,
+      "maximum_pitch_displacement_mm": 0.504828323925516,
+      "clearance_lower_bound_mm": 0.10055513228433899
+    },
+    {
+      "stage": 10,
+      "motion_pairs": 42853,
+      "reused_pairs": 41638,
+      "exact_boolean_calls": 79,
+      "full_turn_enclosures_evaluated": 1,
+      "witnesses": [],
+      "verified": true,
+      "maximum_yaw_displacement_mm": 0.5050702682170436,
+      "maximum_pitch_displacement_mm": 0.504828323925516,
+      "clearance_lower_bound_mm": 0.10199425306885956
+    },
+    {
+      "stage": 11,
+      "motion_pairs": 42853,
+      "reused_pairs": 41638,
+      "exact_boolean_calls": 0,
+      "full_turn_enclosures_evaluated": 1,
+      "witnesses": [],
+      "verified": true,
+      "maximum_yaw_displacement_mm": 0.5050702682170436,
+      "maximum_pitch_displacement_mm": 0.504828323925516,
+      "clearance_lower_bound_mm": 0.10055513228433899
+    },
+    {
+      "stage": 12,
+      "motion_pairs": 42853,
+      "reused_pairs": 42853,
+      "exact_boolean_calls": 0,
+      "full_turn_enclosures_evaluated": 1,
+      "witnesses": [],
+      "verified": true,
+      "maximum_yaw_displacement_mm": 0.5050702682170436,
+      "maximum_pitch_displacement_mm": 0.504828323925516,
+      "clearance_lower_bound_mm": 0.1007008164041423
+    },
+    {
+      "stage": 13,
+      "motion_pairs": 42853,
+      "reused_pairs": 41638,
+      "exact_boolean_calls": 0,
+      "full_turn_enclosures_evaluated": 1,
+      "witnesses": [],
+      "verified": true,
+      "maximum_yaw_displacement_mm": 0.5050702682170436,
+      "maximum_pitch_displacement_mm": 0.504828323925516,
+      "clearance_lower_bound_mm": 0.10179796184729017
+    },
+    {
+      "stage": 14,
+      "motion_pairs": 42853,
+      "reused_pairs": 42853,
+      "exact_boolean_calls": 0,
+      "full_turn_enclosures_evaluated": 1,
+      "witnesses": [],
+      "verified": true,
+      "maximum_yaw_displacement_mm": 0.5050702682170436,
+      "maximum_pitch_displacement_mm": 0.504828323925516,
+      "clearance_lower_bound_mm": 0.10179796184729017
+    },
+    {
+      "stage": 15,
+      "motion_pairs": 42853,
+      "reused_pairs": 42853,
+      "exact_boolean_calls": 0,
+      "full_turn_enclosures_evaluated": 1,
+      "witnesses": [],
+      "verified": true,
+      "maximum_yaw_displacement_mm": 0.5050702682170436,
+      "maximum_pitch_displacement_mm": 0.504828323925516,
+      "clearance_lower_bound_mm": 0.1007008164041423
+    },
+    {
+      "stage": 16,
+      "motion_pairs": 42853,
+      "reused_pairs": 42853,
+      "exact_boolean_calls": 0,
+      "full_turn_enclosures_evaluated": 1,
+      "witnesses": [],
+      "verified": true,
+      "maximum_yaw_displacement_mm": 0.5050702682170436,
+      "maximum_pitch_displacement_mm": 0.504828323925516,
+      "clearance_lower_bound_mm": 0.1007008164041423
+    }
+  ],
+  "same_leg_head_relative_pitch_deg": [
+    -120.49999999999997,
+    120.49999999999997
+  ],
+  "same_leg_head_scope": "stowed head against original same-leg bodies with a different moving frame and a shared Yaw",
+  "same_leg_head": {
+    "motion_pairs": 5796,
+    "reused_pairs": 0,
+    "exact_boolean_calls": 852,
+    "full_turn_enclosures_evaluated": 0,
+    "witnesses": [],
+    "verified": true,
+    "maximum_yaw_displacement_mm": 0.0,
+    "maximum_pitch_displacement_mm": 0.0,
+    "clearance_lower_bound_mm": 0.30124663625058495,
+    "clearance_after_part_offsets_mm": 0.10124663625058494
+  },
+  "verified": true
+}

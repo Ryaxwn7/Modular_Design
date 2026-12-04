@@ -1,0 +1,44 @@
+{
+  "worst_selected_hook": {
+    "port": "4",
+    "side": "opposing_60",
+    "clock_deg": 60,
+    "rim_radius_mm": 6.15,
+    "site_deg": "240",
+    "criterion": "axial_plus_shear_270",
+    "selected_hook_N": 42.17185351214401,
+    "hook0_N": 5.288221764179408,
+    "hook120_N": 0.0,
+    "hook240_N": 42.17185351214401,
+    "compression_sum_N": 47.38381089583996,
+    "closed_rim_points": 1,
+    "radial_N": -3.5477553179443087,
+    "tangential_N": -1.954790392525409,
+    "center_opening_mm": 0.03499156844443174,
+    "slope_x_rad": -0.003050280191700373,
+    "slope_y_rad": -0.004808803312091138,
+    "tilt_deg": 0.32627467617002676,
+    "Fx_N": "-2.683797172346125",
+    "Fy_N": "3.7440879550128385",
+    "Fz_N": "0.07626438048345113",
+    "Mx_Nmm": "-375.76016384606874",
+    "My_Nmm": "-269.34965578008297",
+    "Mz_Nmm": "0.06210871492923139"
+  },
+  "largest_tilt_deg": 0.3262746761700268,
+  "cases": 1944,
+  "hook_centroid_local_mm": [
+    5.794845044838035,
+    0.16313657670100895
+  ],
+  "measured_seat_gap_mm": 0.051497851562499995,
+  "loaded_lift_mm": 0.723807421875,
+  "inputs": {
+    "compression_rim.csv": "e23a81870bc935a8af556cc6c3d3b374184c7fbfbe52b87f2a03c802e983ee00",
+    "seat_centroid_bounds.csv": "d22b2e85cea9d0556ddcd2e131d56719a94b3a0ddf0d6361e81b6bd9ac905dfb",
+    "candidate_assumptions.json": "dfa1dcf45532cdf3ed7cc61404b4dbd90d58bd712eb2015ad7778502a323ce8a",
+    "contact_cells.csv": "b7f696d2b9f1843a04abcab9c7b0694fdd27fdae58100a6b56f16e61f669a126",
+    "full_head_check.json": "0a3099f25ccd7186814c4db8b42c968f58e99b6976620597d8c35abb7fffd134"
+  },
+  "scope": "Rigid axial contact diagnostic at sampled finite face sites and one measured hook centroid. Uses concurrent six-component load witnesses. Excludes elastic seat redistribution, tilt interference, independent fit errors and additional compression surfaces; cannot qualify hook capacity."
+}

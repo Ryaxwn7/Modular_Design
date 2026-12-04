@@ -1,0 +1,18 @@
+{
+  "output_axis_sign": -1,
+  "mount_phase_deg": 357.25,
+  "axial_offset_mm": -8.0,
+  "witness_base_xyz_mm": [
+    9.443260863470261,
+    -11.360030460969,
+    55.21888456871459
+  ],
+  "vendor_sha256": "d2487dae72a9f8096b51e3755115a55569e57d467281bbda5849aa0ca99d75ad",
+  "scope": "Leg 1 coaxial Pitch, neutral pose, either output sense, all azimuths and axial translations. Eight actual STEP points; mounts and wiring excluded.",
+  "grid_phase_step_deg": 0.25,
+  "grid_axial_step_mm": 0.25,
+  "best_grid_max_witness_distance_to_union_mm": 4.772456390515853,
+  "grid_to_continuous_error_bound_mm": 0.1372763046772291,
+  "offset_beyond_30mm_protrusion_lower_bound_mm": 7.610030460969,
+  "continuous_minimum_protrusion_lower_bound_mm": 4.635180085838623
+}

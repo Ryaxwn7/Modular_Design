@@ -1,0 +1,30 @@
+{
+  "records": [
+    {
+      "face_gap_mm": 0.13,
+      "positive_solids": [],
+      "total_intersection_mm3": 0
+    },
+    {
+      "face_gap_mm": 0.145,
+      "positive_solids": [],
+      "total_intersection_mm3": 0
+    }
+  ],
+  "roll_deg": 0.16,
+  "journal_xy_mm": [
+    0.025,
+    0.014
+  ],
+  "offset_xy_mm": [
+    -0.032,
+    -0.015
+  ],
+  "lift_mm": 0.83,
+  "rotor_turn_deg": 26.0,
+  "inputs": {
+    "nominal.step": "fa74b22625da2f067f21df0525cf36664e6259c6e393c82bfae204c4be024647",
+    "receiver_plate.step": "2dc520dbd430fece9f0842c10bd007ae7001b6c72f686b6518cb4f0e3659e436",
+    "probe_loaded_entry.py": "60ff4afcb4e4abf3aeeca0a896c5234f6aa09d5da1a53f409d1c644ca20c3490"
+  }
+}

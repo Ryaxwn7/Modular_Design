@@ -1,0 +1,4 @@
+assembly,configuration,resolved_top_level,status
+CC_A_Articulated,Neutral,14,resolved_pose_verified
+CC_B_Articulated,Neutral,14,resolved_pose_verified
+CC_B_FourLeg_Mated,Neutral,20,resolved_pose_verified

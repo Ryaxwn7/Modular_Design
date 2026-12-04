@@ -1,0 +1,12 @@
+{
+  "stem_radius_mm": 5.575,
+  "neck_radius_mm": 5.505,
+  "relief_start_z_mm": 52.44,
+  "relief_end_z_mm": 52.72,
+  "added_volume_mm3": 0.009798041459898599,
+  "limit": false,
+  "inputs": {
+    "nominal.step": "8c778f5e3f4131073dd134609a966617a50a54e29c741fc7d282029e20eabbba",
+    "ellipseroot26_lift_rotor.step": "4c17c99b0e9209c57d41ee28a3cd319c7b5e14f547d1c8d64cb092e61cdac91e"
+  }
+}

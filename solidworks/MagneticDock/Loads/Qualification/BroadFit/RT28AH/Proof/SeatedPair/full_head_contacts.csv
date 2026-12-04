@@ -1,0 +1,6 @@
+state,peer_clock_deg,first,other_side,second,intersection_mm3
+Approach,60,lift_rotor,0,follower_cam_ring,0.005975665716877801
+Captured,60,lift_rotor,0,follower_cam_ring,0.005975665716877801
+Released,60,lift_rotor,0,follower_cam_ring,0.005975665716877801
+Ejected,60,lift_rotor,0,follower_cam_ring,0.1614887075170777
+Withdrawn,60,lift_rotor,0,follower_cam_ring,0.005975665716877801

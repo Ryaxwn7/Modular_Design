@@ -1,6 +1,8 @@
 # 磁吸与短行程螺旋锁紧足端
 
-**当前为数字样机迭代版。** 已保存的 SolidWorks 版用三枚锁钩的外肩传递拉力。0.10 mm 局部网格下，现版钩根的峰值为 1,151 MPa，超过材料的 1,103 MPa 屈服下限。隔离候选把根部过渡沿切向和轴向加大，保留径向避让，正在用同一组合载荷复查。驱动侧也在增加前后定心支承并校核摩擦，量化后再合入总装。当前文件用于检查机构、编辑和复算。[已保存版的网格复核](Loads/rotor_root_refinement.csv) · [机构与工况数据](Geometry/README.md)
+**RT28N 已在 SolidWorks 冷开四腿总装和同型对接副，仍有锁钩及接收盖的局部强度超限。** 六极磁阵列引导两只相同足端对接，单侧凸轮抬升并旋转三只 MP35N 锁钩。该版在卸载反转时给钩肩让位，名义及两组偏装下共检查 87 个局部工位。17 段回折满足原间隙判据，中立和全俯仰外接球分别为 Ø200.242 和 Ø200.606 mm。[RT28N 四腿总装](Iterations/RT28N/RT28N_FourLeg.SLDASM) · [RT28N 对接副](Iterations/RT28N/RT28N_Docking_Pair.SLDASM) · [当前验证记录](Iterations/RT28N/README.md) · [接收唇与焊带取舍](Iterations/RT28I/README.md)
+
+以下 MD 文件为上一版基线。该版锁钩的局部复算峰值为 1,151 MPa，材料屈服下限为 1,103 MPa。[基线网格复核](Loads/rotor_root_refinement.csv) · [机构与工况数据](Geometry/README.md)
 
 | 在 SolidWorks 打开 | 查看内容 |
 | --- | --- |
@@ -30,6 +32,14 @@
 
 ## 验证记录和复现
 
+带 12 µm 承压面修形的接收盖已在本机 SolidWorks 2025 SP5 保存为独立评审件。零件树中的 `Lock_mouth_corner_reliefs` 控制 12 处锁口让位。把共用直径从 0.32 改为 0.30 mm 后，实体体积从 49.79476 增至 49.84469 mm³。恢复直径并重开后体积为 49.79477 mm³，材料为 Ti-10V-2Fe-3Al。三组装配偏差各取 11 个姿态，检查名义锁钩与两盖、对端托盘的实体交集，33 个姿态均低于 0.000001 mm³。外偏 0.064 mm 的 64 N 细网格接触计算中，接收盖峰值为 1,855 MPa，超过 1,103 MPa 材料下限。该件保留作机构与强度迭代对照。[原生评审件](Loads/Qualification/BroadFit/Mouth_R160_T160_Rib5875_Blend130_Land10_Clear_Sweep/Receiver12/MD_Receiver_Sweep_Study.SLDPRT) · [尺寸实改与重开记录](Loads/Qualification/BroadFit/Mouth_R160_T160_Rib5875_Blend130_Land10_Clear_Sweep/Receiver12/MD_Receiver_Sweep_Study.csv) · [细网格接触结果](Loads/Qualification/BroadFit/Mouth_R160_T160_Rib5875_Blend130_Land10_Clear_Sweep/Receiver12/Integrated_0.064/mating_contact.csv)
+
+另试过保持凸轮行程 0.70 mm，将三只钩头局部加长 0.160 mm，名义托盘每端增加 0.00503 g。两端接收盖之间可以完成中立插入，但扩展到完整对端驱动后，钩头进入从动凸轮环和铆钉的空间。用带前后轴颈的驱动实体检查，名义同轴插入时额外前伸约 0.047 mm 即出现交集。后续候选计入两端驱动的实际占用。[三钩实体尺寸](Loads/Qualification/BroadFit/Mouth_R160_T160/ExtendedHeads/nominal.json) · [对端各件的可用深度](Loads/Qualification/BroadFit/peer_drive_depth.csv)
+
+宽肩候选的双面接触计算把 64 N 分配到实际重合的承压区，覆盖盘和盖的弹性变形、单边止挡及端面形状误差。在径向偏置 −0.064 mm 的首组工况，原平面在 0.292 mm² 几何搭接中只有 0.077 mm² 的等效均压面积。将入口外角加工为 R0.16 mm 让位并对承压面作微米级形状修正后，理想端面的等效面积增至 0.268 mm²，接收盖峰值仍为 1,314 MPa，超过 828 MPa。该候选仍需改变接收盖的传力截面。[平面基准](Loads/Qualification/BroadFit/Mated_inner/mating_contact.csv) · [让位和面形修正](Loads/Qualification/BroadFit/Mouth_R160/Transfer/mating_contact.csv)
+
+把三个外唇所在环带的最薄厚度从 0.334 mm 增至 0.494 mm，再求解同一偏位下的承压面修形，理想端面的盖峰值降至 917 MPa。组合 ±0.20° 倾斜和 0.009 mm 凹形误差时，盘与盖的峰值分别可达 1,878 和 1,382 MPa。这项厚度比较使用单个锁钩的轴向载荷，尚需匹配主动端插入深度和对端容腔。其几何保存在独立的分析目录。[加厚盖的实体](Loads/Qualification/BroadFit/Mouth_R160_T160/receiver_plate.step) · [逐工况应力及高度修形](Loads/Qualification/BroadFit/Mouth_R160_T160/Designed/mating_contact.csv)
+
 - 查看原生装配中的 [四端安装与柔缆配置](robot_states.csv)、[重开及实体检查](robot_inspection.csv)、[实际干涉配对](robot_interferences.csv) 和 [双头状态](pair_states.csv)。零件和机器人子装配之间有相对引用，复制时保留本目录以及相邻的 FourLeg 和 R23 源零件目录。
 - 本机 SolidWorks 可通过只读验证器逐配置重建并复查。它使用本机安装的互操作库，结束时关闭本次打开的文件。[原生复验入口](Native/README.md)
 - 17 段检查使用原整机的实际 SolidWorks 中立位导出，394 个基线实体按体积与质心唯一匹配。辅助几何封装为 ZIP，内含该次导出的 STEP。[可复现的基线](Verification/FourLeg_baseline.zip) · [逐腿抽查](Geometry/robot_poses.csv) · [连续校核](Geometry/continuous_fold.json)
@@ -43,7 +53,7 @@ Expand-Archive -Force solidworks/MagneticDock/Verification/FourLeg_baseline.zip 
 $baseline = Join-Path $baselineDir 'fourleg_neutral_verified.step'
 & $cadPy solidworks/MagneticDock/Geometry/check_robot.py --native $baseline
 & $cadPy solidworks/MagneticDock/Geometry/check_continuous.py --native $baseline
-& $cadPy solidworks/MagneticDock/Verification/fold_tolerances.py --native $baseline
+& $cadPy solidworks/MagneticDock/Verification/fold_tolerances.py --native $baseline --enclosures
 & $cadPy solidworks/MagneticDock/Electronics/check_bus.py --native $baseline
 & $cadPy solidworks/MagneticDock/Verification/envelope.py --native $baseline
 & $cadPy solidworks/MagneticDock/Verification/packing.py

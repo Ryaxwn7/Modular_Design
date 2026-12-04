@@ -1,0 +1,18 @@
+{
+  "broadfit26_back_body.step": "fc41b65e3afb3e8b450de88e8eb530adbb4cc15a307e7ba21befd207f42a341b",
+  "lower_tube.step": "e3cac1d3cd39dc821deabce203549b9797164701a536e0d8d7ddeeef6a9f299a",
+  "port_strength.csv": "1bd1f7492874cae16188a535af7883d9bfaebbedb3e58e687735aaa64cfcbc80",
+  "cut_frames.csv": "377ed2625ccacd5102ab47956e3a622dc86c4d7bbf468df8df8c6a43c2aa0a67",
+  "mass_and_inputs.json": "0d0b316e566e9aae3b6c9e25c2b06baafa010c23eae59714ab60d89ef2f59c0c",
+  "candidate_assumptions.json": "dfa1dcf45532cdf3ed7cc61404b4dbd90d58bd712eb2015ad7778502a323ce8a",
+  "tube_material.json": "a0106c819a04c9ecd151247ab31b538fe098a17b239df3963514a70b6e64288c",
+  "broadfitworst26_hub_plug_weld_1.step": "d29cdd3c9acd64964cb6596c442d0b94e8c6adf4d49829532501f9077f8d4531",
+  "broadfitworst26_hub_plug_weld_2.step": "5e908dfc688c93908f2f0dbf6675dda347e0eeb93b1b3f6843b840c5c74c08b4",
+  "broadfitworst26_hub_plug_weld_3.step": "2c0fb60d6ab76e0cfb0bccf15101ddfcba2207daf82d45bc1de92526536ecc91",
+  "broadfitworst26_hub_plug_weld_4.step": "360ff2760770d2b5633fc845b6ead2df88008c350f140f6b1e0f6b066a094cab",
+  "broadfitworst26_hub_plug_weld_5.step": "e074443c3d675e2fa28946e57818898dc88429a7db7ecd9e046b8385315fa831",
+  "broadfitworst26_hub_plug_weld_6.step": "34be8d226929c2fd1825c97f69c3f19135821c33d488cb211ce415ff3edbefad",
+  "cad_inputs.json": "4f1e8a45972e68acbaea1f804de05d831f6a744c5dd44d147e34e58c173bfe7a",
+  "revised_rim_laser_weld.step": "9f8c11edc8a139b4b7c87067d82102338e7e45b7e9ecf35d7990a4a729560202",
+  "bonded_joint.py": "cbfaf34274ba0a199ea741a44862f122359414a38d349af74de2d5b026e64a6c"
+}

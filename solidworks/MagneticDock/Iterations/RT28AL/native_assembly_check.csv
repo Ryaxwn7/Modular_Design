@@ -1,0 +1,12 @@
+assembly,configuration,heads,interferences,with_candidate
+pair,Approach,2,0,0
+pair,PilotGuided,2,0,0
+pair,Captured,2,0,0
+pair,Inserted,2,0,0
+pair,Locked,2,0,0
+pair,LoadedLocked,2,0,0
+pair,Released,2,0,0
+pair,Ejected,2,0,0
+pair,Withdrawn,2,0,0
+four_leg,Folded,4,152,0
+four_leg,Neutral,4,148,0

@@ -1,0 +1,9 @@
+{
+  "sources": {
+    "receiver_plate.step": "6494db3b21bfc17cbd478b56cf71279368963587e718f1c17f1d52546b0aac7c",
+    "bearing_hotspot_edges.py": "ee13eea01d699421986508a6490ca4571f2571c6e83abac13a8deac549c3d657",
+    "mating_contact.csv": "1f0f062a99aad5922af6ed7836a6c0cdbd425c36fc724259255af25b4fdb7a45"
+  },
+  "profiles": 5,
+  "scope": "Distances measured in the physical receiver's CAD coordinate system after undoing the mesh clock. Edge indices apply only to this exact STEP."
+}

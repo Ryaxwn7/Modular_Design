@@ -1,0 +1,5 @@
+stage,editable_dimension_mm,volume_mm3,material,density_kg_m3
+blank,,49.99062257408864,,
+as_designed,0.32,49.618898399161715,,
+edit_and_rebuild,0.3,49.667358058609643,,
+restore_save_and_reopen,0.32,49.61889839952903,TIMETAL Ti-10V-2Fe-3Al (AMS 4984),4650

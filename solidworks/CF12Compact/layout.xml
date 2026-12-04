@@ -1,0 +1,566 @@
+<?xml version='1.0' encoding='utf-8'?>
+<layout servo="../../swarm-bots/runs/mechanical_design_300g/vendor_inputs/cf12.step">
+  <part name="CC_Tattu650_max" color=".24 .33 .67">
+    <profile label="Base_profile" start="0" depth="14">
+      <polygon>-31 -16.5 31 -16.5 31 16.5 -31 16.5</polygon>
+    </profile>
+  </part>
+  <part name="CC_XT30_mated_reserve" color=".78 .56 .23">
+    <profile label="Base_profile" start="0" depth="8">
+      <polygon>-8 -5 8 -5 8 5 -8 5</polygon>
+    </profile>
+  </part>
+  <part name="CC_Balance_3P_reserve" color=".76 .24 .08">
+    <profile label="Base_profile" start="0" depth="5">
+      <polygon>-5 -4.5 5 -4.5 5 4.5 -5 4.5</polygon>
+    </profile>
+  </part>
+  <part name="CC_PCB" color=".08 .47 .34">
+    <profile label="Base_profile" start="0" depth="1.6">
+      <polygon>-24 -14.5 24 -14.5 24 14.5 -24 14.5</polygon>
+    </profile>
+  </part>
+  <part name="CC_ESP32_WROOM_envelope" color=".7 .73 .77">
+    <profile label="Base_profile" start="0" depth="3.2">
+      <polygon>-9 -12.75 9 -12.75 9 12.75 -9 12.75</polygon>
+    </profile>
+  </part>
+  <part name="CC_Regulator_and_sense_zone" color=".19 .2 .22">
+    <profile label="Base_profile" start="0" depth="5">
+      <polygon>-6 -6 6 -6 6 6 -6 6</polygon>
+    </profile>
+  </part>
+  <part name="CC_VBAT_switch_and_shunt" color=".78 .56 .23">
+    <profile label="Base_profile" start="0" depth="3">
+      <polygon>-5 -4 5 -4 5 4 -5 4</polygon>
+    </profile>
+  </part>
+  <part name="CC_Bus_branch_header" color=".19 .2 .22">
+    <profile label="Base_profile" start="0" depth="5">
+      <polygon>-3 -2.5 3 -2.5 3 2.5 -3 2.5</polygon>
+    </profile>
+  </part>
+  <part name="CC_Antenna_clearance" color=".58 .74 .81">
+    <profile label="Base_profile" start="0" depth="5">
+      <polygon>-9 -3 9 -3 9 3 -9 3</polygon>
+    </profile>
+  </part>
+  <part name="CC_Drawer" color=".34 .42 .49">
+    <profile label="Base_profile" start="0" depth="65">
+      <polygon>-19 -9.5 19 -9.5 19 9.5 -19 9.5</polygon>
+      <polygon>-17.5 -8 17.5 -8 17.5 8 -17.5 8</polygon>
+    </profile>
+  </part>
+  <part name="CC_End_cover" color=".34 .42 .49">
+    <profile label="Base_profile" start="0" depth="1.5">
+      <polygon>-19 -9.5 19 -9.5 19 9.5 -19 9.5</polygon>
+    </profile>
+  </part>
+  <part name="CC_PCB_rail" color=".34 .42 .49">
+    <profile label="Base_profile" start="0" depth="2">
+      <polygon>-24 -1 24 -1 24 1 -24 1</polygon>
+    </profile>
+  </part>
+  <part name="CC_AMP_3P_bend_reserve" color=".76 .24 .08">
+    <profile label="Base_profile" start="0" depth="6">
+      <polygon>-4 -6 4 -6 4 6 -4 6</polygon>
+    </profile>
+  </part>
+  <part name="CC_Radial_6800" color=".7 .73 .77">
+    <profile label="Base_profile" start="0" depth="5">
+      <circle>0 0 9.5</circle>
+      <circle>0 0 5</circle>
+    </profile>
+  </part>
+  <part name="CC_Bearing_seat" color=".34 .42 .49">
+    <profile label="Base_profile" start="0" depth="11">
+      <circle>0 0 11.5</circle>
+      <circle>0 0 9.5</circle>
+    </profile>
+  </part>
+  <part name="CC_Spindle_A" color=".7 .73 .77">
+    <profile label="Base_profile" start="0" depth="16.4">
+      <circle>0 0 5</circle>
+      <circle>0 0 2</circle>
+    </profile>
+  </part>
+  <part name="CC_Spindle_B" color=".7 .73 .77">
+    <profile label="Base_profile" start="0" depth="24">
+      <circle>0 0 5</circle>
+      <circle>0 0 3</circle>
+    </profile>
+  </part>
+  <part name="CC_Yaw_hub" color=".78 .56 .23">
+    <profile label="Base_profile" start="0" depth="3">
+      <circle>0 0 9.5</circle>
+      <circle>0 0 5</circle>
+    </profile>
+  </part>
+  <part name="CC_Through_ring_LPT009" color=".19 .2 .22">
+    <profile label="Base_profile" start="0" depth="26.6">
+      <circle>0 0 17.5</circle>
+      <circle>0 0 4.775</circle>
+    </profile>
+  </part>
+  <part name="CC_Shaft_collar_9p55" color=".7 .73 .77">
+    <profile label="Base_profile" start="0" depth="26.6">
+      <circle>0 0 4.775</circle>
+      <circle>0 0 2</circle>
+    </profile>
+  </part>
+  <part name="CC_Anti_rotation_tab" color=".34 .42 .49">
+    <profile label="Base_profile" start="0" depth="12">
+      <polygon>-4 -1 4 -1 4 1 -4 1</polygon>
+    </profile>
+  </part>
+  <part name="CC_LPC06A_capsule" color=".19 .2 .22">
+    <profile label="Base_profile" start="0" depth="19.2">
+      <circle>0 0 11</circle>
+    </profile>
+  </part>
+  <part name="CC_LPC06A_flange" color=".7 .73 .77">
+    <profile label="Base_profile" start="0" depth="2.4">
+      <circle>0 0 22.25</circle>
+      <circle>0 0 11</circle>
+      <circle>17.45 0 2.6</circle>
+      <circle>-8.725 15.112143296038 2.6</circle>
+      <circle>-8.725 -15.112143296038 2.6</circle>
+    </profile>
+  </part>
+  <part name="CC_LPC06A_rotor" color=".19 .2 .22">
+    <profile label="Base_profile" start="0" depth="9.2">
+      <circle>0 0 3.9</circle>
+    </profile>
+  </part>
+  <part name="CC_CF_mount" color=".34 .42 .49">
+    <profile label="Base_profile" start="0" depth="2">
+      <polygon>-6.5 -25.5 6.5 -25.5 10 -23.5 12.5 -19 12.5 10.5 -12.5 10.5 -12.5 -19 -10 -23.5</polygon>
+      <circle>0 0 8.6</circle>
+      <circle>-8 -22.5 0.85</circle>
+      <circle>-8 7.5 0.85</circle>
+      <circle>8 -22.5 0.85</circle>
+      <circle>8 7.5 0.85</circle>
+    </profile>
+  </part>
+  <part name="CC_Pitch_horn_adapter" color=".78 .56 .23">
+    <profile label="Base_profile" start="0" depth="3.7">
+      <circle>0 0 8</circle>
+      <circle>0 0 2.85</circle>
+      <circle>-4.2426406871193 -4.2426406871193 0.85</circle>
+      <circle>-4.2426406871193 4.2426406871193 0.85</circle>
+      <circle>4.2426406871193 -4.2426406871193 0.85</circle>
+      <circle>4.2426406871193 4.2426406871193 0.85</circle>
+    </profile>
+  </part>
+  <part name="CC_A_horn_adapter" color=".78 .56 .23">
+    <profile label="Base_profile" start="0" depth="1.8">
+      <circle>0 0 8</circle>
+      <circle>0 0 2.85</circle>
+      <circle>-4.2426406871193 -4.2426406871193 0.85</circle>
+      <circle>-4.2426406871193 4.2426406871193 0.85</circle>
+      <circle>4.2426406871193 -4.2426406871193 0.85</circle>
+      <circle>4.2426406871193 4.2426406871193 0.85</circle>
+    </profile>
+  </part>
+  <part name="CC_B_horn_adapter" color=".78 .56 .23">
+    <profile label="Base_profile" start="0" depth="1.2">
+      <circle>0 0 8</circle>
+      <circle>0 0 2.85</circle>
+      <circle>-4.2426406871193 -4.2426406871193 0.85</circle>
+      <circle>-4.2426406871193 4.2426406871193 0.85</circle>
+      <circle>4.2426406871193 -4.2426406871193 0.85</circle>
+      <circle>4.2426406871193 4.2426406871193 0.85</circle>
+    </profile>
+  </part>
+  <part name="CC_Pitch_stop_fixed" color=".78 .56 .23">
+    <profile label="Base_profile" start="0" depth="0.75">
+      <polygon>8.284543681072 3.5165801564035 8.0860139087995 3.9517564533636 7.8646443936281 4.3757706249042 7.621060415562 4.787425001225 7.3559500015447 5.1855568239848 7.0700619820584 5.5690415306273 6.7642038759793 5.9367959308188 6.4392396096602 6.2877812660256 6.0960870766862 6.6210061435903 5.7357155451929 6.9355293370176 5.3591429200742 7.2304624445618 4.9674328678085 7.5049723986045 4.5616918120288 7.7582838187365 4.1430658083198 7.9896812018961 3.7127373070708 8.1985109433777 3.2719218135285 8.3841831830033 2.8218644544825 8.5461734712401 2.3638364612819 8.68402425056 1.8991315791172 8.7973461478562 1.4290624127097 8.8858190742655 0.95495671872982 8.9491931292912 0.47815365541802 8.9872893066714 5.5109105961631e-16 9 -0.47815365541801 8.9872893066714 -0.95495671872982 8.9491931292912 -1.4290624127097 8.8858190742655 -1.8991315791172 8.7973461478562 -2.3638364612819 8.68402425056 -2.8218644544825 8.5461734712401 -3.2719218135285 8.3841831830033 -3.7127373070708 8.1985109433777 -4.1430658083198 7.9896812018961 -4.5616918120288 7.7582838187365 -4.9674328678085 7.5049723986045 -5.3591429200742 7.2304624445618 -5.7357155451929 6.9355293370176 -6.0960870766862 6.6210061435903 -6.4392396096602 6.2877812660256 -6.7642038759793 5.9367959308188 -7.0700619820584 5.5690415306273 -7.3559500015447 5.1855568239848 -7.621060415562 4.787425001225 -7.8646443936281 4.3757706249042 -8.0860139087995 3.9517564533636 -8.284543681072 3.5165801564035 -5.0627766939884 2.149021206691 -4.9414529442664 2.4149622770555 -4.8061715738838 2.6740820485526 -4.657314698399 2.9256486118597 -4.4953027787217 3.1689513924351 -4.3205934334801 3.4033031576056 -4.1336801464318 3.6280419577226 -3.9350908725701 3.8425329959045 -3.7253865468638 4.0461704210829 -3.5051594998401 4.2383790392885 -3.2750317844898 4.4186159383433 -3.0356534192163 4.5863720213694 -2.7877005517954 4.7411734447834 -2.5318735495288 4.8825829567143 -2.2688950209877 5.0102011320642 -1.9995077749341 5.1236675007243 -1.7244727221838 5.2226615657578 -1.4445667263389 5.3069037086756 -1.1605804094605 5.3761559792454 -0.87331591887812 5.4302227676067 -0.583584661446 5.4689513567891 -0.29220501164434 5.492232354077 3.3677786976552e-16 5.5 0.29220501164434 5.492232354077 0.583584661446 5.4689513567891 0.87331591887812 5.4302227676067 1.1605804094605 5.3761559792454 1.4445667263389 5.3069037086756 1.7244727221838 5.2226615657578 1.9995077749341 5.1236675007243 2.2688950209877 5.0102011320642 2.5318735495288 4.8825829567143 2.7877005517954 4.7411734447834 3.0356534192163 4.5863720213694 3.2750317844898 4.4186159383433 3.5051594998401 4.2383790392885 3.7253865468638 4.0461704210829 3.9350908725701 3.8425329959045 4.1336801464318 3.6280419577226 4.3205934334801 3.4033031576056 4.4953027787217 3.1689513924351 4.657314698399 2.9256486118597 4.8061715738838 2.6740820485526 4.9414529442664 2.4149622770555 5.0627766939884 2.149021206691</polygon>
+    </profile>
+  </part>
+  <part name="CC_Pitch_stop_dog" color=".78 .56 .23">
+    <profile label="Base_profile" start="0" depth="0.75">
+      <polygon>-0.60688132157389 -8.6788072372605 5.327213576291e-16 -8.7 0.60688132157389 -8.6788072372605 0.40458754771593 -5.785871491507 3.5514757175273e-16 -5.8 -0.40458754771593 -5.785871491507</polygon>
+    </profile>
+  </part>
+  <part name="CC_A_motor_flange" color=".34 .42 .49">
+    <profile label="Base_profile" start="0" depth="2">
+      <polygon>-21 -25.5 21 -25.5 21 10.5 -21 10.5</polygon>
+      <circle>0 0 8.6</circle>
+      <circle>-8 -22.5 0.85</circle>
+      <circle>-8 7.5 0.85</circle>
+      <circle>8 -22.5 0.85</circle>
+      <circle>8 7.5 0.85</circle>
+    </profile>
+  </part>
+  <part name="CC_A_bearing_bridge" color=".34 .42 .49">
+    <profile label="Base_profile" start="0" depth="1.4">
+      <polygon>-21 -14 21 -14 21 10 -21 10</polygon>
+      <circle>0 0 7.8</circle>
+    </profile>
+  </part>
+  <part name="CC_A_bridge_column" color=".34 .42 .49">
+    <profile label="Base_profile" start="0" depth="29.4">
+      <polygon>-1.5 -2 1.5 -2 1.5 2 -1.5 2</polygon>
+    </profile>
+  </part>
+  <part name="CC_B_motor_flange" color=".34 .42 .49">
+    <profile label="Base_profile" start="0" depth="2">
+      <polygon>-21 -25.5 21 -25.5 21 10.5 -21 10.5</polygon>
+      <circle>0 0 9.2</circle>
+      <polygon>-7.15 -21.5 -7.1789630476543 -21.280003811663 -7.2638784067832 -21.075 -7.3989592359914 -20.898959235991 -7.575 -20.763878406783 -7.7800038116629 -20.678963047654 -8 -20.65 -8.2199961883371 -20.678963047654 -8.425 -20.763878406783 -8.6010407640086 -20.898959235991 -8.7361215932168 -21.075 -8.8210369523457 -21.280003811663 -8.85 -21.5 -8.85 -23.5 -8.8210369523457 -23.719996188337 -8.7361215932168 -23.925 -8.6010407640086 -24.101040764009 -8.425 -24.236121593217 -8.2199961883371 -24.321036952346 -8 -24.35 -7.7800038116629 -24.321036952346 -7.575 -24.236121593217 -7.3989592359914 -24.101040764009 -7.2638784067832 -23.925 -7.1789630476543 -23.719996188337 -7.15 -23.5</polygon>
+      <polygon>-7.15 8.5 -7.1789630476543 8.7199961883371 -7.2638784067832 8.925 -7.3989592359914 9.1010407640086 -7.575 9.2361215932168 -7.7800038116629 9.3210369523457 -8 9.35 -8.2199961883371 9.3210369523457 -8.425 9.2361215932168 -8.6010407640086 9.1010407640086 -8.7361215932168 8.925 -8.8210369523457 8.7199961883371 -8.85 8.5 -8.85 6.5 -8.8210369523457 6.2800038116629 -8.7361215932168 6.075 -8.6010407640086 5.8989592359914 -8.425 5.7638784067832 -8.2199961883371 5.6789630476543 -8 5.65 -7.7800038116629 5.6789630476543 -7.575 5.7638784067832 -7.3989592359914 5.8989592359914 -7.2638784067832 6.075 -7.1789630476543 6.2800038116629 -7.15 6.5</polygon>
+      <polygon>8.85 -21.5 8.8210369523457 -21.280003811663 8.7361215932168 -21.075 8.6010407640086 -20.898959235991 8.425 -20.763878406783 8.2199961883371 -20.678963047654 8 -20.65 7.7800038116629 -20.678963047654 7.575 -20.763878406783 7.3989592359914 -20.898959235991 7.2638784067832 -21.075 7.1789630476543 -21.280003811663 7.15 -21.5 7.15 -23.5 7.1789630476543 -23.719996188337 7.2638784067832 -23.925 7.3989592359914 -24.101040764009 7.575 -24.236121593217 7.7800038116629 -24.321036952346 8 -24.35 8.2199961883371 -24.321036952346 8.425 -24.236121593217 8.6010407640086 -24.101040764009 8.7361215932168 -23.925 8.8210369523457 -23.719996188337 8.85 -23.5</polygon>
+      <polygon>8.85 8.5 8.8210369523457 8.7199961883371 8.7361215932168 8.925 8.6010407640086 9.1010407640086 8.425 9.2361215932168 8.2199961883371 9.3210369523457 8 9.35 7.7800038116629 9.3210369523457 7.575 9.2361215932168 7.3989592359914 9.1010407640086 7.2638784067832 8.925 7.1789630476543 8.7199961883371 7.15 8.5 7.15 6.5 7.1789630476543 6.2800038116629 7.2638784067832 6.075 7.3989592359914 5.8989592359914 7.575 5.7638784067832 7.7800038116629 5.6789630476543 8 5.65 8.2199961883371 5.6789630476543 8.425 5.7638784067832 8.6010407640086 5.8989592359914 8.7361215932168 6.075 8.8210369523457 6.2800038116629 8.85 6.5</polygon>
+    </profile>
+  </part>
+  <part name="CC_B_bearing_bridge" color=".34 .42 .49">
+    <profile label="Base_profile" start="0" depth="1.4">
+      <polygon>-21 -46 21 -46 21 10 -21 10</polygon>
+      <circle>0 0 7.8</circle>
+    </profile>
+  </part>
+  <part name="CC_B_bridge_column" color=".34 .42 .49">
+    <profile label="Base_profile" start="0" depth="8.4">
+      <polygon>-1.5 -2 1.5 -2 1.5 2 -1.5 2</polygon>
+    </profile>
+  </part>
+  <part name="CC_Yaw_pulley_20T" color=".78 .56 .23">
+    <profile label="Base_profile" start="0" depth="5.5">
+      <circle>0 0 6.11</circle>
+      <circle>0 0 2.475</circle>
+    </profile>
+  </part>
+  <part name="CC_Driven_pulley_20T" color=".78 .56 .23">
+    <profile label="Base_profile" start="0" depth="6">
+      <circle>0 0 6.11</circle>
+      <circle>0 0 5</circle>
+    </profile>
+  </part>
+  <part name="CC_Timing_belt" color=".19 .2 .22">
+    <profile label="Base_profile" start="0" depth="5">
+      <polygon>7.52 0 7.4556653575311 0.98155696549479 7.2637622136938 1.946319219171 6.9475740844849 2.8777794113855 6.512511036459 3.76 5.9660171189901 4.5778859461456 5.3174429945228 5.3174429945228 4.5778859461456 5.9660171189901 3.76 6.512511036459 2.8777794113855 6.9475740844849 1.946319219171 7.2637622136938 0.98155696549479 7.4556653575311 4.604671964794e-16 7.52 -0.98155696549479 7.4556653575311 -1.946319219171 7.2637622136938 -2.8777794113855 6.9475740844849 -3.76 6.512511036459 -4.5778859461456 5.9660171189901 -5.3174429945228 5.3174429945228 -5.9660171189901 4.5778859461456 -6.512511036459 3.76 -6.9475740844849 2.8777794113855 -7.2637622136938 1.946319219171 -7.4556653575311 0.98155696549479 -7.52 9.2093439295881e-16 -7.52 -32 -7.4556653575311 -32.981556965495 -7.2637622136938 -33.946319219171 -6.9475740844849 -34.877779411385 -6.512511036459 -35.76 -5.9660171189901 -36.577885946146 -5.3174429945228 -37.317442994523 -4.5778859461456 -37.96601711899 -3.76 -38.512511036459 -2.8777794113855 -38.947574084485 -1.946319219171 -39.263762213694 -0.98155696549479 -39.455665357531 -1.3814015894382e-15 -39.52 0.98155696549479 -39.455665357531 1.946319219171 -39.263762213694 2.8777794113855 -38.947574084485 3.76 -38.512511036459 4.5778859461456 -37.96601711899 5.3174429945228 -37.317442994523 5.9660171189901 -36.577885946146 6.512511036459 -35.76 6.9475740844849 -34.877779411385 7.2637622136938 -33.946319219171 7.4556653575311 -32.981556965495 7.52 -32</polygon>
+      <polygon>6.14 0 6.0874714488352 0.80143082023112 5.9307845734149 1.5891489369295 5.6726203296193 2.3496762747217 5.3173959792365 3.07 4.8711895093882 3.7377951741135 4.3416356364854 4.3416356364854 3.7377951741135 4.8711895093882 3.07 5.3173959792365 2.3496762747217 5.6726203296193 1.5891489369295 5.9307845734149 0.80143082023112 6.0874714488352 3.7596656733824e-16 6.14 -0.80143082023112 6.0874714488352 -1.5891489369295 5.9307845734149 -2.3496762747216 5.6726203296193 -3.07 5.3173959792365 -3.7377951741135 4.8711895093882 -4.3416356364854 4.3416356364854 -4.8711895093882 3.7377951741135 -5.3173959792365 3.07 -5.6726203296193 2.3496762747217 -5.9307845734149 1.5891489369295 -6.0874714488352 0.80143082023112 -6.14 7.5193313467647e-16 -6.14 -32 -6.0874714488352 -32.801430820231 -5.9307845734149 -33.589148936929 -5.6726203296193 -34.349676274722 -5.3173959792365 -35.07 -4.8711895093882 -35.737795174114 -4.3416356364854 -36.341635636485 -3.7377951741135 -36.871189509388 -3.07 -37.317395979236 -2.3496762747217 -37.672620329619 -1.5891489369295 -37.930784573415 -0.80143082023112 -38.087471448835 -1.1278997020147e-15 -38.14 0.80143082023111 -38.087471448835 1.5891489369295 -37.930784573415 2.3496762747216 -37.672620329619 3.07 -37.317395979236 3.7377951741135 -36.871189509388 4.3416356364854 -36.341635636485 4.8711895093882 -35.737795174114 5.3173959792365 -35.07 5.6726203296193 -34.349676274722 5.9307845734149 -33.589148936929 6.0874714488352 -32.801430820231 6.14 -32</polygon>
+    </profile>
+  </part>
+  <part name="CC_Belt_guard" color=".34 .42 .49">
+    <profile label="Base_profile" start="0" depth="0.5">
+      <polygon>-12.5 -40.5 12.5 -40.5 12.5 14.5 -12.5 14.5</polygon>
+      <circle>0 0 11.7</circle>
+      <circle>0 -32 3.3</circle>
+    </profile>
+  </part>
+  <part name="CC_Guard_post" color=".34 .42 .49">
+    <profile label="Base_profile" start="0" depth="8.8">
+      <polygon>-1 -1 1 -1 1 1 -1 1</polygon>
+    </profile>
+  </part>
+  <part name="CC_Fork_cheek" color=".34 .42 .49">
+    <profile label="Base_profile" start="0" depth="2">
+      <polygon>-6 -32 6 -32 6 7 -6 7</polygon>
+      <circle>0 0 2.5</circle>
+      <circle>0 -29 1.1</circle>
+    </profile>
+  </part>
+  <part name="CC_Driven_cheek" color=".34 .42 .49">
+    <profile label="Base_profile" start="0" depth="2">
+      <polygon>-6 -32 6 -32 6 7 -6 7</polygon>
+      <circle>0 0 2.5</circle>
+      <circle>0 -29 1.1</circle>
+      <circle>-4.2426406871193 -4.2426406871193 0.85</circle>
+      <circle>-4.2426406871193 4.2426406871193 0.85</circle>
+      <circle>4.2426406871193 -4.2426406871193 0.85</circle>
+      <circle>4.2426406871193 4.2426406871193 0.85</circle>
+    </profile>
+  </part>
+  <part name="CC_Fork_bridge" color=".34 .42 .49">
+    <profile label="Base_profile" start="0" depth="4">
+      <polygon>-6 -22 6 -22 6 18 -6 18</polygon>
+      <polygon>-4.075 -5.325 0.075 -5.325 0.075 -1.175 -4.075 -1.175</polygon>
+    </profile>
+  </part>
+  <part name="CC_Tube_socket" color=".34 .42 .49">
+    <profile label="Base_profile" start="0" depth="4.8">
+      <polygon>-5.5 -6.75 1.5 -6.75 1.5 0.25 -5.5 0.25</polygon>
+      <polygon>-4.075 -5.325 0.075 -5.325 0.075 -1.175 -4.075 -1.175</polygon>
+    </profile>
+  </part>
+  <part name="CC_Tube_extension" color=".19 .2 .22">
+    <profile label="Base_profile" start="0" depth="7.05">
+      <polygon>-4 -5.25 0 -5.25 0 -1.25 -4 -1.25</polygon>
+      <polygon>-3.5 -4.75 -0.5 -4.75 -0.5 -1.75 -3.5 -1.75</polygon>
+    </profile>
+  </part>
+  <part name="CC_Pitch_support_bearing" color=".7 .73 .77">
+    <profile label="Base_profile" start="0" depth="4">
+      <circle>0 0 5</circle>
+      <circle>0 0 2.5</circle>
+    </profile>
+  </part>
+  <part name="CC_Pitch_axle" color=".7 .73 .77">
+    <profile label="Base_profile" start="0" depth="7">
+      <circle>0 0 2.5</circle>
+    </profile>
+  </part>
+  <part name="CC_Shoulder_web" color=".34 .42 .49">
+    <profile label="Base_profile" start="0" depth="4">
+      <polygon>-6.5 -6 6.5 -6 6.5 12 -6.5 12</polygon>
+      <circle>0 0 5</circle>
+    </profile>
+  </part>
+  <part name="CC_Carrier_base" color=".34 .42 .49">
+    <profile label="Base_profile" start="0" depth="3">
+      <polygon>-10 -21 10 -21 10 16 -10 16</polygon>
+      <circle>0 0 5.1</circle>
+    </profile>
+  </part>
+  <part name="CC_Pitch_mount_riser" color=".34 .42 .49">
+    <profile label="Base_profile" start="0" depth="1.5">
+      <polygon>-8 -1 8 -1 8 1 -8 1</polygon>
+    </profile>
+  </part>
+  <part name="CC_Fixed_wire_exit" color=".76 .24 .08">
+    <profile label="Base_profile" start="0" depth="8">
+      <polygon>-2.5 -3 2.5 -3 2.5 3 -2.5 3</polygon>
+    </profile>
+  </part>
+  <part name="CC_Rotating_wire_exit" color=".76 .24 .08">
+    <profile label="Base_profile" start="0" depth="7">
+      <polygon>-2 -2.5 2 -2.5 2 2.5 -2 2.5</polygon>
+    </profile>
+  </part>
+  <part name="CC_Shoulder_anchor" color=".34 .42 .49">
+    <profile label="Base_profile" start="0" depth="18">
+      <polygon>-2 -6 2 -6 2 6 -2 6</polygon>
+    </profile>
+  </part>
+  <part name="CC_M1p6_screw_reserve" color=".7 .73 .77">
+    <profile label="Base_profile" start="0" depth="1.6">
+      <circle>0 0 1.4</circle>
+    </profile>
+  </part>
+  <assembly name="CC_Electronics" cfg="Neutral">
+    <use src="Parts/CC_PCB.SLDPRT" id="PCB" pose="1 0 0 0 1 0 0 0 1 0 0 0.0115 1 0 0 0" />
+    <use src="Parts/CC_ESP32_WROOM_envelope.SLDPRT" id="ESP32_WROOM_envelope" pose="1 0 0 0 1 0 0 0 1 -0.014 -0.001 0.0131 1 0 0 0" />
+    <use src="Parts/CC_Antenna_clearance.SLDPRT" id="Antenna_clearance" pose="1 0 0 0 1 0 0 0 1 -0.014 0.011 0.0163 1 0 0 0" />
+    <use src="Parts/CC_Regulator_and_sense_zone.SLDPRT" id="Regulator_and_sense_zone" pose="1 0 0 0 1 0 0 0 1 0.004 -0.0065 0.0131 1 0 0 0" />
+    <use src="Parts/CC_VBAT_switch_and_shunt.SLDPRT" id="VBAT_switch_and_shunt" pose="1 0 0 0 1 0 0 0 1 0.0175 -0.006 0.0131 1 0 0 0" />
+    <use src="Parts/CC_Bus_branch_header.SLDPRT" id="Branch_1" pose="1 0 0 0 1 0 0 0 1 0 0.01 0.0131 1 0 0 0" />
+    <use src="Parts/CC_Bus_branch_header.SLDPRT" id="Branch_2" pose="1 0 0 0 1 0 0 0 1 0.007 0.01 0.0131 1 0 0 0" />
+    <use src="Parts/CC_Bus_branch_header.SLDPRT" id="Branch_3" pose="1 0 0 0 1 0 0 0 1 0.014 0.01 0.0131 1 0 0 0" />
+    <use src="Parts/CC_Bus_branch_header.SLDPRT" id="Branch_4" pose="1 0 0 0 1 0 0 0 1 0.021 0.01 0.0131 1 0 0 0" />
+    <use src="Parts/CC_PCB_rail.SLDPRT" id="Rail_1" pose="1 0 0 0 1 0 0 0 1 0 -0.013 0.0095 1 0 0 0" />
+    <use src="Parts/CC_PCB_rail.SLDPRT" id="Rail_3" pose="1 0 0 0 1 0 0 0 1 0 0.013 0.0095 1 0 0 0" />
+  </assembly>
+  <assembly name="CC_Battery_cassette" cfg="Neutral">
+    <use src="Parts/CC_Tattu650_max.SLDPRT" id="Tattu650_max" pose="1 0 0 0 1 0 0 0 1 0 0 -0.007 1 0 0 0" />
+    <use src="Parts/CC_XT30_mated_reserve.SLDPRT" id="XT30_mated_reserve" pose="1 0 0 0 1 0 0 0 1 0.04 0.006 -0.004 1 0 0 0" />
+    <use src="Parts/CC_Balance_3P_reserve.SLDPRT" id="Balance_3P_reserve" pose="1 0 0 0 1 0 0 0 1 0.037 -0.007 -0.0025 1 0 0 0" />
+  </assembly>
+  <assembly name="CC_A_fixed" cfg="Neutral">
+    <use src="Parts/CC_CF12_6.SLDPRT" id="Yaw_CF12" pose="1 0 0 0 1 0 0 0 1 0 0 -0.0073 1 0 0 0" />
+    <use src="Parts/CC_A_motor_flange.SLDPRT" id="A_motor_flange" pose="1 0 0 0 1 0 0 0 1 0 0 -0.0038 1 0 0 0" />
+    <use src="Parts/CC_M1p6_screw_reserve.SLDPRT" id="Mount_screw_1" pose="1 0 0 0 1 0 0 0 1 -0.008 -0.0225 -0.0018 1 0 0 0" />
+    <use src="Parts/CC_M1p6_screw_reserve.SLDPRT" id="Mount_screw_2" pose="1 0 0 0 1 0 0 0 1 -0.008 0.0075 -0.0018 1 0 0 0" />
+    <use src="Parts/CC_M1p6_screw_reserve.SLDPRT" id="Mount_screw_3" pose="1 0 0 0 1 0 0 0 1 0.008 -0.0225 -0.0018 1 0 0 0" />
+    <use src="Parts/CC_M1p6_screw_reserve.SLDPRT" id="Mount_screw_4" pose="1 0 0 0 1 0 0 0 1 0.008 0.0075 -0.0018 1 0 0 0" />
+    <use src="Parts/CC_AMP_3P_bend_reserve.SLDPRT" id="Yaw_plug" pose="1 0 0 0 1 0 0 0 1 0 -0.031 -0.022 1 0 0 0" />
+    <use src="Parts/CC_Shoulder_anchor.SLDPRT" id="Shoulder_anchor" pose="1 0 0 0 1 0 0 0 1 0.018 -0.008 -0.0218 1 0 0 0" />
+    <use src="Parts/CC_Bearing_seat.SLDPRT" id="Bearing_seat" pose="1 0 0 0 1 0 0 0 1 0 0 0.029 1 0 0 0" />
+    <use src="Parts/CC_A_bearing_bridge.SLDPRT" id="A_bearing_bridge" pose="1 0 0 0 1 0 0 0 1 0 0 0.0276 1 0 0 0" />
+    <use src="Parts/CC_A_bridge_column.SLDPRT" id="Bridge_column_1" pose="1 0 0 0 1 0 0 0 1 -0.0195 -0.008 -0.0018 1 0 0 0" />
+    <use src="Parts/CC_A_bridge_column.SLDPRT" id="Bridge_column_3" pose="1 0 0 0 1 0 0 0 1 0.0195 -0.008 -0.0018 1 0 0 0" />
+    <use src="Parts/CC_Radial_6800.SLDPRT" id="Yaw_bearing_1" pose="1 0 0 0 1 0 0 0 1 0 0 0.029 1 0 0 0" />
+    <use src="Parts/CC_Radial_6800.SLDPRT" id="Yaw_bearing_2" pose="1 0 0 0 1 0 0 0 1 0 0 0.035 1 0 0 0" />
+    <use src="Parts/CC_Through_ring_LPT009.SLDPRT" id="Through_ring_LPT009" pose="1 0 0 0 1 0 0 0 1 0 0 0.001 1 0 0 0" />
+    <use src="Parts/CC_Anti_rotation_tab.SLDPRT" id="Anti_rotation_tab" pose="1 0 0 0 1 0 0 0 1 0 0.0185 0.008 1 0 0 0" />
+    <use src="Parts/CC_Fixed_wire_exit.SLDPRT" id="Fixed_wire_exit" pose="1 0 0 0 1 0 0 0 1 0 -0.0206 0.005 1 0 0 0" />
+  </assembly>
+  <assembly name="CC_A_carrier" cfg="Neutral">
+    <use src="Parts/CC_CF12_6.SLDPRT" id="Pitch_CF12" pose="1 0 0 0 0 -1 0 1 0 0 0.0078 0 1 0 0 0" />
+    <use src="Parts/CC_CF_mount.SLDPRT" id="Pitch_mount" pose="1 0 0 0 0 -1 0 1 0 0 0.0113 0 1 0 0 0" />
+    <use src="Parts/CC_AMP_3P_bend_reserve.SLDPRT" id="Pitch_plug" pose="1 0 0 0 1 0 0 0 1 0.0142 0 0.005 1 0 0 0" />
+    <use src="Parts/CC_Carrier_base.SLDPRT" id="Carrier_base" pose="1 0 0 0 1 0 0 0 1 0 0 -0.015 1 0 0 0" />
+    <use src="Parts/CC_Shoulder_web.SLDPRT" id="Shoulder_web" pose="1 0 0 0 0 -1 0 1 0 0 -0.021 0 1 0 0 0" />
+    <use src="Parts/CC_Pitch_support_bearing.SLDPRT" id="Pitch_support_bearing" pose="1 0 0 0 0 -1 0 1 0 0 -0.021 0 1 0 0 0" />
+    <use src="Parts/CC_Pitch_stop_fixed.SLDPRT" id="Pitch_stop_fixed" pose="1 0 0 0 0 -1 0 1 0 0 -0.02175 0 1 0 0 0" />
+    <use src="Parts/CC_Pitch_mount_riser.SLDPRT" id="Pitch_mount_riser" pose="1 0 0 0 1 0 0 0 1 0 0.0123 -0.012 1 0 0 0" />
+    <use src="Parts/CC_Yaw_hub.SLDPRT" id="Yaw_hub" pose="1 0 0 0 1 0 0 0 1 0 0 -0.018 1 0 0 0" />
+    <use src="Parts/CC_A_horn_adapter.SLDPRT" id="A_horn_adapter" pose="1 0 0 0 1 0 0 0 1 0 0 -0.0618 1 0 0 0" />
+    <use src="Parts/CC_Shaft_collar_9p55.SLDPRT" id="Shaft_collar_9p55" pose="1 0 0 0 1 0 0 0 1 0 0 -0.06 1 0 0 0" />
+    <use src="Parts/CC_Spindle_A.SLDPRT" id="Spindle_A" pose="1 0 0 0 1 0 0 0 1 0 0 -0.0334 1 0 0 0" />
+    <use src="Parts/CC_Rotating_wire_exit.SLDPRT" id="Rotating_wire_exit" pose="1 0 0 0 1 0 0 0 1 0.0145 0.005 -0.022 1 0 0 0" />
+  </assembly>
+  <assembly name="CC_B_fixed" cfg="Neutral">
+    <use src="Parts/CC_CF12_6.SLDPRT" id="Yaw_CF12" pose="1 0 0 0 1 0 0 0 1 0 -0.032 -0.0073 1 0 0 0" />
+    <use src="Parts/CC_B_motor_flange.SLDPRT" id="B_motor_flange" pose="1 0 0 0 1 0 0 0 1 0 -0.032 -0.0038 1 0 0 0" />
+    <use src="Parts/CC_M1p6_screw_reserve.SLDPRT" id="Mount_screw_1" pose="1 0 0 0 1 0 0 0 1 -0.008 -0.0545 -0.0018 1 0 0 0" />
+    <use src="Parts/CC_M1p6_screw_reserve.SLDPRT" id="Mount_screw_2" pose="1 0 0 0 1 0 0 0 1 -0.008 -0.0245 -0.0018 1 0 0 0" />
+    <use src="Parts/CC_M1p6_screw_reserve.SLDPRT" id="Mount_screw_3" pose="1 0 0 0 1 0 0 0 1 0.008 -0.0545 -0.0018 1 0 0 0" />
+    <use src="Parts/CC_M1p6_screw_reserve.SLDPRT" id="Mount_screw_4" pose="1 0 0 0 1 0 0 0 1 0.008 -0.0245 -0.0018 1 0 0 0" />
+    <use src="Parts/CC_AMP_3P_bend_reserve.SLDPRT" id="Yaw_plug" pose="1 0 0 0 1 0 0 0 1 0 -0.063 -0.022 1 0 0 0" />
+    <use src="Parts/CC_Shoulder_anchor.SLDPRT" id="Shoulder_anchor" pose="1 0 0 0 1 0 0 0 1 0.018 -0.04 -0.0218 1 0 0 0" />
+    <use src="Parts/CC_Bearing_seat.SLDPRT" id="Bearing_seat" pose="1 0 0 0 1 0 0 0 1 0 0 0.008 1 0 0 0" />
+    <use src="Parts/CC_B_bearing_bridge.SLDPRT" id="B_bearing_bridge" pose="1 0 0 0 1 0 0 0 1 0 0 0.0066 1 0 0 0" />
+    <use src="Parts/CC_B_bridge_column.SLDPRT" id="Bridge_column_1" pose="1 0 0 0 1 0 0 0 1 -0.0195 -0.04 -0.0018 1 0 0 0" />
+    <use src="Parts/CC_B_bridge_column.SLDPRT" id="Bridge_column_3" pose="1 0 0 0 1 0 0 0 1 0.0195 -0.04 -0.0018 1 0 0 0" />
+    <use src="Parts/CC_Radial_6800.SLDPRT" id="Yaw_bearing_1" pose="1 0 0 0 1 0 0 0 1 0 0 0.008 1 0 0 0" />
+    <use src="Parts/CC_Radial_6800.SLDPRT" id="Yaw_bearing_2" pose="1 0 0 0 1 0 0 0 1 0 0 0.014 1 0 0 0" />
+    <use src="Parts/CC_LPC06A_capsule.SLDPRT" id="LPC06A_capsule" pose="1 0 0 0 1 0 0 0 1 0 0 -0.03 1 0 0 0" />
+    <use src="Parts/CC_LPC06A_flange.SLDPRT" id="LPC06A_flange" pose="1 0 0 0 1 0 0 0 1 0 0 -0.0249 1 0 0 0" />
+    <use src="Parts/CC_LPC06A_rotor.SLDPRT" id="LPC06A_rotor" pose="1 0 0 0 1 0 0 0 1 0 0 -0.0108 1 0 0 0" />
+    <use src="Parts/CC_Fixed_wire_exit.SLDPRT" id="Fixed_wire_exit" pose="1 0 0 0 1 0 0 0 1 0 0 -0.038 1 0 0 0" />
+    <use src="Parts/CC_Belt_guard.SLDPRT" id="Belt_guard" pose="1 0 0 0 1 0 0 0 1 0 0 0.0061 1 0 0 0" />
+    <use src="Parts/CC_Guard_post.SLDPRT" id="Guard_post_1" pose="1 0 0 0 1 0 0 0 1 -0.0105 -0.016 -0.0027 1 0 0 0" />
+    <use src="Parts/CC_Guard_post.SLDPRT" id="Guard_post_3" pose="1 0 0 0 1 0 0 0 1 0.0105 -0.016 -0.0027 1 0 0 0" />
+    <use src="Parts/CC_Timing_belt.SLDPRT" id="Timing_belt" pose="1 0 0 0 1 0 0 0 1 0 0 0.0004 1 0 0 0" />
+    <use src="Parts/CC_Yaw_pulley_20T.SLDPRT" id="Yaw_pulley_20T" pose="1 0 0 0 1 0 0 0 1 0 -0.032 0.0004 1 0 0 0" />
+    <use src="Parts/CC_B_horn_adapter.SLDPRT" id="B_horn_adapter" pose="1 0 0 0 1 0 0 0 1 0 -0.032 -0.0008 1 0 0 0" />
+    <use src="Parts/CC_Driven_pulley_20T.SLDPRT" id="Driven_pulley_20T" pose="1 0 0 0 1 0 0 0 1 0 0 0 1 0 0 0" />
+  </assembly>
+  <assembly name="CC_B_carrier" cfg="Neutral">
+    <use src="Parts/CC_CF12_6.SLDPRT" id="Pitch_CF12" pose="1 0 0 0 0 -1 0 1 0 0 0.0078 0 1 0 0 0" />
+    <use src="Parts/CC_CF_mount.SLDPRT" id="Pitch_mount" pose="1 0 0 0 0 -1 0 1 0 0 0.0113 0 1 0 0 0" />
+    <use src="Parts/CC_AMP_3P_bend_reserve.SLDPRT" id="Pitch_plug" pose="1 0 0 0 1 0 0 0 1 0.0142 0 0.005 1 0 0 0" />
+    <use src="Parts/CC_Carrier_base.SLDPRT" id="Carrier_base" pose="1 0 0 0 1 0 0 0 1 0 0 -0.015 1 0 0 0" />
+    <use src="Parts/CC_Shoulder_web.SLDPRT" id="Shoulder_web" pose="1 0 0 0 0 -1 0 1 0 0 -0.021 0 1 0 0 0" />
+    <use src="Parts/CC_Pitch_support_bearing.SLDPRT" id="Pitch_support_bearing" pose="1 0 0 0 0 -1 0 1 0 0 -0.021 0 1 0 0 0" />
+    <use src="Parts/CC_Pitch_stop_fixed.SLDPRT" id="Pitch_stop_fixed" pose="1 0 0 0 0 -1 0 1 0 0 -0.02175 0 1 0 0 0" />
+    <use src="Parts/CC_Pitch_mount_riser.SLDPRT" id="Pitch_mount_riser" pose="1 0 0 0 1 0 0 0 1 0 0.0123 -0.012 1 0 0 0" />
+    <use src="Parts/CC_Yaw_hub.SLDPRT" id="Yaw_hub" pose="1 0 0 0 1 0 0 0 1 0 0 -0.018 1 0 0 0" />
+    <use src="Parts/CC_Spindle_B.SLDPRT" id="Spindle_B" pose="1 0 0 0 1 0 0 0 1 0 0 -0.041 1 0 0 0" />
+    <use src="Parts/CC_Rotating_wire_exit.SLDPRT" id="Rotating_wire_exit" pose="1 0 0 0 1 0 0 0 1 0.0145 0.005 -0.022 1 0 0 0" />
+  </assembly>
+  <assembly name="CC_Distal" cfg="Neutral">
+    <use src="Parts/CC_Fork_cheek.SLDPRT" id="Fork_side_1" pose="1 0 0 0 0 -1 0 1 0 0 -0.024 0 1 0 0 0" />
+    <use src="Parts/CC_Driven_cheek.SLDPRT" id="Fork_side_2" pose="1 0 0 0 0 -1 0 1 0 0 0.018 0 1 0 0 0" />
+    <use src="Parts/CC_Pitch_horn_adapter.SLDPRT" id="Pitch_horn_adapter" pose="1 0 0 0 0 -1 0 1 0 0 0.0143 0 1 0 0 0" />
+    <use src="Parts/CC_Pitch_stop_dog.SLDPRT" id="Pitch_stop_dog" pose="1 0 0 0 0 -1 0 1 0 0 -0.022 0 1 0 0 0" />
+    <use src="Parts/CC_Pitch_axle.SLDPRT" id="Pitch_axle" pose="1 0 0 0 0 -1 0 1 0 0 -0.024 0 1 0 0 0" />
+    <use src="Parts/CC_Fork_bridge.SLDPRT" id="Fork_bridge" pose="1 0 0 0 1 0 0 0 1 0 0 0.029 1 0 0 0" />
+    <use src="Parts/CC_Tube_socket.SLDPRT" id="Tube_socket" pose="1 0 0 0 1 0 0 0 1 0 0 0.033 1 0 0 0" />
+    <use src="Parts/CC_Tube_extension.SLDPRT" id="Tube_extension" pose="1 0 0 0 1 0 0 0 1 0 0 0.029 1 0 0 0" />
+    <use src="../MagneticDock/Parts/MD_lower_tube.SLDPRT" id="Carbon_square_tube" pose="1 0 0 0 1 0 0 0 1 0 0 0 1 0 0 0" />
+    <use src="../MagneticDock/Iterations/RT28AU/RT28AU_Common_Head.SLDASM" id="RT28AU_foot" pose="1 0 0 0 1 0 0 0 1 0 0 0 1 0 0 0" refcfg="Captured" />
+    <use src="../MagneticDock/Parts/MD_controller_substrate.SLDPRT" id="controller_substrate" pose="1 0 0 0 1 0 0 0 1 0 0 0 1 0 0 0" />
+    <use src="../MagneticDock/Parts/MD_controller_bond_film.SLDPRT" id="controller_bond_film" pose="1 0 0 0 1 0 0 0 1 0 0 0 1 0 0 0" />
+    <use src="../MagneticDock/Parts/MD_controller_insulator.SLDPRT" id="controller_insulator" pose="1 0 0 0 1 0 0 0 1 0 0 0 1 0 0 0" />
+    <use src="../MagneticDock/Parts/MD_controller_bond_outer.SLDPRT" id="controller_bond_outer" pose="1 0 0 0 1 0 0 0 1 0 0 0 1 0 0 0" />
+    <use src="../MagneticDock/Parts/MD_controller_mcu.SLDPRT" id="controller_mcu" pose="1 0 0 0 1 0 0 0 1 0 0 0 1 0 0 0" />
+    <use src="../MagneticDock/Parts/MD_controller_bridge.SLDPRT" id="controller_bridge" pose="1 0 0 0 1 0 0 0 1 0 0 0 1 0 0 0" />
+    <use src="../MagneticDock/Parts/MD_controller_buck.SLDPRT" id="controller_buck" pose="1 0 0 0 1 0 0 0 1 0 0 0 1 0 0 0" />
+    <use src="../MagneticDock/Parts/MD_controller_inductor.SLDPRT" id="controller_inductor" pose="1 0 0 0 1 0 0 0 1 0 0 0 1 0 0 0" />
+    <use src="../MagneticDock/Parts/MD_controller_input_caps.SLDPRT" id="controller_input_caps" pose="1 0 0 0 1 0 0 0 1 0 0 0 1 0 0 0" />
+    <use src="../MagneticDock/Parts/MD_controller_output_caps.SLDPRT" id="controller_output_caps" pose="1 0 0 0 1 0 0 0 1 0 0 0 1 0 0 0" />
+    <use src="../MagneticDock/Parts/MD_controller_logic_passives.SLDPRT" id="controller_logic_passives" pose="1 0 0 0 1 0 0 0 1 0 0 0 1 0 0 0" />
+    <use src="../MagneticDock/Parts/MD_controller_current_shunts.SLDPRT" id="controller_current_shunts" pose="1 0 0 0 1 0 0 0 1 0 0 0 1 0 0 0" />
+    <use src="../MagneticDock/Parts/MD_controller_sense_network.SLDPRT" id="controller_sense_network" pose="1 0 0 0 1 0 0 0 1 0 0 0 1 0 0 0" />
+    <use src="../MagneticDock/Parts/MD_controller_flex_clamp.SLDPRT" id="controller_flex_clamp" pose="1 0 0 0 1 0 0 0 1 0 0 0 1 0 0 0" />
+    <use src="../MagneticDock/Parts/MD_controller_motor_flex.SLDPRT" id="controller_motor_flex" pose="1 0 0 0 1 0 0 0 1 0 0 0 1 0 0 0" />
+  </assembly>
+  <assembly name="CC_A_Layout" cfg="Neutral Pitch_P100 Pitch_M100 Yaw90_P100 Yaw270_M100 Battery_out">
+    <use src="Parts/CC_Drawer.SLDPRT" id="Drawer" pose="0 1 0 0 0 1 1 0 0 -0.0325 0 0 1 0 0 0" />
+    <use src="CC_Electronics.SLDASM" id="Electronics" pose="1 0 0 0 1 0 0 0 1 0 0 0 1 0 0 0" />
+    <use src="CC_Battery_cassette.SLDASM" id="Battery_cassette" pose="1 0 0 0 1 0 0 0 1 0 0 0 1 0 0 0">
+      <at cfg="Battery_out">1 0 0 0 1 0 0 0 1 0.09 0 0 1 0 0 0</at>
+    </use>
+    <use src="Parts/CC_End_cover.SLDPRT" id="End_cover" pose="0 1 0 0 0 1 1 0 0 0.049 0 0 1 0 0 0">
+      <at cfg="Battery_out">0 1 0 0 0 1 1 0 0 0.05 0.045 0 1 0 0 0</at>
+    </use>
+    <use src="CC_A_fixed.SLDASM" id="Shoulder_1" pose="0.21132486540519 -0.78867513459481 0.57735026918963 0.78867513459481 -0.21132486540519 -0.57735026918963 0.57735026918963 0.57735026918963 0.57735026918963 0.036950417228136 0.036950417228136 0.036950417228136 1 0 0 0" />
+    <use src="Parts/CC_A_brace_1.SLDPRT" id="A_brace_1" pose="1 0 0 0 1 0 0 0 1 0 0 0 1 0 0 0" />
+    <use src="CC_A_fixed.SLDASM" id="Shoulder_2" pose="0.40824829046386 0.81649658092773 -0.40824829046386 0.70710678118655 1.0500571524382e-16 0.70710678118655 0.57735026918963 -0.57735026918963 -0.57735026918963 0.036950417228136 -0.036950417228136 -0.036950417228136 1 0 0 0" />
+    <use src="Parts/CC_A_brace_2.SLDPRT" id="A_brace_2" pose="1 0 0 0 1 0 0 0 1 0 0 0 1 0 0 0" />
+    <use src="CC_A_fixed.SLDASM" id="Shoulder_3" pose="-0.40824829046386 -0.81649658092773 -0.40824829046386 -0.70710678118655 5.1341252402376e-17 0.70710678118655 -0.57735026918963 0.57735026918963 -0.57735026918963 -0.036950417228136 0.036950417228136 -0.036950417228136 1 0 0 0" />
+    <use src="Parts/CC_A_brace_3.SLDPRT" id="A_brace_3" pose="1 0 0 0 1 0 0 0 1 0 0 0 1 0 0 0" />
+    <use src="CC_A_fixed.SLDASM" id="Shoulder_4" pose="-0.40824829046386 0.81649658092773 0.40824829046386 -0.70710678118655 -5.1341252402376e-17 -0.70710678118655 -0.57735026918963 -0.57735026918963 0.57735026918963 -0.036950417228136 -0.036950417228136 0.036950417228136 1 0 0 0" />
+    <use src="Parts/CC_A_brace_4.SLDPRT" id="A_brace_4" pose="1 0 0 0 1 0 0 0 1 0 0 0 1 0 0 0" />
+    <use src="CC_A_carrier.SLDASM" id="carrier" pose="0 -0.70710678118655 0.70710678118655 0.81649658092773 -0.40824829046386 -0.40824829046386 0.57735026918963 0.57735026918963 0.57735026918963 0.072168783648703 0.072168783648703 0.072168783648703 1 0 0 0">
+      <at cfg="Neutral">0 -0.70710678118655 0.70710678118655 0.81649658092773 -0.40824829046386 -0.40824829046386 0.57735026918963 0.57735026918963 0.57735026918963 0.072168783648703 0.072168783648703 0.072168783648703 1 0 0 0</at>
+      <at cfg="Pitch_P100">0 -0.70710678118655 0.70710678118655 0.81649658092773 -0.40824829046386 -0.40824829046386 0.57735026918963 0.57735026918963 0.57735026918963 0.072168783648703 0.072168783648703 0.072168783648703 1 0 0 0</at>
+      <at cfg="Pitch_M100">0 -0.70710678118655 0.70710678118655 0.81649658092773 -0.40824829046386 -0.40824829046386 0.57735026918963 0.57735026918963 0.57735026918963 0.072168783648703 0.072168783648703 0.072168783648703 1 0 0 0</at>
+      <at cfg="Yaw90_P100">0.81649658092773 -0.40824829046386 -0.40824829046386 4.9995996217395e-17 0.70710678118655 -0.70710678118655 0.57735026918963 0.57735026918963 0.57735026918963 0.072168783648703 0.072168783648703 0.072168783648703 1 0 0 0</at>
+      <at cfg="Yaw270_M100">-0.81649658092773 0.40824829046386 0.40824829046386 -1.4998798865218e-16 -0.70710678118655 0.70710678118655 0.57735026918963 0.57735026918963 0.57735026918963 0.072168783648703 0.072168783648703 0.072168783648703 1 0 0 0</at>
+      <at cfg="Battery_out">0 -0.70710678118655 0.70710678118655 0.81649658092773 -0.40824829046386 -0.40824829046386 0.57735026918963 0.57735026918963 0.57735026918963 0.072168783648703 0.072168783648703 0.072168783648703 1 0 0 0</at>
+    </use>
+    <use src="CC_Distal.SLDASM" id="Distal" pose="0 -0.70710678118655 0.70710678118655 0.81649658092773 -0.40824829046386 -0.40824829046386 0.57735026918963 0.57735026918963 0.57735026918963 0.072168783648703 0.072168783648703 0.072168783648703 1 0 0 0">
+      <at cfg="Neutral">0 -0.70710678118655 0.70710678118655 0.81649658092773 -0.40824829046386 -0.40824829046386 0.57735026918963 0.57735026918963 0.57735026918963 0.072168783648703 0.072168783648703 0.072168783648703 1 0 0 0</at>
+      <at cfg="Pitch_P100">-0.56857902130163 -0.44579121733266 -0.6913668252706 0.81649658092773 -0.40824829046386 -0.40824829046386 -0.10025582212029 -0.79662006244031 0.59610841819973 0.072168783648703 0.072168783648703 0.072168783648703 1 0 0 0</at>
+      <at cfg="Pitch_M100">0.56857902130163 0.6913668252706 0.44579121733266 0.81649658092773 -0.40824829046386 -0.40824829046386 -0.10025582212029 0.59610841819973 -0.79662006244031 0.072168783648703 0.072168783648703 0.072168783648703 1 0 0 0</at>
+      <at cfg="Yaw90_P100">-0.71036216465101 -0.49768744962694 -0.49768744962694 4.9995996217395e-17 0.70710678118655 -0.70710678118655 0.70383634108529 -0.50230190372308 -0.50230190372308 0.072168783648703 0.072168783648703 0.072168783648703 1 0 0 0</at>
+      <at cfg="Yaw270_M100">0.71036216465101 0.49768744962694 0.49768744962694 -1.4998798865218e-16 -0.70710678118655 0.70710678118655 0.70383634108529 -0.50230190372308 -0.50230190372308 0.072168783648703 0.072168783648703 0.072168783648703 1 0 0 0</at>
+      <at cfg="Battery_out">0 -0.70710678118655 0.70710678118655 0.81649658092773 -0.40824829046386 -0.40824829046386 0.57735026918963 0.57735026918963 0.57735026918963 0.072168783648703 0.072168783648703 0.072168783648703 1 0 0 0</at>
+    </use>
+  </assembly>
+  <part name="CC_A_brace_1" color=".34 .42 .49">
+    <section>25.127503422293 6.9293924120904 9.5 26.111015793683 3.2588742721919 9.5 32.872496577707 5.0706075879096 9.5 31.888984206317 8.7411257278081 9.5</section>
+    <section>25.127503422293 6.9293924120904 21.5 26.111015793683 3.2588742721919 21.5 32.872496577707 5.0706075879096 21.5 31.888984206317 8.7411257278081 21.5</section>
+    <section>22.267433714817 11.167433714817 31.36140461007 23.070468203357 8.1704682033565 33.55533563299 28.59119414552 6.6911941455202 29.513883748663 27.788159656981 9.6881596569805 27.319952725742</section>
+    <section>18.696747644985 14.096747644985 40.299048789436 19.499782133525 11.099782133525 42.492979812356 25.020508075689 9.6205080756888 38.451527928029 24.217473587149 12.617473587149 36.257596905108</section>
+  </part>
+  <part name="CC_A_brace_2" color=".34 .42 .49">
+    <section>25.01979900005 -9.8014069817531 -9.5 26.71921066295 -6.4025836559534 -9.5 32.98020099995 -9.5330788244532 -9.5 31.28078933705 -12.931902150253 -9.5</section>
+    <section>22.805250852625 -11.218586406866 -39.068706819916 24.356594356388 -8.1158993993405 -40.620050323678 29.306341824694 -8.1158993993405 -35.670302855373 27.754998320931 -11.218586406866 -34.11895935161</section>
+  </part>
+  <part name="CC_A_brace_3" color=".34 .42 .49">
+    <section>-25.01979900005 9.8014069817531 -9.5 -26.71921066295 6.4025836559534 -9.5 -32.98020099995 9.5330788244532 -9.5 -31.28078933705 12.931902150253 -9.5</section>
+    <section>-22.805250852625 11.218586406866 -39.068706819916 -24.356594356388 8.1158993993405 -40.620050323678 -29.306341824694 8.1158993993405 -35.670302855373 -27.754998320931 11.218586406866 -34.11895935161</section>
+  </part>
+  <part name="CC_A_brace_4" color=".34 .42 .49">
+    <section>-25.01979900005 -9.8014069817531 9.5 -26.71921066295 -6.4025836559534 9.5 -32.98020099995 -9.5330788244532 9.5 -31.28078933705 -12.931902150253 9.5</section>
+    <section>-25.01979900005 -9.8014069817531 21.5 -26.71921066295 -6.4025836559534 21.5 -32.98020099995 -9.5330788244532 21.5 -31.28078933705 -12.931902150253 21.5</section>
+    <section>-22.805250852625 -11.218586406866 39.068706819916 -24.356594356388 -8.1158993993405 40.620050323678 -29.306341824694 -8.1158993993405 35.670302855373 -27.754998320931 -11.218586406866 34.11895935161</section>
+  </part>
+  <assembly name="CC_B_Layout" cfg="Neutral Pitch_P100 Pitch_M100 Yaw90_P100 Yaw270_M100 Battery_out">
+    <use src="Parts/CC_Drawer.SLDPRT" id="Drawer" pose="0 1 0 0 0 1 1 0 0 -0.0325 0 0 1 0 0 0" />
+    <use src="CC_Electronics.SLDASM" id="Electronics" pose="1 0 0 0 1 0 0 0 1 0 0 0 1 0 0 0" />
+    <use src="CC_Battery_cassette.SLDASM" id="Battery_cassette" pose="1 0 0 0 1 0 0 0 1 0 0 0 1 0 0 0">
+      <at cfg="Battery_out">1 0 0 0 1 0 0 0 1 0.09 0 0 1 0 0 0</at>
+    </use>
+    <use src="Parts/CC_End_cover.SLDPRT" id="End_cover" pose="0 1 0 0 0 1 1 0 0 0.049 0 0 1 0 0 0">
+      <at cfg="Battery_out">0 1 0 0 0 1 1 0 0 0.05 0.045 0 1 0 0 0</at>
+    </use>
+    <use src="CC_B_fixed.SLDASM" id="Shoulder_1" pose="0.40824829046386 -0.81649658092773 0.40824829046386 0.70710678118655 -1.0500571524382e-16 -0.70710678118655 0.57735026918963 0.57735026918963 0.57735026918963 0.039259818304895 0.039259818304895 0.039259818304895 1 0 0 0" />
+    <use src="Parts/CC_B_brace_1.SLDPRT" id="B_brace_1" pose="1 0 0 0 1 0 0 0 1 0 0 0 1 0 0 0" />
+    <use src="CC_B_fixed.SLDASM" id="Shoulder_2" pose="0.70710678118655 2.1602801770634e-16 0.70710678118655 -0.40824829046386 -0.81649658092773 0.40824829046386 0.57735026918963 -0.57735026918963 -0.57735026918963 0.039259818304895 -0.039259818304895 -0.039259818304895 1 0 0 0" />
+    <use src="Parts/CC_B_brace_2.SLDPRT" id="B_brace_2" pose="1 0 0 0 1 0 0 0 1 0 0 0 1 0 0 0" />
+    <use src="CC_B_fixed.SLDASM" id="Shoulder_3" pose="-0.57735026918963 0.21132486540519 0.78867513459481 0.57735026918963 0.78867513459481 0.21132486540519 -0.57735026918963 0.57735026918963 -0.57735026918963 -0.039259818304895 0.039259818304895 -0.039259818304895 1 0 0 0" />
+    <use src="Parts/CC_B_brace_3.SLDPRT" id="B_brace_3" pose="1 0 0 0 1 0 0 0 1 0 0 0 1 0 0 0" />
+    <use src="CC_B_fixed.SLDASM" id="Shoulder_4" pose="0.70710678118655 -0.70710678118655 -5.1341252402376e-17 0.40824829046386 0.40824829046386 0.81649658092773 -0.57735026918963 -0.57735026918963 0.57735026918963 -0.039259818304895 -0.039259818304895 0.039259818304895 1 0 0 0" />
+    <use src="Parts/CC_B_brace_4.SLDPRT" id="B_brace_4" pose="1 0 0 0 1 0 0 0 1 0 0 0 1 0 0 0" />
+    <use src="CC_B_carrier.SLDASM" id="carrier" pose="0 -0.70710678118655 0.70710678118655 0.81649658092773 -0.40824829046386 -0.40824829046386 0.57735026918963 0.57735026918963 0.57735026918963 0.062931179341669 0.062931179341669 0.062931179341669 1 0 0 0">
+      <at cfg="Neutral">0 -0.70710678118655 0.70710678118655 0.81649658092773 -0.40824829046386 -0.40824829046386 0.57735026918963 0.57735026918963 0.57735026918963 0.062931179341669 0.062931179341669 0.062931179341669 1 0 0 0</at>
+      <at cfg="Pitch_P100">0 -0.70710678118655 0.70710678118655 0.81649658092773 -0.40824829046386 -0.40824829046386 0.57735026918963 0.57735026918963 0.57735026918963 0.062931179341669 0.062931179341669 0.062931179341669 1 0 0 0</at>
+      <at cfg="Pitch_M100">0 -0.70710678118655 0.70710678118655 0.81649658092773 -0.40824829046386 -0.40824829046386 0.57735026918963 0.57735026918963 0.57735026918963 0.062931179341669 0.062931179341669 0.062931179341669 1 0 0 0</at>
+      <at cfg="Yaw90_P100">0.81649658092773 -0.40824829046386 -0.40824829046386 4.9995996217395e-17 0.70710678118655 -0.70710678118655 0.57735026918963 0.57735026918963 0.57735026918963 0.062931179341669 0.062931179341669 0.062931179341669 1 0 0 0</at>
+      <at cfg="Yaw270_M100">-0.81649658092773 0.40824829046386 0.40824829046386 -1.4998798865218e-16 -0.70710678118655 0.70710678118655 0.57735026918963 0.57735026918963 0.57735026918963 0.062931179341669 0.062931179341669 0.062931179341669 1 0 0 0</at>
+      <at cfg="Battery_out">0 -0.70710678118655 0.70710678118655 0.81649658092773 -0.40824829046386 -0.40824829046386 0.57735026918963 0.57735026918963 0.57735026918963 0.062931179341669 0.062931179341669 0.062931179341669 1 0 0 0</at>
+    </use>
+    <use src="CC_Distal.SLDASM" id="Distal" pose="0 -0.70710678118655 0.70710678118655 0.81649658092773 -0.40824829046386 -0.40824829046386 0.57735026918963 0.57735026918963 0.57735026918963 0.062931179341669 0.062931179341669 0.062931179341669 1 0 0 0">
+      <at cfg="Neutral">0 -0.70710678118655 0.70710678118655 0.81649658092773 -0.40824829046386 -0.40824829046386 0.57735026918963 0.57735026918963 0.57735026918963 0.062931179341669 0.062931179341669 0.062931179341669 1 0 0 0</at>
+      <at cfg="Pitch_P100">-0.56857902130163 -0.44579121733266 -0.6913668252706 0.81649658092773 -0.40824829046386 -0.40824829046386 -0.10025582212029 -0.79662006244031 0.59610841819973 0.062931179341669 0.062931179341669 0.062931179341669 1 0 0 0</at>
+      <at cfg="Pitch_M100">0.56857902130163 0.6913668252706 0.44579121733266 0.81649658092773 -0.40824829046386 -0.40824829046386 -0.10025582212029 0.59610841819973 -0.79662006244031 0.062931179341669 0.062931179341669 0.062931179341669 1 0 0 0</at>
+      <at cfg="Yaw90_P100">-0.71036216465101 -0.49768744962694 -0.49768744962694 4.9995996217395e-17 0.70710678118655 -0.70710678118655 0.70383634108529 -0.50230190372308 -0.50230190372308 0.062931179341669 0.062931179341669 0.062931179341669 1 0 0 0</at>
+      <at cfg="Yaw270_M100">0.71036216465101 0.49768744962694 0.49768744962694 -1.4998798865218e-16 -0.70710678118655 0.70710678118655 0.70383634108529 -0.50230190372308 -0.50230190372308 0.062931179341669 0.062931179341669 0.062931179341669 1 0 0 0</at>
+      <at cfg="Battery_out">0 -0.70710678118655 0.70710678118655 0.81649658092773 -0.40824829046386 -0.40824829046386 0.57735026918963 0.57735026918963 0.57735026918963 0.062931179341669 0.062931179341669 0.062931179341669 1 0 0 0</at>
+    </use>
+  </assembly>
+  <part name="CC_B_brace_1" color=".34 .42 .49">
+    <section>25.01979900005 6.13416407865 9.5 26.71921066295 2.7353407528503 9.5 32.98020099995 5.86583592135 9.5 31.28078933705 9.2646592471497 9.5</section>
+    <section>25.01979900005 6.13416407865 21.5 26.71921066295 2.7353407528503 21.5 32.98020099995 5.86583592135 21.5 31.28078933705 9.2646592471497 21.5</section>
+    <section>14.11834472269 10.539665493694 43.602363438458 15.669688226453 7.4369784861681 45.15370694222 20.619435694758 7.4369784861681 40.203959473915 19.068092190996 10.539665493694 38.652615970152</section>
+    <section>2.4872349314141 13.527987483624 64.005524894644 4.0385784351768 10.425300476099 65.556868398406 8.9883259034826 10.425300476099 60.607120930101 7.4369823997199 13.527987483624 59.055777426338</section>
+  </part>
+  <part name="CC_B_brace_2" color=".34 .42 .49">
+    <section>27.1 9.4862808005483 -9.5 30.9 9.4862808005483 -9.5 30.9 2.4862808005483 -9.5 27.1 2.4862808005483 -9.5</section>
+    <section>55.816802248842 8.8440188337954 -33.047963894635 58.503808017351 8.8440188337954 -30.360958126126 55.646069984104 3.1285427673013 -27.503220092879 52.959064215595 3.1285427673013 -30.190225861388</section>
+  </part>
+  <part name="CC_B_brace_3" color=".34 .42 .49">
+    <section>-28.41879866965 -5.0093983372301 -9.5 -31.987267715684 -3.7032480137631 -9.5 -29.58120133035 2.8702475973533 -9.5 -26.012732284316 1.5640972738862 -9.5</section>
+    <section>-61.083658480262 -4.2314555852901 -23.16854441471 -63.277589503183 -3.4284210967504 -20.17157890325 -59.236137618856 2.0923048454133 -18.692304845413 -57.042206595935 1.2892703568735 -21.689270356874</section>
+  </part>
+  <part name="CC_B_brace_4" color=".34 .42 .49">
+    <section>-27.9 -19 -7.5 -24.1 -19 -7.5 -24.1 -19 -0.5 -27.9 -19 -0.5</section>
+    <section>-27.851811471929 -50.620649826136 -14.040171256502 -25.16480570342 -53.307655594644 -14.040171256502 -22.307067670173 -50.449917561397 -8.3246951900079 -24.994073438682 -47.762911792888 -8.3246951900079</section>
+    <section>-33.047963894635 -55.816802248842 -8.8440188337954 -30.360958126126 -58.503808017351 -8.8440188337954 -27.503220092879 -55.646069984104 -3.1285427673013 -30.190225861388 -52.959064215595 -3.1285427673013</section>
+  </part>
+</layout>

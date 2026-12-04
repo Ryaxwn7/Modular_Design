@@ -1,0 +1,10 @@
+state,peer_clock_deg,first,other_side,second,intersection_mm3
+Approach,60,ejector_cam_and_sector,0,compound_51_12,4.06961874282911e-06
+PilotGuided,60,ejector_cam_and_sector,0,compound_51_12,2.2677163768064715e-05
+Captured,60,ejector_cam_and_sector,0,compound_51_12,4.06961874282911e-06
+Inserted,60,ejector_cam_and_sector,0,compound_51_12,3.4438330599558605e-05
+Locked,60,ejector_cam_and_sector,0,compound_51_12,5.416495672847128e-05
+LoadedLocked,60,ejector_cam_and_sector,0,compound_51_12,5.416495672847128e-05
+Released,60,ejector_cam_and_sector,0,compound_51_12,4.06961874282911e-06
+Ejected,60,ejector_cam_and_sector,0,compound_51_12,1.475100648659903e-05
+Withdrawn,60,ejector_cam_and_sector,0,compound_51_12,4.06961874282911e-06

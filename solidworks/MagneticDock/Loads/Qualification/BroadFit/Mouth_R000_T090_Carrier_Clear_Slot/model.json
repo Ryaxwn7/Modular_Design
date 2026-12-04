@@ -1,0 +1,20 @@
+{
+  "rotor": "Qualification/BroadFit/broadfitworst26_lift_rotor.step",
+  "cap": "Qualification/BroadFit/Mouth_R000_T090_Carrier_Clear_Slot/receiver_plate.step",
+  "back": "Qualification/BroadFit/broadfitworst26_back_body.step",
+  "hub_gap_mm": 0.0275,
+  "patch_radius_mm": 5.686,
+  "patch_width_mm": 0.095,
+  "patch_length_mm": 1.76,
+  "bearing_mesh_mm": 0.055,
+  "flat_tip_outer_radius_min_mm": 5.788,
+  "receiver_edge_max_mm": 5.605,
+  "mating_radial_offset_mm": 0.02,
+  "weld_radii_mm": [
+    6.37,
+    6.61
+  ],
+  "lateral_proof_N": 5.37,
+  "tension_proof_N": 64.0,
+  "lip_thickness_mm": 0.42400000000000004
+}

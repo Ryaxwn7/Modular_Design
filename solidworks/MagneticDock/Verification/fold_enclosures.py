@@ -20,16 +20,18 @@ from check_stroke import bounds
 from examples.mechanical_cad_screen import projected_gap
 
 
-def stowed_cover(sweep, physical_pairs):
+def stowed_cover(sweep, physical_pairs, candidate=None, top=53.565):
     # Limits are in each leg's local Pitch frame. The cover moves with Pitch.
     # A component may use it only after exact subtraction leaves no solid.
-    disk = cylinder((0., 0., 48.40), (0., 0., 1.), 6.855, 5.165)
+    disk = cylinder((0., 0., 48.40), (0., 0., 1.), 6.855, top-48.40)
     socket = block(np.array([-2., -3.25, 47.7725]), np.array([2.605, 2.605, 3.7775]))
     cover = combine(disk, socket)
     paths = {}
     for manifest in (HERE / "geometry.csv", HERE.parent / "Drive/drive.csv", HERE.parent / "Electronics/electronics.csv"):
         for row in csv.DictReader(manifest.open(encoding="utf-8-sig")):
             paths[row["part"]] = manifest.parent / "Parts" / (row["part"] + ".step")
+    if candidate:
+        paths.update({n:HERE.parent/item["path"] for n,item in candidate.items()})
     membership = {}
     unchanged = {}
     parts = []
@@ -64,11 +66,11 @@ def stowed_cover(sweep, physical_pairs):
     # Labels make this independent of manifest ordering and the number of
     # internal solids. The source STEP is still rechecked on every invocation.
     scope = sorted(tuple(sorted((label(a), label(b)))) for a, b in pairs)
-    signature = hashlib.sha256(json.dumps((unchanged, scope), sort_keys=True).encode()).hexdigest()
+    signature = hashlib.sha256(json.dumps((unchanged, scope,top), sort_keys=True).encode()).hexdigest()
     return HeadSweep(sweep.model, parts, sweep.margin), pairs, {
         "covered_parts": sorted(k for k, inside in membership.items() if inside),
         "uncovered_part_sha256": unchanged, "pair_scope_sha256": signature,
-        "pair_count": len(pairs), "physical_pair_count": len(physical_pairs),
+        "pair_count": len(pairs), "physical_pair_count": len(physical_pairs),"cover_top_pitch_mm":top,
     }
 
 

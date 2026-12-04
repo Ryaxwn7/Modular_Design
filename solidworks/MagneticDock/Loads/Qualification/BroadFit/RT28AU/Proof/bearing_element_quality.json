@@ -1,0 +1,8 @@
+{
+  "source_table_sha256": "88fce98ad1246b90d92dcaf75bf7bf081d0b9d55dfb67648bc0f669ff2bca8ab",
+  "mesh_sha256": "a7d71c8d13c660596d55d8f299c4fa6ac3ac4f485e7879257324aadea75a3ff7",
+  "cap_elements": 54530,
+  "minimum_mean_ratio": 0.0001907459748393973,
+  "median_mean_ratio": 0.6782453079643747,
+  "scope": "Mean-ratio shape measure equals one for an equilateral tet. All computed stress extrema are retained."
+}

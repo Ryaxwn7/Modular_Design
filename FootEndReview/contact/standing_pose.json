@@ -1,0 +1,91 @@
+{
+  "source": "CF12Compact B original native tessellation, mapped as fold.py plus source geometry",
+  "mesh_sha256_names_and_bytes": "9d3a1d6a32768670a8e8ce3c45e2f371065f897bd64dd53551b5077ad0d32c42",
+  "n_layout_leaves": 195,
+  "gravity_unit_body_xyz": [
+    -0.5773502691896258,
+    -0.5773502691896258,
+    -0.5773502691896258
+  ],
+  "joints_deg_yaw_pitch_L1_to_L4": [
+    [
+      0.0,
+      0.0
+    ],
+    [
+      -90.0,
+      70.52877936550931
+    ],
+    [
+      -150.0,
+      70.52877936550931
+    ],
+    [
+      -30.000000000000004,
+      70.52877936550931
+    ]
+  ],
+  "foot_plane_z_local_mm": 53.96,
+  "origin_height_mm": 90.29333333333335,
+  "ground_feet_body_xyz_mm": [
+    [
+      31.777358816196998,
+      -94.08499986714142,
+      -94.08499986714142
+    ],
+    [
+      -94.08499986714142,
+      31.777358816196998,
+      -94.08499986714142
+    ],
+    [
+      -94.08499986714142,
+      -94.08499986714142,
+      31.777358816196998
+    ]
+  ],
+  "tilt_work_limit_deg_from_B": 100,
+  "structure_ground_clearance": {
+    "old_head": {
+      "leg": 2,
+      "component": "CC_Distal-1/RT28AU_Common_Head-1/RT28AS_Hook_Adjustable-1",
+      "nominal_gap_mm": 0.28200241088899247
+    },
+    "structure": {
+      "leg": 2,
+      "component": "CC_Distal-1/MD_lower_tube-1",
+      "nominal_gap_mm": 2.460000000000349
+    }
+  },
+  "candidate_static_joint_effort_Nm_yaw_pitch": [
+    [
+      7.84948410664761e-20,
+      -1.941054432931156e-05
+    ],
+    [
+      -0.00024250783994881267,
+      1.9410544329292237e-05
+    ],
+    [
+      -0.00024250783994881264,
+      1.94105443292916e-05
+    ],
+    [
+      -0.00024250783994881258,
+      1.9410544329291546e-05
+    ]
+  ],
+  "candidate_mass_g": 569.8358119892581,
+  "candidate_pose_COM_mm": [
+    -3.417731301872709,
+    -2.0191742280281706,
+    -2.247053224335228
+  ],
+  "candidate_normal_reactions_N_L2_L3_L4": [
+    1.8247028456265082,
+    1.8867975756319597,
+    1.8766799443859912
+  ],
+  "perpendicular_distance_central_axis_to_support_triangle_edges_mm": 51.383092766222454,
+  "scope": "Static level floor, rigid planar feet, vertical reactions at all three foot centres. Torques, compliance, approach path and dynamic gait need separate checks; mesh is nominal. New spine qualified separately."
+}

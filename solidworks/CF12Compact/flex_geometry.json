@@ -1,0 +1,14 @@
+{
+  "width_mm": 2.5,
+  "thickness_mm": 0.15,
+  "inner_track_mm": 6,
+  "outer_track_mm": 15,
+  "reverse_bend_radius_mm": 4.5,
+  "theoretical_length_mm": 58.119464091411174,
+  "max_polyline_length_error_mm": 0.003173629754606111,
+  "axial_gap_to_articulated_material_mm": 2.9999999999998224,
+  "pitch_interval_deg": [
+    -109,
+    109
+  ]
+}

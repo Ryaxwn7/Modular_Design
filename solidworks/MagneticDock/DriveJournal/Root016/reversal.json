@@ -1,0 +1,29 @@
+{
+  "meshes": {
+    "external": {
+      "pinion_angle_each_side_deg": 7.0,
+      "cam_reversal_upper_deg": 0.49222447599729546,
+      "minimum_interior_witness_reserve_mm": 0.0004334861595515285,
+      "phase_intervals": 64,
+      "center_intervals": 16
+    },
+    "internal": {
+      "pinion_angle_each_side_deg": 6.0,
+      "cam_reversal_upper_deg": 1.6551724137931034,
+      "minimum_interior_witness_reserve_mm": 0.0005271254570398173,
+      "phase_intervals": 64,
+      "center_intervals": 16
+    }
+  },
+  "upstream_reducer_backlash_assumed_deg": 4.0,
+  "upstream_at_cam_deg": 0.14063556457065585,
+  "total_cam_reversal_upper_deg": 2.288032454361055,
+  "radial_center_error_mm": 0.04,
+  "contour_loss_each_mm": 0.006,
+  "cam_stroke_deg": [
+    -45,
+    56
+  ],
+  "internal_witness_window_half_deg": 3.5,
+  "gear_sha256": "a883fffacf038df9599755bc6c23e15cd1e6b374479b108a8437b2baeb5fbc39"
+}

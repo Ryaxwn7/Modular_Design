@@ -1,0 +1,19 @@
+{
+  "sources": {
+    "guide_engagement.json": "68be70aa19a6cd519d4456857f442c92ce0521e591c61db20892d582b90bcaae",
+    "rim_reactions.json": "65432112c135844f824d0a03d28f289bc7a3254a5a7ab3a7224635e6b6cad7ed",
+    "joint_faces.json": "aae95d61e96f1d8f54cfc618198b89cde8199f7972929ee293aacda53b6a147b",
+    "active_guide_bands.json": "26de2fbbd5191f00053b24527e7ebd373ca2526ae9c5e39aed74fd8a3ccdef71",
+    "dowel_fem.py": "f480eeb3d059d31557a3b0667e4934c468d6d49d921ebf85679eb66966ad840a",
+    "guide_bearing_load.py": "2f8ed4393c146b8b07c6d865daf9606b26aa3923c3c678bb45f4c6e66d43664c",
+    "vertex_stress.py": "e0a1ad6bebf5cdca8dad268ceb3b57d24ad360279db2472590183b1c50ffdfee",
+    "shear_dowel_1.step": "208d5aab758a4d2489bf77a616d0459636a8a77d9cfa5e9d6e10e1858515ecdb",
+    "shear_dowel_2.step": "43c8fe64781b76bc8b10f6693bab1fd8d6d2ff5a926e73e156890106e1755661",
+    "shear_dowel_3.step": "ffcfc8cf42e71b0af754d34b05ae6038e8635c54044916e8ffa42b6bc7af7323"
+  },
+  "E_MPa": 114000.0,
+  "nu": 0.34,
+  "Ti64_reference_yield_MPa": 828.0,
+  "cases": 72,
+  "scope": "Free dowel, unilateral inward bearing on measured shaft; concentric transfer model with prescribed pin sharing and bearing-band lengths."
+}

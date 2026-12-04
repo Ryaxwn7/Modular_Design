@@ -1,0 +1,280 @@
+{
+  "hot_elements": [
+    {
+      "body": "rotor",
+      "profile": "flat",
+      "vertex_MPa": 1036.0297585042372,
+      "element": 16443,
+      "volume_mm3": 7.738721712414151e-05,
+      "mean_ratio": 0.8038117125342059,
+      "min_edge_mm": 0.06979820735352432,
+      "max_edge_mm": 0.1326296364249151
+    },
+    {
+      "body": "rotor",
+      "profile": "tangent_plus",
+      "vertex_MPa": 1057.5109322420515,
+      "element": 14687,
+      "volume_mm3": 0.00014230001026217047,
+      "mean_ratio": 0.774034490886944,
+      "min_edge_mm": 0.07354913666410232,
+      "max_edge_mm": 0.16281004681994712
+    },
+    {
+      "body": "rotor",
+      "profile": "tangent_minus",
+      "vertex_MPa": 1061.2270572359537,
+      "element": 16654,
+      "volume_mm3": 4.88618255838048e-05,
+      "mean_ratio": 0.5724692336249754,
+      "min_edge_mm": 0.07835243171307785,
+      "max_edge_mm": 0.12906616823736863
+    },
+    {
+      "body": "rotor",
+      "profile": "radial_plus",
+      "vertex_MPa": 999.5376406621666,
+      "element": 16443,
+      "volume_mm3": 7.738721712414151e-05,
+      "mean_ratio": 0.8038117125342059,
+      "min_edge_mm": 0.06979820735352432,
+      "max_edge_mm": 0.1326296364249151
+    },
+    {
+      "body": "rotor",
+      "profile": "radial_minus",
+      "vertex_MPa": 1067.5098098675574,
+      "element": 16443,
+      "volume_mm3": 7.738721712414151e-05,
+      "mean_ratio": 0.8038117125342059,
+      "min_edge_mm": 0.06979820735352432,
+      "max_edge_mm": 0.1326296364249151
+    },
+    {
+      "body": "rotor",
+      "profile": "crown_plus",
+      "vertex_MPa": 1348.823388479271,
+      "element": 14323,
+      "volume_mm3": 6.168171725055511e-05,
+      "mean_ratio": 0.7174505101748555,
+      "min_edge_mm": 0.06473578255546703,
+      "max_edge_mm": 0.13369349303603478
+    },
+    {
+      "body": "rotor",
+      "profile": "crown_minus",
+      "vertex_MPa": 1401.042310575218,
+      "element": 16443,
+      "volume_mm3": 7.738721712414151e-05,
+      "mean_ratio": 0.8038117125342059,
+      "min_edge_mm": 0.06979820735352432,
+      "max_edge_mm": 0.1326296364249151
+    },
+    {
+      "body": "rotor",
+      "profile": "hollow_plus",
+      "vertex_MPa": 2811.130926684607,
+      "element": 21842,
+      "volume_mm3": 7.628390846084787e-09,
+      "mean_ratio": 0.048689549717929596,
+      "min_edge_mm": 0.007405276319728515,
+      "max_edge_mm": 0.025535358490161076
+    },
+    {
+      "body": "rotor",
+      "profile": "hollow_minus",
+      "vertex_MPa": 4290.80131905971,
+      "element": 21845,
+      "volume_mm3": 1.0240897773615213e-08,
+      "mean_ratio": 0.06156398552480734,
+      "min_edge_mm": 0.004188219106379891,
+      "max_edge_mm": 0.025535358485485136
+    },
+    {
+      "body": "cap",
+      "profile": "flat",
+      "vertex_MPa": 1125.0738576577496,
+      "element": 31647,
+      "volume_mm3": 5.848233308627619e-06,
+      "mean_ratio": 0.2604364980217416,
+      "min_edge_mm": 0.04994338365486282,
+      "max_edge_mm": 0.09998770159469215
+    },
+    {
+      "body": "cap",
+      "profile": "tangent_plus",
+      "vertex_MPa": 1152.1312718950708,
+      "element": 31647,
+      "volume_mm3": 5.848233308627619e-06,
+      "mean_ratio": 0.2604364980217416,
+      "min_edge_mm": 0.04994338365486282,
+      "max_edge_mm": 0.09998770159469215
+    },
+    {
+      "body": "cap",
+      "profile": "tangent_minus",
+      "vertex_MPa": 1096.517025729062,
+      "element": 21243,
+      "volume_mm3": 6.3989034000194965e-06,
+      "mean_ratio": 0.8019068983730001,
+      "min_edge_mm": 0.026660166789589823,
+      "max_edge_mm": 0.05613706912144845
+    },
+    {
+      "body": "cap",
+      "profile": "radial_plus",
+      "vertex_MPa": 1139.2614851856908,
+      "element": 31647,
+      "volume_mm3": 5.848233308627619e-06,
+      "mean_ratio": 0.2604364980217416,
+      "min_edge_mm": 0.04994338365486282,
+      "max_edge_mm": 0.09998770159469215
+    },
+    {
+      "body": "cap",
+      "profile": "radial_minus",
+      "vertex_MPa": 1110.6074437036516,
+      "element": 31647,
+      "volume_mm3": 5.848233308627619e-06,
+      "mean_ratio": 0.2604364980217416,
+      "min_edge_mm": 0.04994338365486282,
+      "max_edge_mm": 0.09998770159469215
+    },
+    {
+      "body": "cap",
+      "profile": "crown_plus",
+      "vertex_MPa": 1185.7730904627397,
+      "element": 31647,
+      "volume_mm3": 5.848233308627619e-06,
+      "mean_ratio": 0.2604364980217416,
+      "min_edge_mm": 0.04994338365486282,
+      "max_edge_mm": 0.09998770159469215
+    },
+    {
+      "body": "cap",
+      "profile": "crown_minus",
+      "vertex_MPa": 1118.2810472589697,
+      "element": 31647,
+      "volume_mm3": 5.848233308627619e-06,
+      "mean_ratio": 0.2604364980217416,
+      "min_edge_mm": 0.04994338365486282,
+      "max_edge_mm": 0.09998770159469215
+    },
+    {
+      "body": "cap",
+      "profile": "hollow_plus",
+      "vertex_MPa": 2076.1323164851915,
+      "element": 15397,
+      "volume_mm3": 2.555650332863545e-07,
+      "mean_ratio": 0.16669099257206244,
+      "min_edge_mm": 0.004154818205996998,
+      "max_edge_mm": 0.04472049554961126
+    },
+    {
+      "body": "cap",
+      "profile": "hollow_minus",
+      "vertex_MPa": 1463.7504187967222,
+      "element": 21243,
+      "volume_mm3": 6.3989034000194965e-06,
+      "mean_ratio": 0.8019068983730001,
+      "min_edge_mm": 0.026660166789589823,
+      "max_edge_mm": 0.05613706912144845
+    },
+    {
+      "body": "back_and_weld",
+      "profile": "flat",
+      "vertex_MPa": 723.9023181738454,
+      "element": 68675,
+      "volume_mm3": 7.0327970409086e-05,
+      "mean_ratio": 0.8785864146182948,
+      "min_edge_mm": 0.06689535058766012,
+      "max_edge_mm": 0.10573840835397907
+    },
+    {
+      "body": "back_and_weld",
+      "profile": "tangent_plus",
+      "vertex_MPa": 731.171648545111,
+      "element": 68675,
+      "volume_mm3": 7.0327970409086e-05,
+      "mean_ratio": 0.8785864146182948,
+      "min_edge_mm": 0.06689535058766012,
+      "max_edge_mm": 0.10573840835397907
+    },
+    {
+      "body": "back_and_weld",
+      "profile": "tangent_minus",
+      "vertex_MPa": 709.0582407288589,
+      "element": 68675,
+      "volume_mm3": 7.0327970409086e-05,
+      "mean_ratio": 0.8785864146182948,
+      "min_edge_mm": 0.06689535058766012,
+      "max_edge_mm": 0.10573840835397907
+    },
+    {
+      "body": "back_and_weld",
+      "profile": "radial_plus",
+      "vertex_MPa": 731.1141849898114,
+      "element": 68675,
+      "volume_mm3": 7.0327970409086e-05,
+      "mean_ratio": 0.8785864146182948,
+      "min_edge_mm": 0.06689535058766012,
+      "max_edge_mm": 0.10573840835397907
+    },
+    {
+      "body": "back_and_weld",
+      "profile": "radial_minus",
+      "vertex_MPa": 716.0571483392483,
+      "element": 68675,
+      "volume_mm3": 7.0327970409086e-05,
+      "mean_ratio": 0.8785864146182948,
+      "min_edge_mm": 0.06689535058766012,
+      "max_edge_mm": 0.10573840835397907
+    },
+    {
+      "body": "back_and_weld",
+      "profile": "crown_plus",
+      "vertex_MPa": 788.6420836872319,
+      "element": 68675,
+      "volume_mm3": 7.0327970409086e-05,
+      "mean_ratio": 0.8785864146182948,
+      "min_edge_mm": 0.06689535058766012,
+      "max_edge_mm": 0.10573840835397907
+    },
+    {
+      "body": "back_and_weld",
+      "profile": "crown_minus",
+      "vertex_MPa": 774.0036389200831,
+      "element": 68675,
+      "volume_mm3": 7.0327970409086e-05,
+      "mean_ratio": 0.8785864146182948,
+      "min_edge_mm": 0.06689535058766012,
+      "max_edge_mm": 0.10573840835397907
+    },
+    {
+      "body": "back_and_weld",
+      "profile": "hollow_plus",
+      "vertex_MPa": 739.5277541700342,
+      "element": 68739,
+      "volume_mm3": 0.00014273849078309646,
+      "mean_ratio": 0.9102075674865538,
+      "min_edge_mm": 0.0848637192876125,
+      "max_edge_mm": 0.13457663740701004
+    },
+    {
+      "body": "back_and_weld",
+      "profile": "hollow_minus",
+      "vertex_MPa": 682.3871134701519,
+      "element": 69141,
+      "volume_mm3": 0.0001143259202932133,
+      "mean_ratio": 0.9391237114849944,
+      "min_edge_mm": 0.08444036740116212,
+      "max_edge_mm": 0.11913502014097282
+    }
+  ],
+  "inputs": {
+    "inputs.json": "4937675f4748dde358d316795aee3032da300f61661bace9fba22bfce00e604b",
+    "parameters.json": "ae00f6cb4be6c9bb4eece61c83a200de9b8c2ce22012de8c462effffab95f9b6",
+    "mating_contact.csv": "b05857446605905689a57a8569f750f48cadfb2a3f8cc92139ba666f0e79b97d",
+    "contact_mesh_audit.py": "9ab047e6f106ef3c239764514755ea45cb1e46e73dee8d2c3c98eba7a6b66730"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "engaged_stops": 39,
+  "upper_thrust_N": 39.04322107663128,
+  "lower_thrust_N": 0.0,
+  "max_loaded_mesh_projection_mm": 0.0,
+  "applied_wrench": [
+    0.0,
+    0.0,
+    39.043221076631276,
+    129.65018204923385,
+    189.8188079326972,
+    0.0
+  ],
+  "requested_wrench": [
+    0.0,
+    0.0,
+    39.043221076631276,
+    129.65018204923382,
+    189.81880793269715,
+    0.0
+  ],
+  "profile": "tangent_minus",
+  "min_loaded_seat_displacement_mm": 0.011881542664180502,
+  "max_loaded_seat_displacement_mm": 0.022666295852304754,
+  "scope": "One-way recovery of solved rotor thrust reactions plus stationary front contact. Own guide plunger transverse reactions and housing compliance feedback are excluded.",
+  "receiver": {
+    "peak_MPa": 5234.584737042452,
+    "element": 56927,
+    "point_mm": [
+      -4.556432347672,
+      3.823300702416,
+      53.021
+    ]
+  },
+  "back_and_weld": {
+    "peak_MPa": 398.0644298073555,
+    "element": 82674,
+    "point_mm": [
+      2.8241708891780006,
+      -2.050404542699,
+      52.835
+    ]
+  }
+}

@@ -1,0 +1,471 @@
+{
+  "case": {
+    "port": "4",
+    "side": "entering",
+    "clock_deg": 60,
+    "rim_radius_mm": 6.15,
+    "site_deg": "120",
+    "criterion": "axial_plus_shear_315",
+    "selected_hook_N": 63.6617499971929,
+    "hook0_N": 0.0,
+    "hook120_N": 63.6617499971929,
+    "hook240_N": 0.0,
+    "compression_sum_N": 63.63636094570505,
+    "closed_rim_points": 0,
+    "moving_jaw_total_N": 63.63636094570505,
+    "radial_N": 4.527300512177294,
+    "tangential_N": -0.6012840187526773,
+    "center_opening_mm": 0.13238056002233542,
+    "slope_x_rad": 0.002592640024727812,
+    "slope_y_rad": 0.0031402129015871937,
+    "tilt_deg": 0.2333179260610942,
+    "Fx_N": "-3.276978966492271",
+    "Fy_N": "3.2378125924792394",
+    "Fz_N": "0.025389051487841898",
+    "Mx_Nmm": "324.96097458506625",
+    "My_Nmm": "328.89578910301236",
+    "Mz_Nmm": "-0.498203922435181",
+    "jaw240_N": 43.827594113973895,
+    "jaw0_N": 19.80876683173116,
+    "jaw120_N": 0.0
+  },
+  "requested_Fz_Mx_My": [
+    0.025389051487841898,
+    326.5034899855957,
+    330.45794057800526
+  ],
+  "recovered_Fz_Mx_My": [
+    0.02538905148795223,
+    326.5034899855948,
+    330.4579405780062
+  ],
+  "center_opening_mm": 0.09850099617809674,
+  "slopes_rad": [
+    0.016257548280954277,
+    0.012862050869716313
+  ],
+  "tilt_deg": 1.187581539462688,
+  "rotor_pose": {
+    "rotation": [
+      [
+        0.9999763462580354,
+        0.00012347960731522625,
+        0.006876894445718071
+      ],
+      [
+        -2.160204024436444e-05,
+        0.9998902875246427,
+        -0.014812577332792821
+      ],
+      [
+        -0.006877969015838024,
+        0.014812078404960119,
+        0.9998666390452002
+      ]
+    ],
+    "translation_mm": [
+      0.011256686463701322,
+      -0.024353947508083854,
+      0.0908465452046725
+    ],
+    "reference_lift_mm": 0.7,
+    "hub_vertices": 357,
+    "worst_hub_residual_mm": 0.003943407840623182,
+    "worst_rotor_vertex_residual_mm": 0.023398212089320854,
+    "rotor_surface_residual_bound_mm": 0.023413318998238574
+  },
+  "undeformed_rim_gap_min_mm": -0.036245152790418594,
+  "peaks": {
+    "rotor": {
+      "vertex_MPa": 930.3855471154753,
+      "element": 31952,
+      "position_mm": [
+        -3.028575902329879,
+        4.514313833645568,
+        53.277500666529264
+      ]
+    },
+    "receiver": {
+      "vertex_MPa": 665.6568908317604,
+      "element": 48611,
+      "position_mm": [
+        0.062218280495510224,
+        -5.80766673330761,
+        53.150699999892865
+      ]
+    },
+    "back_and_weld": {
+      "vertex_MPa": 386.89149002650703,
+      "element": 62892,
+      "position_mm": [
+        -3.449147970223,
+        2.827539262239,
+        50.91
+      ]
+    },
+    "active_receiver_from_front_contact": {
+      "vertex_MPa": 405.52335654639154,
+      "element": 25038,
+      "position_mm": [
+        2.795900212812,
+        -2.795900212812,
+        53.56
+      ]
+    }
+  },
+  "inputs": {
+    "Qualification\\BroadFit\\RT28AU\\model.json": "501f15e38b86f5f7fea16752ca633ee80788692bfc23452bccb59ce0c3c931c5",
+    "Qualification\\BroadFit\\RT28AS\\mesh_limit.step": "95788517e07e72b8258a56aca6d44e4748153c2e808abacdec68fd8cc3af67ba",
+    "Qualification\\BroadFit\\RT28AP\\receiver_plate.step": "6494db3b21bfc17cbd478b56cf71279368963587e718f1c17f1d52546b0aac7c",
+    "Qualification\\BroadFit\\RT28J\\Limit\\broadfitworst26_back_body.step": "3fffdcb4c00736bd870fcb90c409f85c2e699930d6e65f3f18aa9b4528a082aa",
+    "Qualification\\BroadFit\\RT28J\\Limit\\revised_rim_laser_weld.step": "359319be65e00eaa13b0d1fb9a48c74a67bcd5b152729d4a2f82711ca74aef00",
+    "Qualification\\BroadFit\\RT28J\\Limit\\broadfitworst26_hub_plug_weld_1.step": "d29cdd3c9acd64964cb6596c442d0b94e8c6adf4d49829532501f9077f8d4531",
+    "Qualification\\BroadFit\\RT28J\\Limit\\broadfitworst26_hub_plug_weld_2.step": "5e908dfc688c93908f2f0dbf6675dda347e0eeb93b1b3f6843b840c5c74c08b4",
+    "Qualification\\BroadFit\\RT28J\\Limit\\broadfitworst26_hub_plug_weld_3.step": "2c0fb60d6ab76e0cfb0bccf15101ddfcba2207daf82d45bc1de92526536ecc91",
+    "Qualification\\BroadFit\\RT28J\\Limit\\broadfitworst26_hub_plug_weld_4.step": "360ff2760770d2b5633fc845b6ead2df88008c350f140f6b1e0f6b066a094cab",
+    "Qualification\\BroadFit\\RT28J\\Limit\\broadfitworst26_hub_plug_weld_5.step": "e074443c3d675e2fa28946e57818898dc88429a7db7ecd9e046b8385315fa831",
+    "Qualification\\BroadFit\\RT28J\\Limit\\broadfitworst26_hub_plug_weld_6.step": "34be8d226929c2fd1825c97f69c3f19135821c33d488cb211ce415ff3edbefad",
+    "Qualification\\BroadFit\\RT28AU\\Proof\\Loads\\rim_reactions.json": "4fba264e6bed480bac23b3f68bfce0db006d78f604d28438fe984d6aad3bad1a",
+    "rotor_alloy_comparison.json": "b8921b1aa6f52c1475ab93eb7de20ef98b77449aadaca1ba2b0f0d45b13a6689",
+    "joint_faces.py": "51e916b3f2f51006327096b1be01703d012cba0d8ea4da0cd6afadc771e51726",
+    "joint_equilibrium.py": "3b2d8130daac4d48e3f7abfff5147a977fad0a768c65d5ed85eef7253c238819",
+    "mating_contact.py": "ce1820c60084d0a025dd0ef5f46680ffc6e7e017cbd6ca7b9c87559eb8e5757c",
+    "receiver_lip_fem.py": "2e52bf5fccf1b72be7bdad80d9c72ee0806c453f730cf4e55473a97dd9133386",
+    "rotor_contact.py": "77a8802e3c6edca94a8aaebdd8a06be1ddafc9db44c0247244011c358123087e",
+    "distributed_stops.py": "1a94d17b00779d050c69dfac60db5526cef77652fa48f2ba4a45ea54dbb5d7b3",
+    "vertex_stress.py": "e0a1ad6bebf5cdca8dad268ceb3b57d24ad360279db2472590183b1c50ffdfee",
+    "back_body_fem.py": "e274eb4c315a58961f4225a8fcb96c9267c8cf269e5237eef5c896ef878b506c",
+    "own_guide_reactions.py": "6b28efbbe4682750cc8862a63e21acaf47741860a7c7ea1f39ea90037a170001",
+    "Qualification\\BroadFit\\RT28AU\\Proof\\Loads\\guide_engagement.json": "b99a0978ce532aad725b6beb55296eb9910d95b8b7c6fc27688b9aaf392d5762",
+    "guide_bearing_load.py": "2f8ed4393c146b8b07c6d865daf9606b26aa3923c3c678bb45f4c6e66d43664c",
+    "hook_wrenches.py": "25c558b83fe241a37765e5f34cc8c1fd3d121007ae784fe5b1edbb054e7ac370",
+    "joint_front_faces.py": "685d13db9cbc23ac946102efb585f9aee3078cb9e55a8de579e59b580b253e47",
+    "thrust_seat_transfer.py": "de755801c3ab42a9007971dbac0eff27210b0b12f98b012638e742d3ec8ec324"
+  },
+  "settings": {
+    "candidate": "D:\\Modular_robot_SolidWorks\\solidworks\\MagneticDock\\Loads\\Qualification\\BroadFit\\RT28AU",
+    "output": "solidworks\\MagneticDock\\Loads\\Qualification\\BroadFit\\RT28AU\\Joint\\FullGuides",
+    "comparison_load": null,
+    "witness": "tension",
+    "mesh": 0.15,
+    "face_mesh": 0.062,
+    "radial_cells": 3,
+    "arc_cells": 7,
+    "offset": [
+      0.0,
+      0.0
+    ],
+    "face_errors": true,
+    "own_seats": true,
+    "elastic_seats": true,
+    "own_guides": true,
+    "guide_band_fraction": 0.3333333333333333,
+    "guide_path": "shared",
+    "front_sectors": 18
+  },
+  "scope": "Both welded housings and the moving rotor deform under the simultaneous face and thrust reactions. Local stop compliance is superimposed on the housing deformation. In-plane wrench follows the selected guide sharing. The load and couple on each active plunger are transferred to two compressive bands on its own guide bore.",
+  "requested_wrench": [
+    -3.276978966492271,
+    3.2378125924792394,
+    0.025389051487841898,
+    324.96097458506625,
+    328.89578910301236,
+    -0.498203922435181
+  ],
+  "recovered_wrench": [
+    -3.276978966492271,
+    3.2378125924792385,
+    0.02538905148795223,
+    324.96097458506534,
+    328.89578910301327,
+    -0.49820392243518175
+  ],
+  "guide_wrench": [
+    -3.276978966492271,
+    3.2378125924792385,
+    0.0,
+    -1.5425154005294317,
+    -1.562151474992909,
+    -0.49820392243518175
+  ],
+  "guide_bores": [
+    {
+      "peer_bore": 0,
+      "active_pin": 2,
+      "engaged_z_mm": [
+        53.073460742187514,
+        53.4
+      ],
+      "force_N": [
+        -0.3500895042754141,
+        1.4802177307515583,
+        0.0
+      ],
+      "moment_about_mesh_origin_Nmm": [
+        -78.80214236520368,
+        -18.63799111394278,
+        2.3655087015927725
+      ],
+      "integrated_bore_area_mm2": 0.7653117407757224,
+      "pressure_peak_MPa": 7.953213265359605
+    },
+    {
+      "peer_bore": 1,
+      "active_pin": 1,
+      "engaged_z_mm": [
+        53.073460742187514,
+        53.4
+      ],
+      "force_N": [
+        -0.4030479085058854,
+        1.5215933707795584,
+        0.0
+      ],
+      "moment_about_mesh_origin_Nmm": [
+        -81.004861216149,
+        -21.457240604308616,
+        -6.684423581331448
+      ],
+      "integrated_bore_area_mm2": 0.7652815794684082,
+      "pressure_peak_MPa": 8.226756715550689
+    },
+    {
+      "peer_bore": 2,
+      "active_pin": 0,
+      "engaged_z_mm": [
+        53.073460742187514,
+        53.4
+      ],
+      "force_N": [
+        -0.4124010617527374,
+        1.455042227358084,
+        0.0
+      ],
+      "moment_about_mesh_origin_Nmm": [
+        -77.46189217145718,
+        -21.955091592050934,
+        3.8207109573034934
+      ],
+      "integrated_bore_area_mm2": 0.7653215209470202,
+      "pressure_peak_MPa": 7.899455642268292
+    }
+  ],
+  "stationary_front": {
+    "cells": 99,
+    "contact_area_discretized_mm2": 59.45567368666857,
+    "force_N": 39.520239593136296,
+    "active_cells": 2
+  },
+  "surface_form": {
+    "profile": "hollow_minus",
+    "tension_site_deg": 120.0,
+    "local_gap_min_mm": -0.005387887275209651,
+    "local_gap_max_mm": 0.009342095366218689
+  },
+  "load_source_candidate": "RT28AU",
+  "active_guide_bearings": [
+    {
+      "active_pin": 2,
+      "center_mm": [
+        3.96834689754585,
+        -1.603316219820105
+      ],
+      "measured_mesh_bore_mm": [
+        52.965,
+        53.56
+      ],
+      "bands_mm": [
+        [
+          52.965,
+          53.163333333333334
+        ],
+        [
+          53.36166666666667,
+          53.56
+        ]
+      ],
+      "target_wrench_mesh_origin": [
+        -1.1068614058252966,
+        1.0432952696765887,
+        0.0,
+        -56.37584919137655,
+        -59.8111919609095,
+        2.3655087015927725
+      ],
+      "recovered_wrench_mesh_origin": [
+        -1.1068614058252955,
+        1.0432952696765891,
+        0.0,
+        -56.37584917004139,
+        -59.81119198261207,
+        2.365508701592773
+      ],
+      "bearing": [
+        {
+          "force_N": [
+            1.6054662313624668,
+            -1.5145402547748286,
+            0.0
+          ],
+          "moment_about_mesh_origin_Nmm": [
+            80.36753106687786,
+            85.1930819066926,
+            -3.436151072127092
+          ],
+          "integrated_bore_area_mm2": 0.45631104317383836,
+          "pressure_peak_MPa": 19.201301956018398
+        },
+        {
+          "force_N": [
+            -2.7123276371877623,
+            2.5578355244514177,
+            0.0
+          ],
+          "moment_about_mesh_origin_Nmm": [
+            -136.74338023691925,
+            -145.00427388930467,
+            5.801659773719865
+          ],
+          "integrated_bore_area_mm2": 0.4543053092619278,
+          "pressure_peak_MPa": 33.221353862826874
+        }
+      ]
+    },
+    {
+      "active_pin": 1,
+      "center_mm": [
+        -3.3726860254367703,
+        -2.635031114393817
+      ],
+      "measured_mesh_bore_mm": [
+        52.965,
+        53.56
+      ],
+      "bands_mm": [
+        [
+          52.965,
+          53.163333333333334
+        ],
+        [
+          53.36166666666667,
+          53.56
+        ]
+      ],
+      "target_wrench_mesh_origin": [
+        -1.1162145590721493,
+        1.1098464130980623,
+        0.0,
+        -59.97211955881188,
+        -60.31655134142081,
+        -6.684423581331448
+      ],
+      "recovered_wrench_mesh_origin": [
+        -1.1162145590721502,
+        1.109846413098061,
+        0.0,
+        -59.97211991496545,
+        -60.31655083700467,
+        -6.684423581331444
+      ],
+      "bearing": [
+        {
+          "force_N": [
+            1.620199484982202,
+            -1.6117024577933792,
+            0.0
+          ],
+          "moment_about_mesh_origin_Nmm": [
+            85.52342648301641,
+            85.97469461241322,
+            9.70504241101477
+          ],
+          "integrated_bore_area_mm2": 0.45702638922835126,
+          "pressure_peak_MPa": 19.89778023860267
+        },
+        {
+          "force_N": [
+            -2.736414044054352,
+            2.72154887089144,
+            0.0
+          ],
+          "moment_about_mesh_origin_Nmm": [
+            -145.49554639798185,
+            -146.2912454494179,
+            -16.389465992346214
+          ],
+          "integrated_bore_area_mm2": 0.4569143400388359,
+          "pressure_peak_MPa": 33.94510897725961
+        }
+      ]
+    },
+    {
+      "active_pin": 0,
+      "center_mm": [
+        -0.5956608721090797,
+        4.2383473342139215
+      ],
+      "measured_mesh_bore_mm": [
+        52.965,
+        53.56
+      ],
+      "bands_mm": [
+        [
+          52.965,
+          53.163333333333334
+        ],
+        [
+          53.36166666666667,
+          53.56
+        ]
+      ],
+      "target_wrench_mesh_origin": [
+        -1.053903001594825,
+        1.0846709097045877,
+        0.0,
+        -58.61178910352906,
+        -56.94940161798866,
+        3.8207109573034934
+      ],
+      "recovered_wrench_mesh_origin": [
+        -1.0539030015948248,
+        1.0846709097045883,
+        0.0,
+        -58.611789117345126,
+        -56.94940160749307,
+        3.820710957303489
+      ],
+      "bearing": [
+        {
+          "force_N": [
+            1.5311792760481944,
+            -1.5732608552330334,
+            0.0
+          ],
+          "moment_about_mesh_origin_Nmm": [
+            83.48279610146287,
+            81.25137333582414,
+            -5.552539669759283
+          ],
+          "integrated_bore_area_mm2": 0.4569079031784708,
+          "pressure_peak_MPa": 19.100071957376926
+        },
+        {
+          "force_N": [
+            -2.585082277643019,
+            2.6579317649376217,
+            0.0
+          ],
+          "moment_about_mesh_origin_Nmm": [
+            -142.094585218808,
+            -138.2007749433172,
+            9.373250627062772
+          ],
+          "integrated_bore_area_mm2": 0.4569019618283891,
+          "pressure_peak_MPa": 32.61342643916082
+        }
+      ]
+    }
+  ],
+  "geometry_candidate": "RT28AU",
+  "deformed_rotor_sha256": "e109b9b3b313c82ab13da6f89b12b61ef5595ba102bdd463f0a84ee2fd2392f3"
+}

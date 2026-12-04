@@ -1,0 +1,13 @@
+{
+  "reference_mass_kg": 0.5208662761481069,
+  "analysis_mass_kg": 0.5698358119892583,
+  "com_mm": [
+    -2.3640165471512646,
+    -0.8462441985829736,
+    -1.124641099907047
+  ],
+  "port_radius_mm": 162.56,
+  "delta_per_foot_g": 12.242383960287848,
+  "changed_volume_sha256": "9942d29ec1bc964bd125a789eff0a8d4bb5102e97591bfa6bd0c1999b66edb99",
+  "mass_basis": "Budget from native volume and selected densities, old back shell subtracted from lumped head ledger"
+}

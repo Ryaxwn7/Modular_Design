@@ -1,0 +1,45 @@
+{
+  "engaged_stops": 111,
+  "upper_thrust_N": 39.519383892045965,
+  "lower_thrust_N": 0.0,
+  "max_loaded_mesh_projection_mm": 0.0,
+  "applied_wrench": [
+    0.0,
+    0.0,
+    39.51938389204597,
+    125.56775273195902,
+    191.0023329465255,
+    0.0
+  ],
+  "requested_wrench": [
+    0.0,
+    0.0,
+    39.519383892045965,
+    125.56775273195895,
+    191.0023329465255,
+    0.0
+  ],
+  "profile": "flat",
+  "min_loaded_seat_displacement_mm": 0.0029422763935362762,
+  "max_loaded_seat_displacement_mm": 0.014750973135626677,
+  "scope": "Own welded housing, with its front face and thrust seats solved simultaneously. Own guide plunger transverse reactions are excluded.",
+  "recovery_error_mm": 3.2959746043559335e-17,
+  "receiver": {
+    "peak_MPa": 2765.128343444563,
+    "element": 44014,
+    "point_mm": [
+      -4.756673097842,
+      3.584410277894,
+      52.99
+    ]
+  },
+  "back_and_weld": {
+    "peak_MPa": 402.3059551003054,
+    "element": 82435,
+    "point_mm": [
+      2.8241708891780006,
+      -2.050404542699,
+      52.835
+    ]
+  }
+}

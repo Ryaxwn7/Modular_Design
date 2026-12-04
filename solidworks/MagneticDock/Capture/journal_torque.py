@@ -22,7 +22,7 @@ def support_levers(zlo, zhi):
     return max(map(abs,fractions)), max(abs(1-alpha) for alpha in fractions)
 
 
-def solve(row, front_mu, rear_mu, pull, axial_offset, collar_mu):
+def solve(row, front_mu, rear_mu, pull, axial_offset, collar_mu,leaf_axial=0.,leaf_offset=0.,sector_pitch=5.4):
     motion = row["motion"]
     angle = float(row["progress_deg"])
     friction = float(row["friction"])
@@ -41,16 +41,18 @@ def solve(row, front_mu, rear_mu, pull, axial_offset, collar_mu):
         cam = ramp(axial,.90,slope,friction*.22/.65+.015)
     thrust_radius = 1.27 if eject else 6.34
     thrust_mu = friction if eject else collar_mu
-    thrust = thrust_mu*thrust_radius*axial
+    spring_thrust=collar_mu*6.34*leaf_axial
+    thrust = thrust_mu*thrust_radius*axial+spring_thrust
     tangent = cam/(.90 if eject else 5.79)
     components = [
         (tangent, -3.81, -3.40) if eject else (tangent, -1.72, -.74),
         (thrust_mu*axial, -4.36, -4.34) if eject else (thrust_mu*axial, -1.795, -.970),
         (sliding/5.55, -1.72, -.74), (seat/5.90, -4.45, -4.32),
+        (collar_mu*leaf_axial,-1.795,-.970),
     ]
     # Opposed axial reactions an offset e apart contribute M = e F even when
     # their net axial force is zero. The two journals close that bending couple.
-    fr = rr = axial*axial_offset/(FRONT_PLANE[0]-REAR_PLANE[1])
+    fr = rr = (axial*axial_offset+leaf_axial*leaf_offset)/(FRONT_PLANE[0]-REAR_PLANE[1])
     for magnitude, zlo, zhi in components:
         f,r = support_levers(zlo,zhi)
         fr += magnitude*f
@@ -58,7 +60,7 @@ def solve(row, front_mu, rear_mu, pull, axial_offset, collar_mu):
     # The gear force itself grows with demand. Solve the moment balance for
     # T, including the upper bound on normal load T/(R_pitch*cos(pressure)).
     gfront, grear = support_levers(-4.35,-3.80)
-    gear_force_per_torque = 1/(5.4*cos(radians(20)))
+    gear_force_per_torque = 1/(sector_pitch*cos(radians(20)))
     spare = 1-(front_mu*6.39*gfront+rear_mu*.29*grear)*gear_force_per_torque
     if spare<=0:
         raise ValueError("Journal losses can consume the full gear torque")

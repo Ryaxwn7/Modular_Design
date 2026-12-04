@@ -1,0 +1,199 @@
+{
+  "cad_manifest_sha256": "72373156a0ac3a150f35d38ea31b4d1d4bd74339c2a02c0aa8df861218858ed2",
+  "bodies": {
+    "nominal.step": "aaaccc60ce4ad84ad5c3311bccf571871c54a57513760fffba79dacb1041f195",
+    "cam_rivet_1.step": "5f416012d25dcc08d13807c71f4673445b15294f0d964749f0cdb6c24ba05d0b",
+    "cam_rivet_2.step": "7ada6978e91783c767582c2156ade608dd40ab7e14c0bd70bd8e46f5aace7b78",
+    "follower_cam_ring.step": "9c0c4652d063451a8eed32c3b74b518d5eb9782e56511556bc8cf6737af250ae",
+    "ejector_cam_and_sector.step": "29c3a3a54d32d6b7a4aa477aede4f646c17d0045cdc5323b991c26754cf06ba0",
+    "compound_51_12.step": "50323d8fa12af64a703d8421acbcb259f8bd00ce94d2ddb8272ff186fb35f1e0",
+    "motor_pinion_13.step": "36668cb8db632100b21908d662d074c445886422bce64e93ffea82896525e362",
+    "compound_journal.step": "b6b13288501d80bd2a6ec76f03ef04b481bef63b84345081e024eb36e533af70",
+    "motor_output_shaft.step": "27aa6aa3ad785513f656c8751e4dd5e4cb1cef2ccb21ed98e6e828d2cd70b2b2",
+    "detent_leaf_seated.step": "c6c80751fe8593fa951b197b60bd5913bf10fba560f0aa6e9914cb80514368b4",
+    "release_plunger.step": "960845b20c3a592f69847efc16e90060e63cc93d9d836865a415dfa01f93dd28",
+    "release_roller.step": "b28cebfcb45b80f83124c62ade6ebb85a011a9787868be67c3bfd657e7fe408a",
+    "release_axle.step": "0b38eb8d364aef592b9780b0f3d3b946659cf55cc2657ede5ca8c37bbb164798",
+    "return_spring_rest.step": "0ba1dd8e332f43db8b82e8c712ef38c301572186a2ac3918112fd5baf40b36a3"
+  },
+  "embedded_material_volumes": {
+    "nominal.step": {
+      "CAD_mm3": 26.501157209365147,
+      "surface_mm3": 26.506781941656183,
+      "integrated_two_sides_mm3": [
+        26.5070459452743,
+        26.50224398380038
+      ],
+      "same_material_surface_overlap_mm3": [
+        0.0,
+        0.0
+      ]
+    },
+    "cam_rivet_1.step": {
+      "CAD_mm3": 0.4935734226906358,
+      "surface_mm3": 0.49189864960352886,
+      "integrated_two_sides_mm3": [
+        0.4851373034804525,
+        0.4865813822483376
+      ],
+      "same_material_surface_overlap_mm3": [
+        0.0,
+        0.0
+      ]
+    },
+    "cam_rivet_2.step": {
+      "CAD_mm3": 0.4935734226906365,
+      "surface_mm3": 0.4918960749335299,
+      "integrated_two_sides_mm3": [
+        0.4829553418353434,
+        0.49181760540279273
+      ],
+      "same_material_surface_overlap_mm3": [
+        0.0,
+        0.0
+      ]
+    },
+    "follower_cam_ring.step": {
+      "CAD_mm3": 14.2769053655498,
+      "surface_mm3": 14.273397795474912,
+      "integrated_two_sides_mm3": [
+        14.28668016148049,
+        14.270054298641394
+      ],
+      "same_material_surface_overlap_mm3": [
+        0.0,
+        0.0
+      ]
+    },
+    "ejector_cam_and_sector.step": {
+      "CAD_mm3": 9.286300219888336,
+      "surface_mm3": 9.285511573627446,
+      "integrated_two_sides_mm3": [
+        9.29399926646298,
+        9.277309232384962
+      ],
+      "same_material_surface_overlap_mm3": [
+        0.0,
+        0.0
+      ]
+    },
+    "compound_51_12.step": {
+      "CAD_mm3": 8.705395070888335,
+      "surface_mm3": 8.70717639610229,
+      "integrated_two_sides_mm3": [
+        8.684560633537343,
+        8.73885496309598
+      ],
+      "same_material_surface_overlap_mm3": [
+        0.0,
+        0.0
+      ]
+    },
+    "motor_pinion_13.step": {
+      "CAD_mm3": 0.24000716284386875,
+      "surface_mm3": 0.24091737325524884,
+      "integrated_two_sides_mm3": [
+        0.23667794944953022,
+        0.25210655339994587
+      ],
+      "same_material_surface_overlap_mm3": [
+        0.0,
+        0.0
+      ]
+    },
+    "compound_journal.step": {
+      "CAD_mm3": 1.5930450859675993,
+      "surface_mm3": 1.587686392133964,
+      "integrated_two_sides_mm3": [
+        1.595317467087642,
+        1.5880823434595093
+      ],
+      "same_material_surface_overlap_mm3": [
+        0.0,
+        0.0
+      ]
+    },
+    "motor_output_shaft.step": {
+      "CAD_mm3": 0.6132388859807274,
+      "surface_mm3": 0.6111930485530293,
+      "integrated_two_sides_mm3": [
+        0.6108729537111075,
+        0.6113460474108787
+      ],
+      "same_material_surface_overlap_mm3": [
+        0.00030899147644399265,
+        0.0
+      ]
+    },
+    "detent_leaf_seated.step": {
+      "CAD_mm3": 0.23353310608386907,
+      "surface_mm3": 0.23284668687309507,
+      "integrated_two_sides_mm3": [
+        0.2309508080605622,
+        0.23661026222684695
+      ],
+      "same_material_surface_overlap_mm3": [
+        0.0,
+        0.0
+      ]
+    },
+    "release_plunger.step": {
+      "CAD_mm3": 1.3828661135920557,
+      "surface_mm3": 1.3782894891493616,
+      "integrated_two_sides_mm3": [
+        1.3871404887191914,
+        1.373126286727748
+      ],
+      "same_material_surface_overlap_mm3": [
+        0.0,
+        0.0
+      ]
+    },
+    "release_roller.step": {
+      "CAD_mm3": 0.16005142225029728,
+      "surface_mm3": 0.15951472412238052,
+      "integrated_two_sides_mm3": [
+        0.16664259506110704,
+        0.1593182814012445
+      ],
+      "same_material_surface_overlap_mm3": [
+        0.0,
+        0.0
+      ]
+    },
+    "release_axle.step": {
+      "CAD_mm3": 0.031170882308943035,
+      "surface_mm3": 0.03106743443854627,
+      "integrated_two_sides_mm3": [
+        0.027657994343501403,
+        0.029222197163791375
+      ],
+      "same_material_surface_overlap_mm3": [
+        0.0,
+        0.0
+      ]
+    },
+    "return_spring_rest.step": {
+      "CAD_mm3": 0.09394393048985308,
+      "surface_mm3": 0.09330723588418437,
+      "integrated_two_sides_mm3": [
+        0.09986794827211451,
+        0.09164343488309724
+      ],
+      "same_material_surface_overlap_mm3": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "steel_mu_r": [
+    1,
+    300
+  ],
+  "rotor_mu_r": [
+    1,
+    1.05,
+    1.2
+  ],
+  "excluded": "Purchased motor internal magnetic circuit and remanent fields; nonferrous hardware treated as air"
+}

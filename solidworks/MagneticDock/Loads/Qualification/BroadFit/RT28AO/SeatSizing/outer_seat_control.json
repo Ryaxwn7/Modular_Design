@@ -1,0 +1,55 @@
+{
+  "profile_names": [
+    "flat",
+    "tangent_plus",
+    "tangent_minus",
+    "radial_plus",
+    "radial_minus",
+    "crown_plus",
+    "crown_minus",
+    "hollow_plus",
+    "hollow_minus"
+  ],
+  "baseline_um": [
+    0.0,
+    0.1,
+    12.1,
+    1.9,
+    3.9,
+    24.8
+  ],
+  "chosen_um": [
+    4.8,
+    2.8,
+    15.9,
+    5.7,
+    5.8,
+    19.8
+  ],
+  "max_control_travel_um": 5.0,
+  "baseline_vertex_MPa": [
+    988.8811645507812,
+    957.6918334960938,
+    1005.1710205078125,
+    1227.3675537109375,
+    957.435546875,
+    861.9634399414062,
+    1243.080078125,
+    1027.79296875,
+    1046.770263671875
+  ],
+  "predicted_vertex_MPa": [
+    768.6715087890625,
+    766.6416625976562,
+    801.4616088867188,
+    718.5140991210938,
+    878.78662109375,
+    903.9149169921875,
+    886.53125,
+    893.442138671875,
+    895.5650634765625
+  ],
+  "optimizer_success": true,
+  "optimizer_message": "Optimization terminated successfully",
+  "scope": "Ranked within a fixed-mesh, locally linearized support model. Verify the actual solids, rotor stress, changed seat normals, footprint and pressure distribution on fresh meshes."
+}

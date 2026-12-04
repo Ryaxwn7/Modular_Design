@@ -1,0 +1,52 @@
+{
+  "records": [
+    {
+      "face_gap_mm": 0.13,
+      "positive_solids": [
+        {
+          "volume_mm3": 2.5256203182370856e-07,
+          "xyz_mm": [
+            5.504891231723337,
+            2.1271919436705184,
+            53.11760075070725
+          ],
+          "radius_mm": 5.901590721010839,
+          "site_local_angle_deg": 21.127455443052312
+        }
+      ],
+      "total_intersection_mm3": 2.5256203182370856e-07
+    },
+    {
+      "face_gap_mm": 0.145,
+      "positive_solids": [
+        {
+          "volume_mm3": 4.634441123408286e-06,
+          "xyz_mm": [
+            5.502041074005569,
+            2.129556218850497,
+            53.12786309458966
+          ],
+          "radius_mm": 5.899785222301671,
+          "site_local_angle_deg": 21.15884955235544
+        }
+      ],
+      "total_intersection_mm3": 4.634441123408286e-06
+    }
+  ],
+  "roll_deg": 0.16,
+  "journal_xy_mm": [
+    0.025,
+    0.014
+  ],
+  "offset_xy_mm": [
+    -0.032,
+    -0.015
+  ],
+  "lift_mm": 0.83,
+  "rotor_turn_deg": 26.0,
+  "inputs": {
+    "nominal.step": "fa74b22625da2f067f21df0525cf36664e6259c6e393c82bfae204c4be024647",
+    "receiver_plate.step": "3874951c4b04a673347920f6b33897cc65a71f55d718af87d4599a79349ab92f",
+    "probe_loaded_entry.py": "60ff4afcb4e4abf3aeeca0a896c5234f6aa09d5da1a53f409d1c644ca20c3490"
+  }
+}

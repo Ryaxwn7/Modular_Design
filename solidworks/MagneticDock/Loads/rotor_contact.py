@@ -13,27 +13,28 @@ from scipy.sparse import coo_matrix
 from skfem import Basis, ElementTetP2, ElementVector, FacetBasis, LinearForm, MeshTet
 from skfem.models.elasticity import linear_elasticity
 from back_body_fem import HERE,ref,factor_spd
-from receiver_lip_fem import radial_range
+from receiver_lip_fem import node_indices,radial_range
 
 FACE=53.56
 MODEL_CACHE={}
 
 
-def rotor_mesh(path,h,angle,ri,width,length,patch_angle,refinement,bearing_refinement):
+def rotor_mesh(path,h,angle,ri,width,length,patch_angle,refinement,bearing_refinement,*,split_flat=True,advance=0.,inner_land=False,inner_extension=0.,joint_lands=False):
     gmsh.initialize()
     try:
         gmsh.option.setNumber("General.Terminal",0);gmsh.option.setNumber("General.NumThreads",1)
         occ=gmsh.model.occ;part=occ.importShapes(str(path))
         if angle:occ.rotate(part,0,0,0,0,0,1,-math.radians(angle))
-        z=FACE-.335;ro=ri+width;t=length/(ri+ro);beta=math.radians(patch_angle)
-        center=occ.addPoint(0,0,z)
-        p=[occ.addPoint(r*math.cos(a+beta),r*math.sin(a+beta),z) for r,a in ((ri,-t),(ro,-t),(ro,t),(ri,t))]
-        wire=occ.addCurveLoop([occ.addLine(p[0],p[1]),occ.addCircleArc(p[1],center,p[2]),occ.addLine(p[2],p[3]),occ.addCircleArc(p[3],center,p[0])])
-        occ.fragment(part,[(2,occ.addPlaneSurface([wire]))])
+        z=FACE-.335+advance;ro=ri+width;t=length/(ri+ro);beta=math.radians(patch_angle)
+        if split_flat:
+            center=occ.addPoint(0,0,z)
+            p=[occ.addPoint(r*math.cos(a+beta),r*math.sin(a+beta),z) for r,a in ((ri,-t),(ro,-t),(ro,t),(ri,t))]
+            wire=occ.addCurveLoop([occ.addLine(p[0],p[1]),occ.addCircleArc(p[1],center,p[2]),occ.addLine(p[2],p[3]),occ.addCircleArc(p[3],center,p[0])])
+            occ.fragment(part,[(2,occ.addPlaneSurface([wire]))])
         occ.synchronize();gmsh.option.setNumber("Mesh.MeshSizeMin",min(v for v in (h,refinement,bearing_refinement) if v))
         gmsh.option.setNumber("Mesh.MeshSizeMax",.39);gmsh.option.setNumber("Mesh.MeshSizeExtendFromBoundary",0)
         box=gmsh.model.mesh.field.add("Box")
-        for k,v in dict(XMin=4.05,XMax=5.95,YMin=-1.65,YMax=1.65,ZMin=51.7,ZMax=53.6,VIn=h,VOut=.39,Thickness=.3).items():
+        for k,v in dict(XMin=4.05,XMax=5.95,YMin=-1.65,YMax=1.65,ZMin=51.7,ZMax=53.6+advance,VIn=h,VOut=.39,Thickness=.3).items():
             gmsh.model.mesh.field.setNumber(box,k,v)
         fields=[box]
         if refinement:
@@ -44,16 +45,32 @@ def rotor_mesh(path,h,angle,ri,width,length,patch_angle,refinement,bearing_refin
                 fields.append(ball)
         if bearing_refinement:
             band=gmsh.model.mesh.field.add("Box")
-            for k,v in dict(XMin=5.59,XMax=5.80,YMin=-1.45,YMax=1.47,ZMin=53.185,ZMax=53.32,
+            for k,v in dict(XMin=5.59,XMax=5.80,YMin=-1.45,YMax=1.47,ZMin=53.185+advance,ZMax=53.32+advance,
                             VIn=bearing_refinement,VOut=.39,Thickness=.14).items():gmsh.model.mesh.field.setNumber(band,k,v)
             fields.append(band)
+            if inner_land:
+                inner=gmsh.model.mesh.field.add("Box")
+                for k,v in dict(XMin=3.97-inner_extension,XMax=4.48,YMin=-1.07,YMax=1.07,ZMin=z-.11,ZMax=z+.23,
+                                VIn=bearing_refinement,VOut=.39,Thickness=.14).items():
+                    gmsh.model.mesh.field.setNumber(inner,k,v)
+                fields.append(inner)
         if len(fields)>1:
             background=gmsh.model.mesh.field.add("Min")
             gmsh.model.mesh.field.setNumbers(background,"FieldsList",fields)
         else:background=box
-        gmsh.model.mesh.field.setAsBackgroundMesh(background);gmsh.model.mesh.generate(3)
+        gmsh.model.mesh.field.setAsBackgroundMesh(background)
+        if joint_lands:
+            def size(dim,tag,x,y,z,lc):
+                phase=(math.degrees(math.atan2(y,x))+60.)%120.-60.
+                r=math.hypot(x,y)
+                if abs(phase)<16. and 3.85<r<5.98 and 52.36<z<53.54:
+                    near_face=(3.89<r<4.55 or 5.46<r<5.94) and (52.77<z<52.91 or 53.23<z<53.36)
+                    lc=min(lc,bearing_refinement if near_face else h)
+                return lc
+            gmsh.model.mesh.setSizeCallback(size)
+        gmsh.model.mesh.generate(3)
         tags,pts,_=gmsh.model.mesh.getNodes();_,t=gmsh.model.mesh.getElementsByType(4)
-        order=np.argsort(tags);conn=order[np.searchsorted(tags[order],t)]
+        order=np.argsort(tags);conn=node_indices(tags,order,t)
         used,inverse=np.unique(conn,return_inverse=True)
         return MeshTet(pts.reshape(-1,3)[used].T,inverse.reshape(-1,4).T)
     finally:gmsh.finalize()
@@ -90,7 +107,7 @@ def stops(mesh,basis,cap,back,turn,orientation):
             prepared={}
             for zlevel,sids in planes.items():
                 verts=np.concatenate([gmsh.model.mesh.getElementsByType(2,sid)[1] for sid in sids])
-                xy=points[order[np.searchsorted(tags[order],verts)]].reshape(-1,3,2)
+                xy=points[node_indices(tags,order,verts)].reshape(-1,3,2)
                 prepared[zlevel]=(xy,xy.min(axis=1),xy.max(axis=1))
             samples[sign]=prepared
         def contains(data,x,y):
@@ -136,6 +153,9 @@ def dog_sidewalls(mesh,basis,args):
     keys=[]
     for k in range(3):
         for j,edge in enumerate((100.5-.35,105.8+.35)):
+            depth=getattr(args,"key_depths",(.08,.08))[j]
+            if depth<=0:
+                raise ValueError("One torque-key direction has no guaranteed engagement")
             deg=edge-args.turn-args.position+120*k
             dist=(phase-deg+180.)%360.-180.
             use=np.flatnonzero((abs(dist)<.003)&(r>=4.769)&(r<=5.411)&(abs(n[:,2])<.001)&
@@ -144,15 +164,14 @@ def dog_sidewalls(mesh,basis,args):
             for facet in use:
                 dofs=basis.get_dofs(facets=facets[facet:facet+1]).all(["u^1"])
                 points=basis.doflocs[:,dofs].T
-                # Keep the upper 0.080 mm of engagement and trim the radial ends
-                # to the specified guaranteed contact width of 0.540 mm.
-                usable=dofs[(points[:,2]>=FACE-1.5051)&(np.linalg.norm(points[:,:2],axis=1)>=4.799)&
+                # Trim to the supported axial flank and guaranteed radial width.
+                usable=dofs[(points[:,2]>=FACE-1.4251-depth)&(np.linalg.norm(points[:,:2],axis=1)>=4.799)&
                             (np.linalg.norm(points[:,:2],axis=1)<=5.381)]
                 for dof in usable:weights[dof]=weights.get(dof,0.)+twice_area[facet]/(2*len(usable))
             if not weights:raise ValueError(f"No measured tooth flank at {deg} deg")
             total=sum(weights.values())
             normal=n[use,:2].mean(axis=0)
-            for dof,weight in weights.items():keys.append((dof,normal,.54*.08*weight/total,2*k+j))
+            for dof,weight in weights.items():keys.append((dof,normal,.54*depth*weight/total,2*k+j))
     # A second radial datum is the machined R3.735 hub inside the R3.770 rotor.
     # Remove the three actual J-lane sectors. The straight bore is 0.195 mm high
     # in the loaded seat. A unilateral lower-bound foundation admits local compliance.

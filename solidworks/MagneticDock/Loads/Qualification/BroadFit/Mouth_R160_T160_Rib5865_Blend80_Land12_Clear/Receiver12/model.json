@@ -1,0 +1,39 @@
+{
+  "rotor": "Qualification/BroadFit/broadfitworst26_lift_rotor.step",
+  "cap": "Qualification/BroadFit/Mouth_R160_T160_Rib5865_Blend80_Land12_Clear/Receiver12/receiver_plate.step",
+  "back": "Qualification/BroadFit/broadfitworst26_back_body.step",
+  "hub_gap_mm": 0.0275,
+  "patch_radius_mm": 5.686,
+  "patch_width_mm": 0.095,
+  "patch_length_mm": 1.76,
+  "bearing_mesh_mm": 0.055,
+  "flat_tip_outer_radius_min_mm": 5.788,
+  "receiver_edge_max_mm": 5.605,
+  "mating_radial_offset_mm": 0.02,
+  "weld_radii_mm": [
+    6.37,
+    6.61
+  ],
+  "lateral_proof_N": 5.37,
+  "tension_proof_N": 64.0,
+  "lip_thickness_mm": 0.34600000000000003,
+  "formed_receiver": true,
+  "face_dimensions": {
+    "clock_deg": [
+      34.0,
+      154.0,
+      274.0
+    ],
+    "coefficients": [
+      0.00040235991952061734,
+      0.009750634831207262,
+      -0.0007925758301993921,
+      0.03286538716583029,
+      -0.003586251145618685,
+      0.0018494595320490664
+    ],
+    "crown_mm": 0.012,
+    "uniform_allowance_mm": 0.012620685051285932,
+    "removed_mm3": 0.039037604568562756
+  }
+}

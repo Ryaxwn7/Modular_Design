@@ -1,0 +1,4 @@
+state,peer_clock_deg,first,other_side,second,intersection_mm3
+LoadedLocked,60,lift_rotor,1,receiver_plate,0.020261932771862022
+LoadedLocked,180,lift_rotor,1,receiver_plate,0.02026193281802369
+LoadedLocked,300,lift_rotor,1,receiver_plate,0.020261932808876764

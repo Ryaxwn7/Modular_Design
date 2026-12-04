@@ -1,0 +1,38 @@
+{
+  "states": [
+    {
+      "fraction": 0.0,
+      "tested": 34,
+      "positive": 0
+    },
+    {
+      "fraction": 0.25,
+      "tested": 47,
+      "positive": 0
+    },
+    {
+      "fraction": 0.5,
+      "tested": 51,
+      "positive": 0
+    },
+    {
+      "fraction": 0.75,
+      "tested": 58,
+      "positive": 1
+    },
+    {
+      "fraction": 1.0,
+      "tested": 59,
+      "positive": 2
+    }
+  ],
+  "cam_intersections": [],
+  "inputs": {
+    "cad_inputs.json": "b616b1cdc568bba41e5acfe8b16234f69a6aeba405dfdb28ab90ba963fa9dfc9",
+    "rim_reactions.json": "a18cfeec8ade1359f809ec6d858e086db21764e5432a07d2b739a0c70725a75d",
+    "tilted_lock_check.py": "96f19f8527980ae09adcc0764be21cf6c952113ba1cd95205f74c62fb3351808",
+    "joint_faces.json": "af09a0cb8cb4becc1b69a07f83d1d7874336eee0313d7e99e3c922af3eb246c9",
+    "nominal.step": "fa74b22625da2f067f21df0525cf36664e6259c6e393c82bfae204c4be024647"
+  },
+  "scope": "Inter-head intersections along the nominal loaded tilt, including intended contacts. The rotor follows its fitted elastic hub pose; local deformation is excluded. The trial rotor is screened at the precursor pose; its own equilibrium must be recalculated."
+}

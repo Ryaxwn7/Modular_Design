@@ -1,0 +1,79 @@
+{
+  "inputs": {
+    "nominal.step": "137cfef40418225c1986fa42fd8a9523c77e8aedf1b53e59ca0687eac605569e",
+    "cad_inputs.json": "ea1514d1dd10f3c2cb4ce4d26d2f5f7807dd07b18e1d8014c3c4a07d9ce82f7b",
+    "package_occupancy.csv": "116164a4f69952466b83c539c50b880c3b1039b548d183e6d1883052a563cf66",
+    "candidate_handoff.py": "3998187f7a0dbc5e590c0a0c3320c545cb099ffc5b33c769c542929ad7055f63",
+    "capture_motion.py": "cd142a59633a5ae0bc3a4f68e5eab022c05df9b237a20d7f0171e05c1787fcb5",
+    "magnets.py": "145a9a08da7a894874ee238a08e3bdb2585d2d355ff6b90fae80acb00d7283f4"
+  },
+  "nominal_projection_mm": 0.018000000000007788,
+  "individual_axial_allowance_mm": 0.008,
+  "initial_gap_mm": [
+    0.55,
+    1.0,
+    1.5
+  ],
+  "lateral_mm": [
+    0.15,
+    0.35
+  ],
+  "tilt_deg": [
+    -1.0,
+    1.0
+  ],
+  "roll_deg": [
+    -5.0,
+    5.0
+  ],
+  "field_gain_cases": [
+    [
+      0.9,
+      0.95,
+      0.85
+    ],
+    [
+      0.9,
+      0.95,
+      1.15
+    ],
+    [
+      0.9,
+      1.05,
+      0.85
+    ],
+    [
+      0.9,
+      1.05,
+      1.15
+    ],
+    [
+      1.1,
+      0.95,
+      0.85
+    ],
+    [
+      1.1,
+      0.95,
+      1.15
+    ],
+    [
+      1.1,
+      1.05,
+      0.85
+    ],
+    [
+      1.1,
+      1.05,
+      1.15
+    ]
+  ],
+  "scope": "Controlled quasi-static magnetic approach to 0.15 mm guide handoff",
+  "tested": 768,
+  "handoffs": 768,
+  "worst_mismatch_mm": 0.011487006933437668,
+  "min_clearance_mm": 0.09766302222052707,
+  "controls": {
+    "no_pull_in": 32
+  }
+}

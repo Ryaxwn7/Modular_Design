@@ -1,0 +1,14 @@
+urdf_link,solidworks_instance,solid_count,geometry_check,volume_mm3,com_error_mm,rotation_max_error,x_mm,y_mm,z_mm,origin_radius_mm
+base_link,OE_Body_sphere-1,1,sphere,71518.8149079,5.91274782713E-16,0,0,0,0,0
+leg_1_upper,OE_Upper_cylinder-1,1,cylinder_two_caps,6471.68086639,1.81444688607E-15,0,0,0,25.75,25.75
+leg_1_lower,OE_Lower_cylinder-1,1,cylinder_two_caps,16179.202166,5.31932292919E-16,0,0,0,46.35,46.35
+leg_1_dock_frame,OE_Port_frame-1,0,three_positive_axes,0,0,0,0,0,99.91,99.91
+leg_2_upper,OE_Upper_cylinder-2,1,cylinder_two_caps,6471.68086639,3.50998776589E-15,0,24.27733278,0,-8.583333299,25.7499999501
+leg_2_lower,OE_Lower_cylinder-2,1,cylinder_two_caps,16179.202166,5.31932292919E-16,0,43.6991990383,0,-15.4499999608,46.3499999501
+leg_2_dock_frame,OE_Port_frame-2,0,three_positive_axes,0,0,0,94.1960513099,0,-33.3033332816,99.9099999501
+leg_3_upper,OE_Upper_cylinder-3,1,cylinder_two_caps,6471.68086639,1.81444688607E-15,0,-12.13866639,21.024786935,-8.583333299,25.7499999594
+leg_3_lower,OE_Lower_cylinder-3,1,cylinder_two_caps,16179.202166,5.31932292919E-16,0,-21.8495995125,37.8446165074,-15.4499999608,46.3499999594
+leg_3_dock_frame,OE_Port_frame-3,0,three_positive_axes,0,0,0,-47.0980256311,81.5761733957,-33.3033332816,99.9099999594
+leg_4_upper,OE_Upper_cylinder-4,1,cylinder_two_caps,6471.68086639,3.50998776589E-15,0,-12.13866639,-21.024786935,-8.583333299,25.7499999594
+leg_4_lower,OE_Lower_cylinder-4,1,cylinder_two_caps,16179.202166,5.31932292919E-16,0,-21.8495995125,-37.8446165074,-15.4499999608,46.3499999594
+leg_4_dock_frame,OE_Port_frame-4,0,three_positive_axes,0,0,0,-47.0980256311,-81.5761733957,-33.3033332816,99.9099999594

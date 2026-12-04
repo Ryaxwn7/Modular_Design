@@ -43,7 +43,7 @@ class HeadSweep(AssemblySweep):
         return super().full_roll_gap(rotor_id, fixed_id, rotor_pose, fixed_pose, fixed_solid)
 
 
-def inventory(native):
+def inventory(native,candidate=None):
     labels, old, _, info = inspect_sources(native)
     m = RobotModel((RUN / "generate/robot.urdf").read_bytes())
     home = forward(m, np.zeros(8))
@@ -88,7 +88,21 @@ def inventory(native):
         parts.append(part(name, n, f, local))
     cutoff = len(parts)
     fingerprint = input_fingerprint()
-    new = load()
+    new = load(candidate)
+    if candidate:
+        from check_stroke import drive_manifest
+        journal=drive_manifest(candidate)
+        with journal.open() as f:
+            groups={r["part"]:r["group"] for r in csv.DictReader(f)}
+        def verify_candidate():
+            for item in candidate.values():
+                if hashlib.sha256((HERE.parent/item["path"]).read_bytes()).hexdigest()!=item["sha256"]:
+                    raise ValueError("Candidate geometry changed: "+item["path"])
+        verify_candidate()
+        for name,item in candidate.items():
+            shape=placed(read_servo(HERE.parent/item["path"])[0],np.eye(3),np.array([0.,0.,-FACE]))
+            group=groups[name] if name in groups else new[name][1]
+            new[name]=(shape,group,None)
     for n in range(1, 5):
         for nm, (shape, g, _) in new.items():
             if active(g, 0.0):
@@ -159,7 +173,11 @@ def inventory(native):
     def verify_inputs():
         if input_fingerprint() != fingerprint or bus_fingerprint != bus_hash():
             raise RuntimeError("Head or loom components changed during continuous motion check")
+        if candidate:
+            verify_candidate()
     inputs = dict(native_source=info, head_sha256=fingerprint, bus_parts_sha256=bus_fingerprint)
+    if candidate:
+        inputs["candidate_parts"]=candidate
     return sweep, yaw_pairs, pitch_pairs, stages, inputs, verify_inputs
 
 

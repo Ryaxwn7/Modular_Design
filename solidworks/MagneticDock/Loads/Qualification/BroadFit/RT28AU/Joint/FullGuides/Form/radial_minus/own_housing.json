@@ -1,0 +1,45 @@
+{
+  "engaged_stops": 91,
+  "upper_thrust_N": 39.38291079870884,
+  "lower_thrust_N": 0.0,
+  "max_loaded_mesh_projection_mm": 0.005579628034080271,
+  "applied_wrench": [
+    0.0,
+    0.0,
+    39.382910798708835,
+    126.46189034396298,
+    191.14198356237787,
+    0.0
+  ],
+  "requested_wrench": [
+    0.0,
+    0.0,
+    39.38291079870885,
+    126.46207165594983,
+    191.14205554028814,
+    0.0
+  ],
+  "profile": "radial_minus",
+  "min_loaded_seat_displacement_mm": 0.0036648099114056647,
+  "max_loaded_seat_displacement_mm": 0.014685319354078862,
+  "scope": "Own welded housing loaded through front face, thrust seats and active plunger guide bores. Both pin reactions and their bearing couples are included.",
+  "recovery_error_mm": 2.42861286636753e-17,
+  "receiver": {
+    "peak_MPa": 2609.367031460166,
+    "element": 44564,
+    "point_mm": [
+      -4.818505218497,
+      3.500848962654,
+      52.965
+    ]
+  },
+  "back_and_weld": {
+    "peak_MPa": 379.94974828058184,
+    "element": 82057,
+    "point_mm": [
+      2.8241708891780006,
+      -2.050404542699,
+      52.835
+    ]
+  }
+}

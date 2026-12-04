@@ -1,0 +1,167 @@
+{
+  "profiles": [
+    {
+      "profile": "flat",
+      "recorded_MPa": 1045.7331164573004,
+      "replayed_MPa": 1045.7331164573004,
+      "recorded_xyz": [
+        4.591320555377357,
+        3.4338005689257245,
+        53.193053143751094
+      ],
+      "replayed_xyz": [
+        4.591320555377357,
+        3.4338005689257245,
+        53.193053143751094
+      ],
+      "recorded_element": 5629,
+      "replayed_element": 5629,
+      "replay_at_recorded_element_MPa": 1045.7331164573004
+    },
+    {
+      "profile": "tangent_plus",
+      "recorded_MPa": 1229.4164406933976,
+      "replayed_MPa": 1229.4164406933974,
+      "recorded_xyz": [
+        4.591320555377357,
+        3.4338005689257245,
+        53.193053143751094
+      ],
+      "replayed_xyz": [
+        4.591320555377357,
+        3.4338005689257245,
+        53.193053143751094
+      ],
+      "recorded_element": 5629,
+      "replayed_element": 5629,
+      "replay_at_recorded_element_MPa": 1229.4164406933974
+    },
+    {
+      "profile": "tangent_minus",
+      "recorded_MPa": 1001.5667114276158,
+      "replayed_MPa": 1001.5667114276159,
+      "recorded_xyz": [
+        3.5643535330614746,
+        1.711578187331892,
+        53.149
+      ],
+      "replayed_xyz": [
+        3.5643535330614746,
+        1.711578187331892,
+        53.149
+      ],
+      "recorded_element": 769,
+      "replayed_element": 769,
+      "replay_at_recorded_element_MPa": 1001.5667114276159
+    },
+    {
+      "profile": "radial_plus",
+      "recorded_MPa": 907.5144658585155,
+      "replayed_MPa": 907.5144658585155,
+      "recorded_xyz": [
+        3.5643535330614746,
+        1.711578187331892,
+        53.149
+      ],
+      "replayed_xyz": [
+        3.5643535330614746,
+        1.711578187331892,
+        53.149
+      ],
+      "recorded_element": 769,
+      "replayed_element": 769,
+      "replay_at_recorded_element_MPa": 907.5144658585155
+    },
+    {
+      "profile": "radial_minus",
+      "recorded_MPa": 1276.6940045528652,
+      "replayed_MPa": 1276.6940045528654,
+      "recorded_xyz": [
+        4.591320555377357,
+        3.4338005689257245,
+        53.193053143751094
+      ],
+      "replayed_xyz": [
+        4.591320555377357,
+        3.4338005689257245,
+        53.193053143751094
+      ],
+      "recorded_element": 5629,
+      "replayed_element": 5629,
+      "replay_at_recorded_element_MPa": 1276.6940045528654
+    },
+    {
+      "profile": "crown_plus",
+      "recorded_MPa": 1113.8469459188855,
+      "replayed_MPa": 1113.8469459188855,
+      "recorded_xyz": [
+        4.632715880172794,
+        3.4114754170833463,
+        53.210315273647076
+      ],
+      "replayed_xyz": [
+        4.632715880172794,
+        3.4114754170833463,
+        53.210315273647076
+      ],
+      "recorded_element": 1107,
+      "replayed_element": 1107,
+      "replay_at_recorded_element_MPa": 1113.8469459188855
+    },
+    {
+      "profile": "crown_minus",
+      "recorded_MPa": 1053.2184749351538,
+      "replayed_MPa": 1053.218474935154,
+      "recorded_xyz": [
+        4.966969579072038,
+        2.893283603160042,
+        53.20281902070871
+      ],
+      "replayed_xyz": [
+        4.966969579072038,
+        2.893283603160042,
+        53.20281902070871
+      ],
+      "recorded_element": 16810,
+      "replayed_element": 16810,
+      "replay_at_recorded_element_MPa": 1053.218474935154
+    },
+    {
+      "profile": "hollow_plus",
+      "recorded_MPa": 1342.5493816048222,
+      "replayed_MPa": 1342.5493816048224,
+      "recorded_xyz": [
+        4.591320555377357,
+        3.4338005689257245,
+        53.193053143751094
+      ],
+      "replayed_xyz": [
+        4.591320555377357,
+        3.4338005689257245,
+        53.193053143751094
+      ],
+      "recorded_element": 5629,
+      "replayed_element": 5629,
+      "replay_at_recorded_element_MPa": 1342.5493816048224
+    },
+    {
+      "profile": "hollow_minus",
+      "recorded_MPa": 1347.1618691074118,
+      "replayed_MPa": 1347.161869107412,
+      "recorded_xyz": [
+        3.5643535330614746,
+        1.711578187331892,
+        53.149
+      ],
+      "replayed_xyz": [
+        3.5643535330614746,
+        1.711578187331892,
+        53.149
+      ],
+      "recorded_element": 769,
+      "replayed_element": 769,
+      "replay_at_recorded_element_MPa": 1347.161869107412
+    }
+  ],
+  "disagreements": []
+}

@@ -1,0 +1,442 @@
+{
+  "rotor": "Qualification/BroadFit/RT28AM/limit.step",
+  "back": "Qualification/BroadFit/RT28J/Limit/broadfitworst26_back_body.step",
+  "hub_gap_mm": 0.0275,
+  "patch_radius_mm": 5.686,
+  "patch_width_mm": 0.095,
+  "patch_length_mm": 1.76,
+  "bearing_mesh_mm": 0.055,
+  "flat_tip_outer_radius_min_mm": 5.788,
+  "mating_radial_offset_mm": 0.02,
+  "weld_radii_mm": [
+    6.3,
+    6.74
+  ],
+  "lateral_proof_N": 5.37,
+  "tension_proof_N": 64.0,
+  "formed_receiver": true,
+  "hook_advance_mm": 0.068,
+  "receiver_underside_fillet_mm": 0.09,
+  "receiver_fillet_wall_radius_mm": 5.953,
+  "added_receiver_volume_mm3": 0.036904167396834,
+  "under_head_radius_mm": 0.08,
+  "added_outer_shoulder_mm3": {
+    "nominal": 0.06293027560084496,
+    "limit": 0.06163878350700358
+  },
+  "outer_shoulder_extension_mm": 0.024,
+  "entry_radius_mm": 5.948,
+  "entry_floor_mm": 52.985,
+  "entry_removed_mm3": 0.25215132915869987,
+  "rim_laser_weld": "Qualification/BroadFit/RT28J/Nominal/revised_rim_laser_weld.step",
+  "nominal_back": "Qualification/BroadFit/RT28J/Nominal/broadfit26_back_body.step",
+  "additional_fused_parent_volume_mm3": 0.4179417786703148,
+  "rim_input_sha256": {
+    "model.json": "e6b323e9a470bfe96ef8853bb56ccd9141831e1119d55a39a66693f371768256",
+    "broadfitworst26_rim_laser_weld.step": "698bd9d727456b7b714d0a94da4379272ee5837ed2f2cecbe3f5e4044ca1a866",
+    "rim_fusion.py": "5d76efeb2b09ac28b3e6cbf380160720eaeafa76adff14ee7bcf8ecbc05e7a0d",
+    "broadfitworst26_back_body.step": "e408285ea7f9dfc76c71deefe555548c59b6351ee52c9cef805f95f075112aff",
+    "broadfit26_back_body.step": "5dc58ef14e45d035fe1e59e3774cf684021398f2ea15b8a162e8359c9131057b",
+    "broadfitworst26_hub_plug_weld_1.step": "d29cdd3c9acd64964cb6596c442d0b94e8c6adf4d49829532501f9077f8d4531",
+    "broadfitworst26_hub_plug_weld_2.step": "5e908dfc688c93908f2f0dbf6675dda347e0eeb93b1b3f6843b840c5c74c08b4",
+    "broadfitworst26_hub_plug_weld_3.step": "2c0fb60d6ab76e0cfb0bccf15101ddfcba2207daf82d45bc1de92526536ecc91",
+    "broadfitworst26_hub_plug_weld_4.step": "360ff2760770d2b5633fc845b6ead2df88008c350f140f6b1e0f6b066a094cab",
+    "broadfitworst26_hub_plug_weld_5.step": "e074443c3d675e2fa28946e57818898dc88429a7db7ecd9e046b8385315fa831",
+    "broadfitworst26_hub_plug_weld_6.step": "34be8d226929c2fd1825c97f69c3f19135821c33d488cb211ce415ff3edbefad"
+  },
+  "tip_cam_clearance": {
+    "start_r_mm": 5.5,
+    "full_depth_r_mm": 5.585,
+    "depth_mm": 0.04,
+    "solids": {
+      "nominal": {
+        "top_z_mm": 53.618,
+        "outer_z_mm": 53.578,
+        "removed_mm3": 0.09959461392947944,
+        "input_sha256": "3a751ea09c7a749fd94cc89d042071134756ead3ff7bb764ba5f7d7889f12c16"
+      },
+      "limit": {
+        "top_z_mm": 53.61200000000002,
+        "outer_z_mm": 53.572000000000024,
+        "removed_mm3": 0.0976471470216076,
+        "input_sha256": "c146119a4cfe56a2cb546a7d234500e062c76494738c59afb257adf06c5f4037"
+      }
+    }
+  },
+  "perimeter_seam": {
+    "inner_radius_mm": 6.3,
+    "original_outer_radius_mm": 6.61,
+    "models": {
+      "back": {
+        "outer_radius_mm": 6.74,
+        "additional_fused_stock_mm3": 0.817835107545756
+      },
+      "nominal_back": {
+        "outer_radius_mm": 6.8,
+        "additional_fused_stock_mm3": 1.2006695883121985
+      }
+    },
+    "input_sha256": {
+      "Qualification\\BroadFit\\RT28I\\model.json": "bbf1b56558ab4c47a17946652b5dfd152606ac934a91d17bb5348563276b1bb6",
+      "Qualification\\BroadFit\\RT28E\\Rim030\\revised_rim_laser_weld.step": "9f8c11edc8a139b4b7c87067d82102338e7e45b7e9ecf35d7990a4a729560202",
+      "Qualification\\BroadFit\\RT28I\\receiver_plate.step": "70bba1e3fe36caf0d45fd8f87acd10526d1a4955bcb41442977206709a170e26",
+      "Qualification\\BroadFit\\perimeter_seam.py": "2767aff6b0edef4a293d99ca000d1d307752fbc2d75c5acd707bde0210a1511b",
+      "Qualification\\BroadFit\\RT28E\\Rim030\\broadfitworst26_back_body.step": "9e8e4bdd82f44f3207196e427b3fcc179a220bbba5bdfb5f2e86b2acb8d9f655",
+      "Qualification\\BroadFit\\RT28E\\Rim030\\broadfitworst26_hub_plug_weld_1.step": "d29cdd3c9acd64964cb6596c442d0b94e8c6adf4d49829532501f9077f8d4531",
+      "Qualification\\BroadFit\\RT28E\\Rim030\\broadfitworst26_hub_plug_weld_2.step": "5e908dfc688c93908f2f0dbf6675dda347e0eeb93b1b3f6843b840c5c74c08b4",
+      "Qualification\\BroadFit\\RT28E\\Rim030\\broadfitworst26_hub_plug_weld_3.step": "2c0fb60d6ab76e0cfb0bccf15101ddfcba2207daf82d45bc1de92526536ecc91",
+      "Qualification\\BroadFit\\RT28E\\Rim030\\broadfitworst26_hub_plug_weld_4.step": "360ff2760770d2b5633fc845b6ead2df88008c350f140f6b1e0f6b066a094cab",
+      "Qualification\\BroadFit\\RT28E\\Rim030\\broadfitworst26_hub_plug_weld_5.step": "e074443c3d675e2fa28946e57818898dc88429a7db7ecd9e046b8385315fa831",
+      "Qualification\\BroadFit\\RT28E\\Rim030\\broadfitworst26_hub_plug_weld_6.step": "34be8d226929c2fd1825c97f69c3f19135821c33d488cb211ce415ff3edbefad",
+      "Qualification\\BroadFit\\RT28E\\Rim030\\broadfit26_back_body.step": "fc41b65e3afb3e8b450de88e8eb530adbb4cc15a307e7ba21befd207f42a341b"
+    }
+  },
+  "follower_recess_fillet": {
+    "radius_mm": 0.1,
+    "pocket_depth_mm": 0.121,
+    "angles_deg": [
+      43.10000000000562,
+      48.89999999999873,
+      163.10000000000437,
+      168.9000000000018,
+      283.0999999999959,
+      288.8999999999974
+    ],
+    "added_volume_mm3": 0.001597803591018021,
+    "source_sha256": "70bba1e3fe36caf0d45fd8f87acd10526d1a4955bcb41442977206709a170e26"
+  },
+  "reinforced_shanks": {
+    "nominal": {
+      "radial_increase_mm": 0.04,
+      "original_stem_mm": 5.505,
+      "fillet_mm": 0.08,
+      "blend_start_z_mm": 52.74,
+      "blend_end_z_mm": 53.02,
+      "added_volume_mm3": 0.11619594020120161,
+      "parent_sha256": "ebe036cd5b8ee789b812aed1136e4b80ece2e223acb97713226ffc763243a500"
+    },
+    "limit": {
+      "radial_increase_mm": 0.04,
+      "original_stem_mm": 5.5,
+      "fillet_mm": 0.08,
+      "blend_start_z_mm": 52.74,
+      "blend_end_z_mm": 53.02,
+      "added_volume_mm3": 0.11609084135201542,
+      "parent_sha256": "4f289ee0bcb5aee993a7a5e37b110d3fc0531b2637c3b05b2bba9498cb630f70"
+    },
+    "cam_clearance_blank": {
+      "radial_increase_mm": 0.04,
+      "original_stem_mm": 5.505,
+      "fillet_mm": 0.08,
+      "blend_start_z_mm": 52.74,
+      "blend_end_z_mm": 53.02,
+      "added_volume_mm3": 0.11619593894648261,
+      "parent_sha256": "95b84ff643015bb8381152b163bbcd79bee0ad2415d205c8d6082c047d90995c"
+    }
+  },
+  "upper_hook_rib": {
+    "nominal": {
+      "rib_volume_mm3": 0.08408581964170736,
+      "roof_z_mm": 53.678,
+      "radial_limits_mm": [
+        5.23,
+        5.4,
+        5.54,
+        5.589
+      ],
+      "half_width_deg": 12.0,
+      "angular_blend_start_deg": 9.0,
+      "stock_above_finished_roof_mm": 0.0,
+      "source_sha256": "41d98c8a314ac51f08292b4217fea1cff3cfd533003c1e6c03d35301a2d80385"
+    },
+    "limit": {
+      "rib_volume_mm3": 0.08551167547572547,
+      "roof_z_mm": 53.672,
+      "radial_limits_mm": [
+        5.23,
+        5.4,
+        5.54,
+        5.589
+      ],
+      "half_width_deg": 12.0,
+      "angular_blend_start_deg": 9.0,
+      "stock_above_finished_roof_mm": 0.0,
+      "source_sha256": "63c8246cbec61173001c5e75d3dc20b34c08a715eaaa159d406ba55a0f385b9b"
+    },
+    "rib_stock": {
+      "rib_volume_mm3": 0.09282307872677364,
+      "roof_z_mm": 53.678,
+      "radial_limits_mm": [
+        5.23,
+        5.4,
+        5.54,
+        5.589
+      ],
+      "half_width_deg": 12.0,
+      "angular_blend_start_deg": 9.0,
+      "stock_above_finished_roof_mm": 0.00999999999999801,
+      "source_sha256": "41d98c8a314ac51f08292b4217fea1cff3cfd533003c1e6c03d35301a2d80385"
+    }
+  },
+  "rotor_model_sha256": "1ea2d333975684909361bd6121b16e495748e4949147e13467a4365b7e62b3b2",
+  "hook_face_grind": {
+    "nominal": {
+      "removed_mm3": 0.004420865187046985,
+      "finished_plane_z_mm": 53.2965,
+      "runout_radii_mm": [
+        5.627,
+        5.657
+      ],
+      "source_sha256": "1b5a0559274a5e1bef01b638320d7bec7817f5b37f42435e8cd04bc668b97d63"
+    },
+    "limit": {
+      "removed_mm3": 0.0042642127282483955,
+      "finished_plane_z_mm": 53.2965,
+      "runout_radii_mm": [
+        5.627,
+        5.657
+      ],
+      "source_sha256": "eea0666cc1a0c1623e763663836bc837c17b05dc7ea2cb80fe8183595ca0102e"
+    },
+    "rib_stock": {
+      "removed_mm3": 0.0044083814085631445,
+      "finished_plane_z_mm": 53.2965,
+      "runout_radii_mm": [
+        5.627,
+        5.657
+      ],
+      "source_sha256": "e2d2dd37123974f868a78216be1094b6f8fa7797a30e00c18841aacb7a9ec633"
+    }
+  },
+  "cap": "Qualification/BroadFit/RT28AL/receiver_plate.step",
+  "lip_thickness_mm": 0.4059999999999988,
+  "face_dimensions": {
+    "clock_deg": [
+      33.0,
+      153.0,
+      273.0
+    ],
+    "coefficients": [
+      0.00036598210529267816,
+      0.005748187948786713,
+      -0.0011580364706732862,
+      0.031917255635726505,
+      -0.002163898760660982,
+      0.0015289554871772658
+    ],
+    "crown_mm": -0.003,
+    "radial_fade_mm": [
+      5.831,
+      5.948
+    ],
+    "uniform_allowance_mm": 0.013295938110231467,
+    "removed_mm3": 0.061557985422751926,
+    "end_relief": {
+      "start_deg": 6.0,
+      "full_depth_deg": 11.5,
+      "depth_mm": 0.018
+    }
+  },
+  "machined_release_clearance": {
+    "axial_mm": 0.015,
+    "source_plane_z_mm": 53.136,
+    "full_radial_limit_mm": 5.831,
+    "fade_radial_limit_mm": 5.948
+  },
+  "release_cutter_exit": {
+    "radius_mm": 5.948,
+    "z_mm": 53.0752803989155,
+    "slope": -2.8735244660769452,
+    "cutter_floor_z_mm": 53.021,
+    "radial_blend_start_mm": 5.831,
+    "follows_stock_radius_mm": 0.09
+  },
+  "finished_throat": {
+    "radius_mm": 5.655,
+    "zmin_mm": 53.105,
+    "zmax_mm": 53.58,
+    "angular_intervals_deg": [
+      [
+        0,
+        60
+      ],
+      [
+        120,
+        180
+      ],
+      [
+        240,
+        300
+      ]
+    ],
+    "volume_removed_mm3": 0.05525748416270915,
+    "loss_per_mouth_pair_mm3": [
+      0.01847388912356962,
+      0.018475115414567256,
+      0.01830847962457227
+    ],
+    "source_sha256": "eee9d3b29b9dc256e7d33f0b8865df3ce758ce30c0802de38121fc8e963dd025"
+  },
+  "receiver_edge_max_mm": 5.512,
+  "inner_bearing": {
+    "receiver_floor_mm": 53.154,
+    "hook_floor_mm": 53.2965,
+    "receiver_edge_mm": 4.341,
+    "hook_arc_deg": [
+      -11.2,
+      11.2
+    ],
+    "receiver_arc_deg": [
+      16.0,
+      44.0
+    ],
+    "machined_hub_track": true,
+    "reinforced": false,
+    "parts": {
+      "nominal": {
+        "added_mm3": 0.4219498763922722,
+        "source_sha256": "10819692811271fdeb00d6f7bed025ca98234ab827685759d6757e51900f6395"
+      },
+      "limit": {
+        "added_mm3": 0.4223828470699367,
+        "source_sha256": "431a0ff2dc2f8d868e815cdab0fae1047dffeee23d2d9170d6e9a40eaa0e7f5f"
+      },
+      "rib_stock": {
+        "added_mm3": 0.4219162238275409,
+        "source_sha256": "d8f0a5f9a60e8b29f6f0feff9dfcc73cd55ebf275aabf6679e2c746184329786"
+      },
+      "receiver_plate.step": {
+        "added_mm3": 0.3426658230309769,
+        "source_sha256": "aa3326a188483b1bb71835ae50f9d01a7891d736d3593c871becdf19860e6e2b",
+        "hub_track_removed_mm3": 1.9278134635612076
+      },
+      "Blank\\receiver_plate.step": {
+        "added_mm3": 0.34266582836858106,
+        "source_sha256": "8550d1b6a922884a2957a3f3422868e1e922a9b5d0c079e56ca42162266245f4",
+        "hub_track_removed_mm3": 1.9278131372759546
+      }
+    },
+    "inward_extension_mm": 0.16,
+    "circumferential_relief": {
+      "center_deg": 33.0,
+      "start_deg": 4.5,
+      "end_deg": 11.0,
+      "depth_mm": 0.012,
+      "central_removal_mm": 0.0005,
+      "parts": {
+        "receiver_plate.step": {
+          "removed_mm3": 0.011966787317753358,
+          "source_sha256": "05796c64a3542c7076dc8903357ddd1270b73c9fb2e2e7bb24dcaaba469873e8"
+        },
+        "Blank/receiver_plate.step": {
+          "removed_mm3": 0.011961119150178945,
+          "source_sha256": "5ee4c6f3bfb6b7fb16f08a3c77eb13176c0c27fc29ffe3e3a0395bfd7051f262"
+        }
+      }
+    }
+  },
+  "compression_jaw": {
+    "side": "inner",
+    "angles_deg": [
+      -12.5,
+      -1.5
+    ],
+    "nominal_face_z_mm": 52.854000000000006,
+    "limit_face_z_mm": 52.85,
+    "channel_deg": [
+      -13.65,
+      25.65
+    ],
+    "channel_radii_mm": [
+      3.925,
+      4.5
+    ],
+    "parts": {
+      "nominal": {
+        "added_mm3": 0.3674756428910655,
+        "source_sha256": "f8d767478676d2293db508a2e29030cbd7f7982fa1bec356bf1054d4bf509377"
+      },
+      "limit": {
+        "added_mm3": 0.3646985495352659,
+        "source_sha256": "f827f103dd0a3bd71c2130e63d8424c1d9b8b962136fb123310ff44d47a86a93"
+      },
+      "rib_stock": {
+        "added_mm3": 0.3674759354883008,
+        "source_sha256": "e4c1a2aad36b50642f75f06d7122f80681e42833cef9141c0af109a34ae06a1b"
+      },
+      "receiver_plate.step": {
+        "removed_mm3": 0.44427330866204784,
+        "source_sha256": "da18e2f2edb3514bd54b967cd2a80d23250c76be3ac248e0f7d673c150f9bfe2"
+      },
+      "Blank/receiver_plate.step": {
+        "removed_mm3": 0.4442828868484412,
+        "source_sha256": "0ef3bf2f06f16887c97bbed47593b38cd054c5e6a7e0de3d1e8ae9ee4c185449"
+      }
+    }
+  },
+  "broad_outer_seat": {
+    "stem_nominal_radius_mm": 5.416,
+    "stem_limit_radius_mm": 5.411,
+    "receiver_toe_radius_mm": 5.512,
+    "receiver_toe_height_mm": 53.145,
+    "hook_root_radius_mm": 0.075,
+    "parts": {
+      "nominal": {
+        "removed_mm3": 1.0367705339683475,
+        "source_sha256": "9054711b0bdc1b4f480af0aa950c454d76bb5366084aef5e169e742bf4615618"
+      },
+      "limit": {
+        "removed_mm3": 1.0268678541895007,
+        "source_sha256": "d8386d761288530d430382daddeda27ea39c4e013209e637ecd855e477748f89"
+      },
+      "rib_stock": {
+        "removed_mm3": 1.0367318018556553,
+        "source_sha256": "d318cd943e3eb718e84007e20cb91e1aa34477d5b289f3cbde4c1a1a0fa7a08f"
+      },
+      "receiver_plate.step": {
+        "added_mm3": 0.5037428384138849,
+        "source_sha256": "de6fd6756af69eb641ec7fb721e689857bc4fa0bf9610f254024a25c1786f15a"
+      },
+      "Blank/receiver_plate.step": {
+        "added_mm3": 0.50373952708199,
+        "source_sha256": "d3f3921d197b987c71bd7819695c4679518662e695354aa92bd124fc5665a808"
+      }
+    }
+  },
+  "outer_face_relief": {
+    "center_deg": 33.0,
+    "center_remove_mm": 0.009,
+    "additional_end_relief_mm": 0.02,
+    "flat_half_angle_deg": 3.5,
+    "full_relief_half_angle_deg": 10.0,
+    "parts": {
+      "receiver_plate.step": {
+        "removed_mm3": 0.052288558454094414,
+        "source_sha256": "fa1e7306732aef286a1bf6b8d86901431f6e2756c9fb29f55472f86e1c35a478"
+      },
+      "Blank/receiver_plate.step": {
+        "removed_mm3": 0.05327666077835147,
+        "source_sha256": "7807f43182c66a3292ce0fb2552e5167f9fd5620e4a25e5c32f0dded0936d72c"
+      }
+    }
+  },
+  "outer_hook_edge_relief": {
+    "start_radius_mm": 5.575,
+    "full_radius_mm": 5.811,
+    "depth_mm": 0.012,
+    "parts": {
+      "nominal": {
+        "removed_mm3": 0.014225070835035325,
+        "source_sha256": "ee21d90d64f75f10857845edde5b139f1496290b26a8c7b73ba6999aaef593ad"
+      },
+      "limit": {
+        "removed_mm3": 0.013657146723389246,
+        "source_sha256": "a7c7e882774b0700aa0e80fd6f7dbc12a2fba8834223b27af78de8f39d384cc0"
+      },
+      "rib_stock": {
+        "removed_mm3": 0.014229330737112633,
+        "source_sha256": "906d2bb35af6875cc78e675b8f381afdb018eebe0dd85a7bbdd925c260b2d38f"
+      }
+    }
+  }
+}

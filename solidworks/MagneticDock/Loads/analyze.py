@@ -27,7 +27,7 @@ def rotation(deg: float) -> np.ndarray:
     return np.array([[c,-s,0], [s,c,0], [0,0,1.]])
 
 
-def mass_estimate(cfg: dict) -> tuple:
+def mass_estimate(cfg: dict, geometry_csv=GEO/"geometry.csv", drive_csv=DRIVE/"drive.csv", output=HERE) -> tuple:
     _, base_kg, base_com, ports, report, _ = input_data()
     gram = base_kg * 1000
     first = gram * base_com
@@ -39,9 +39,9 @@ def mass_estimate(cfg: dict) -> tuple:
         m = float(r["aluminum_variant_g"])
         gram -= m
         first -= m*np.array([float(r[f"neutral_center_{k}_mm"]) for k in "xyz"])
-    with (GEO / "geometry.csv").open() as f:
+    with geometry_csv.open() as f:
         parts = list(csv.DictReader(f))
-    with (DRIVE / "drive.csv").open() as f:
+    with drive_csv.open() as f:
         parts.extend(csv.DictReader(f))
     with ELEC.open(encoding="utf-8-sig") as f:
         parts.extend(csv.DictReader(f))
@@ -115,7 +115,7 @@ def mass_estimate(cfg: dict) -> tuple:
         for port in ports: first+=dm*(port[:3,:3]@local+port[:3,3])
     # All four local heads can be in different states; triangle inequality on first moments.
     stroke_com_bound = 4 * (np.linalg.norm(active_delta)+extra_motion)/gram
-    table(HERE/"head_mass.csv",ledger)
+    table(output/"head_mass.csv",ledger)
     return gram/1000, first/gram, ports, mp, stroke_com_bound, first_head/mp
 
 
@@ -221,9 +221,10 @@ def response(f: np.ndarray, m: np.ndarray, cfg: dict, uncertainty: float) -> dic
     }
 
 
-def run() -> None:
-    cfg=json.loads((HERE/"assumptions.json").read_text())
-    mass, com, ports, head_g, com_uncertainty, local_com = mass_estimate(cfg)
+def run(geometry_csv=GEO/"geometry.csv",drive_csv=DRIVE/"drive.csv",assumptions=HERE/"assumptions.json",output=HERE) -> None:
+    output.mkdir(exist_ok=True,parents=True)
+    cfg=json.loads(assumptions.read_text())
+    mass, com, ports, head_g, com_uncertainty, local_com = mass_estimate(cfg,geometry_csv,drive_csv,output)
     direction, chord = sphere(cfg["angular_step_deg"])
     result=[]; cuts=[]
     for case, count in (("two_module",1),("three_module",2),("four_module",3)):
@@ -250,10 +251,10 @@ def run() -> None:
                                              **dict(zip(("Fx_N","Fy_N","Fz_N"),F[i],strict=True)),
                                              **dict(zip(("Mx_Nmm","My_Nmm","Mz_Nmm"),M[i],strict=True)))
             result.extend(best.values())
-    table(HERE/"port_strength.csv",[r for r in result if r["case"]!="three_module"])
-    table(HERE/"cut_frames.csv",[r for r in cuts if r["case"]!="three_module"])
-    table(HERE/"chain_middle_strength.csv",[r for r in result if r["case"]=="three_module"])
-    table(HERE/"chain_middle_frames.csv",[r for r in cuts if r["case"]=="three_module"])
+    table(output/"port_strength.csv",[r for r in result if r["case"]!="three_module"])
+    table(output/"cut_frames.csv",[r for r in cuts if r["case"]!="three_module"])
+    table(output/"chain_middle_strength.csv",[r for r in result if r["case"]=="three_module"])
+    table(output/"chain_middle_frames.csv",[r for r in cuts if r["case"]=="three_module"])
     checks=[]
     for factor in (1.,cfg["load_factor"]):
         for j,name in enumerate(("Fx","Fy","Fz","Mx","My","Mz")):
@@ -261,15 +262,15 @@ def run() -> None:
                 w=np.zeros(6);w[j]=sign*factor*(8 if j<3 else 52)
                 v=response(w[None,:3],w[None,3:],cfg,cfg["center_uncertainty_mm"])
                 checks.append(dict(axis=name,factor=factor,sign=sign,**{n:float(x[0]) for n,x in v.items()}))
-    table(HERE/"coupon_strength.csv",checks)
-    inputs=[GEO/"geometry.csv",DRIVE/"drive.csv",ELEC,GEO/"poses.json",HERE/"assumptions.json",HERE/"tube_material.json",
+    table(output/"coupon_strength.csv",checks)
+    inputs=[geometry_csv,drive_csv,ELEC,GEO/"poses.json",assumptions,HERE/"tube_material.json",
             BASE/"load_inputs.json",GEO/"ModifiedTube/lower_tube.step",GEO/"tolerance_stack.csv"]
     if BUS.is_file(): inputs.append(BUS)
     info={"revised_mass_g":mass*1000,"revised_com_mm":com.tolist(),"one_head_g":head_g,
           "one_head_face_com_mm":local_com.tolist(),"active_passive_com_shift_bound_mm":com_uncertainty,
           "all_attitude_peak_upper_multiplier":1/(1-chord),
           "source_sha256":{p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in inputs}}
-    (HERE/"mass_and_inputs.json").write_text(json.dumps(info,indent=2)+"\n",encoding="utf-8")
+    (output/"mass_and_inputs.json").write_text(json.dumps(info,indent=2)+"\n",encoding="utf-8")
     print(f"Mass {mass*1000:.6f} g; head {head_g:.6f} g; {len(result)} envelopes")
 
 

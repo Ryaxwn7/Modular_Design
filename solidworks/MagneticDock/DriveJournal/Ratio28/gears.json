@@ -1,0 +1,30 @@
+{
+  "external_teeth": [
+    13,
+    51
+  ],
+  "external_module_mm": 0.09,
+  "internal_teeth": [
+    12,
+    87
+  ],
+  "internal_module_mm": 0.12,
+  "compound_per_cam": 7.25,
+  "motor_pinion_per_cam": -28.442307692307693,
+  "sector_pitch_radius_mm": 5.22,
+  "shaft_centers_mm": [
+    2.88,
+    4.5
+  ],
+  "minimum_motor_pinion_radial_stock_mm": 0.08599999999999997,
+  "theoretical_contact_ratios": [
+    1.2023586259359715,
+    1.3087427223276074
+  ],
+  "continuous_capacity_Nmm": 10.353000000000002,
+  "geometry": {
+    "ejector_cam_and_sector": "84ed760d0b6233434cdf108563d1671c46d652acd313198965a2eeeea9ccf07c",
+    "compound_51_12": "1fdc6f7d036d75af9f0abbbce2b736b27a22e2e506fbb5b381166eb33b81f6c9",
+    "motor_pinion_13": "56638b9ce566655905d9df2398314ff0a72ac215575c1cecf5a11a9e2fe655e1"
+  }
+}

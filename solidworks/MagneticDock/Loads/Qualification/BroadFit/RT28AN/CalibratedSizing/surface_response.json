@@ -1,0 +1,25 @@
+{
+  "sources": {
+    "inputs.json": "c76038468476635ebf7991ed03dc280b124bc2655bcea7653c49e217c3ee2e3c",
+    "parameters.json": "10cf2a43929df9cf1bd85c362b8aec022824ecd20437335e592c32187bdc8688",
+    "contact_cells.csv": "98d72fbef141ef22b59edefd595f4aad2fc6734200849daca61dca5e88c81b30",
+    "mating_contact.csv": "f38aee8d53bea9cab783b9eec939f5ccd867934d2c5cf733b733941f0bfe5e78",
+    "face_response.py": "26e702964a367cca99b23e8f71eef22e2108ac07d987d412914dc02b2035e5fb",
+    "mating_contact.py": "fb971d5c2b8b8a71476933c0dfda8b806fe793061fc6bd6d5a2985d872499d18"
+  },
+  "cells": 150,
+  "receiver_elements": 1063,
+  "profiles": [
+    "flat",
+    "tangent_plus",
+    "tangent_minus",
+    "radial_plus",
+    "radial_minus",
+    "crown_plus",
+    "crown_minus",
+    "hollow_plus",
+    "hollow_minus"
+  ],
+  "baseline_replayed": true,
+  "scope": "Linearized support state for each baseline error profile and original contact normals. Candidate receiver contours must be manufactured in CAD and fully remeshed for acceptance."
+}

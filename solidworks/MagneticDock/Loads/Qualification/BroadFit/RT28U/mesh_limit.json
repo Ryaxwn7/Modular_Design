@@ -1,0 +1,16 @@
+{
+  "volume_mm3": [
+    26.676157166326373,
+    26.67615778661141
+  ],
+  "centroid_shift_mm": 1.4896850814417703e-07,
+  "faces": 319,
+  "max_face_area_delta_mm2": 1.2138356998980804e-06,
+  "bidirectional_samples": 15284,
+  "maximum_sampled_boundary_distance_mm": 6.908177152470277e-05,
+  "import_tolerance_mm": 1e-06,
+  "sha256": {
+    "limit.step": "431a0ff2dc2f8d868e815cdab0fae1047dffeee23d2d9170d6e9a40eaa0e7f5f",
+    "mesh_limit.step": "1266cbe3580639d085c0230b57c30101d7521318cbbbc800d2f91557b15d0ced"
+  }
+}

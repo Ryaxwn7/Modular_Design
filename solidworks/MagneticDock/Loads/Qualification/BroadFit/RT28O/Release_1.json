@@ -1,0 +1,14 @@
+{
+  "nominal.step": "41d98c8a314ac51f08292b4217fea1cff3cfd533003c1e6c03d35301a2d80385",
+  "receiver_plate.step": "392f2fdeca3e8c6781bacc090a05207f6c0e9d36e39db24b184afa2fa9ce60df",
+  "check_lock_fit.py": "abdc26eb93f64de177d081def33800c271f156cdcf318cfff3f69d4d592d2da7",
+  "seating_at_0p83_mm_lift": {
+    "face_gap_mm": 0.1375525390625,
+    "bracket_mm": [
+      0.1376025390625,
+      0.137646484375
+    ],
+    "nearest_distance_mm": 2.5706957277741106e-05
+  },
+  "face_gap_at_0p70_mm_lift": 0.007552539062500002
+}

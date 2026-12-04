@@ -1,0 +1,21 @@
+{
+  "rays": 1710,
+  "seat_hits_by_site": [
+    492,
+    492,
+    492
+  ],
+  "max_boundary_difference_mm": 6.728129164912389e-11,
+  "witness": {
+    "x_mm": 5.4733963741282645,
+    "y_mm": 1.5912046165341416,
+    "reference_z_mm": 53.02099999993272,
+    "native_z_mm": 53.021
+  },
+  "inputs": {
+    "receiver_plate.step": "6494db3b21bfc17cbd478b56cf71279368963587e718f1c17f1d52546b0aac7c",
+    "RT28AP_verified_native.step": "9e2650ee34873c250ecec9d4e248afdb0b763bc683619256860179788d34b361",
+    "RT28AP_Receiver.SLDPRT": "bc493c2c66f3b8be206f4e3d6db65c3fc2abcba08e43ea10d6b26ff9deba0d44",
+    "check_native_seat.py": "d2527d57ebbf424c61b9028c53e6135a81ff11c6f54acdee2cc5d048b1c48035"
+  }
+}

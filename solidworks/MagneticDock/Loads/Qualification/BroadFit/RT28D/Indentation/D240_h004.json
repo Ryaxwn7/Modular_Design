@@ -1,0 +1,180 @@
+{
+  "elements": 4810,
+  "section_line_load_N_per_mm": 95.1913137331144,
+  "load_unload": [
+    {
+      "load_fraction": 0.125,
+      "peak_depth_mm": 0.00016632603337159323,
+      "depression_relative_to_edges_mm": 0.0001742775300720388,
+      "max_equivalent_plastic_strain": 0.0,
+      "yielded_section_mm2": 0.0,
+      "residual_norm_N_per_mm": 5.386197614729422e-13
+    },
+    {
+      "load_fraction": 0.25,
+      "peak_depth_mm": 0.0003326520667431771,
+      "depression_relative_to_edges_mm": 0.00034855506014406644,
+      "max_equivalent_plastic_strain": 0.0,
+      "yielded_section_mm2": 0.0,
+      "residual_norm_N_per_mm": 6.222409737859156e-13
+    },
+    {
+      "load_fraction": 0.375,
+      "peak_depth_mm": 0.000498978100114761,
+      "depression_relative_to_edges_mm": 0.0005228325902160941,
+      "max_equivalent_plastic_strain": 0.0,
+      "yielded_section_mm2": 0.0,
+      "residual_norm_N_per_mm": 6.942546247685561e-13
+    },
+    {
+      "load_fraction": 0.5,
+      "peak_depth_mm": 0.0006653041334863447,
+      "depression_relative_to_edges_mm": 0.0006971101202881216,
+      "max_equivalent_plastic_strain": 0.0,
+      "yielded_section_mm2": 0.0,
+      "residual_norm_N_per_mm": 8.602437071898863e-13
+    },
+    {
+      "load_fraction": 0.625,
+      "peak_depth_mm": 0.0008316301668579285,
+      "depression_relative_to_edges_mm": 0.0008713876503601492,
+      "max_equivalent_plastic_strain": 0.0,
+      "yielded_section_mm2": 0.0,
+      "residual_norm_N_per_mm": 9.809730900544654e-13
+    },
+    {
+      "load_fraction": 0.75,
+      "peak_depth_mm": 0.0009979562002295126,
+      "depression_relative_to_edges_mm": 0.001045665180432177,
+      "max_equivalent_plastic_strain": 0.0,
+      "yielded_section_mm2": 0.0,
+      "residual_norm_N_per_mm": 1.117456818566725e-12
+    },
+    {
+      "load_fraction": 0.875,
+      "peak_depth_mm": 0.0011643329021819462,
+      "depression_relative_to_edges_mm": 0.0012199934402973521,
+      "max_equivalent_plastic_strain": 0.00020093339914201621,
+      "yielded_section_mm2": 7.931455111993557e-06,
+      "residual_norm_N_per_mm": 4.059225451987223e-11
+    },
+    {
+      "load_fraction": 1.0,
+      "peak_depth_mm": 0.0013313305213822635,
+      "depression_relative_to_edges_mm": 0.0013949429371157144,
+      "max_equivalent_plastic_strain": 0.002397543805397855,
+      "yielded_section_mm2": 3.17258204479689e-05,
+      "residual_norm_N_per_mm": 3.203936065152319e-08
+    },
+    {
+      "load_fraction": 0.875,
+      "peak_depth_mm": 0.0011650044880142283,
+      "depression_relative_to_edges_mm": 0.0012206654070471832,
+      "max_equivalent_plastic_strain": 0.002397543805397855,
+      "yielded_section_mm2": 3.17258204479689e-05,
+      "residual_norm_N_per_mm": 1.1664673104524891e-12
+    },
+    {
+      "load_fraction": 0.75,
+      "peak_depth_mm": 0.000998678454642635,
+      "depression_relative_to_edges_mm": 0.0010463878769751444,
+      "max_equivalent_plastic_strain": 0.002397543805397855,
+      "yielded_section_mm2": 3.17258204479689e-05,
+      "residual_norm_N_per_mm": 1.1427192950249951e-12
+    },
+    {
+      "load_fraction": 0.625,
+      "peak_depth_mm": 0.0008323524212710512,
+      "depression_relative_to_edges_mm": 0.0008721103469031167,
+      "max_equivalent_plastic_strain": 0.002397543805397855,
+      "yielded_section_mm2": 3.17258204479689e-05,
+      "residual_norm_N_per_mm": 1.0566897470952786e-12
+    },
+    {
+      "load_fraction": 0.5,
+      "peak_depth_mm": 0.0006660263878994672,
+      "depression_relative_to_edges_mm": 0.000697832816831089,
+      "max_equivalent_plastic_strain": 0.002397543805397855,
+      "yielded_section_mm2": 3.17258204479689e-05,
+      "residual_norm_N_per_mm": 9.657243520807716e-13
+    },
+    {
+      "load_fraction": 0.375,
+      "peak_depth_mm": 0.0004997003545278835,
+      "depression_relative_to_edges_mm": 0.0005235552867590614,
+      "max_equivalent_plastic_strain": 0.002397543805397855,
+      "yielded_section_mm2": 3.17258204479689e-05,
+      "residual_norm_N_per_mm": 8.022620575250741e-13
+    },
+    {
+      "load_fraction": 0.25,
+      "peak_depth_mm": 0.0003333743211562997,
+      "depression_relative_to_edges_mm": 0.0003492777566870339,
+      "max_equivalent_plastic_strain": 0.002397543805397855,
+      "yielded_section_mm2": 3.17258204479689e-05,
+      "residual_norm_N_per_mm": 6.539468983492951e-13
+    },
+    {
+      "load_fraction": 0.125,
+      "peak_depth_mm": 0.00016704828778471583,
+      "depression_relative_to_edges_mm": 0.00017500022661500625,
+      "max_equivalent_plastic_strain": 0.002397543805397855,
+      "yielded_section_mm2": 3.17258204479689e-05,
+      "residual_norm_N_per_mm": 5.656164608729077e-13
+    },
+    {
+      "load_fraction": 0.0,
+      "peak_depth_mm": 3.1678286711107537e-06,
+      "depression_relative_to_edges_mm": 3.1682708009573655e-06,
+      "max_equivalent_plastic_strain": 0.002397543805397855,
+      "yielded_section_mm2": 3.17258204479689e-05,
+      "residual_norm_N_per_mm": 5.321761583170516e-13
+    }
+  ],
+  "profile": "hollow_minus",
+  "slice_angle_deg": 12.502939893559336,
+  "peak_cell_pressure_MPa": 2070.8475698099337,
+  "projected_radial_shear_fraction": 0.08237403844869061,
+  "hardening_MPa": 2000.0,
+  "mesh_mm": 0.004,
+  "depth_mm": 0.384,
+  "patches_rmin_rmax_pressure": [
+    [
+      5.697357524749009,
+      5.711763163274744,
+      1200.4265778189726
+    ],
+    [
+      5.7261688018004815,
+      5.72996048815442,
+      1697.0328931269494
+    ],
+    [
+      5.729960488319421,
+      5.740574440326217,
+      1697.0328931269494
+    ],
+    [
+      5.754980078851952,
+      5.769385717377689,
+      2070.8475698099337
+    ],
+    [
+      5.783791355903424,
+      5.79819699442916,
+      682.6954554877012
+    ],
+    [
+      5.79819699442916,
+      5.812363623872892,
+      973.0624210199182
+    ]
+  ],
+  "scope": "Receiver local plane-strain strip on a rigid backing, prescribed elastic contact pressure, circumferential variation and pressure redistribution omitted",
+  "sha256": {
+    "indentation_section.py": "a23ffb94cd9f0db1b947b9a2415c638724d246f504f9dc32b78a11efdafc48e5",
+    "mating_contact.csv": "a63cc24a9f1f1471ee442d4c271f54dfb7d3ea03cd8c01bb8f821478dd341b9e",
+    "contact_cells.csv": "c83eb28477ab96804db2a03998aecf126af3c957b49508cbc5c9ba4bbaf9c4c8",
+    "projected_contact_cells.json": "41c6d636745a9f958850876dff2137a251184ba5493da1ba4cd1ef30e1ad2970"
+  }
+}

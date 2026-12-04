@@ -1,0 +1,11 @@
+{
+  "radius_mm": [
+    3.96,
+    5.95
+  ],
+  "half_angle_deg": 14.0,
+  "triangle_count": 1331,
+  "com_uncertainty_mm": 0.004344084874413809,
+  "peak_axial_with_COM_N": 93.72778344684635,
+  "scope": "Three signed axial seats on the enclosed shoulder sectors, first-guide in-plane path at the inherited stud circle. This broad bound also permits independent extreme edge centroids."
+}

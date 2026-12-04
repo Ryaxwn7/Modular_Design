@@ -1,0 +1,14 @@
+{
+  "trajectories": 29808,
+  "all_cases": true,
+  "tip_recess_mm": -0.125999999999995,
+  "initial_mismatch_bound_mm": 0.011487006933437668,
+  "sources": {
+    "guide_insertion.csv": "a9b4f429c4aab9fed1eec7ac788561e93daaa03b0df4126be08cd712bbbc9fd4",
+    "pole_tolerance.csv": "d1df8d661d6eb714c3dd69360ea78c7743ce6e94825bca1b4c6159d0919c5dc2",
+    "guide_insertion.py": "4cf3b9a492deb0e291c10086d38598fab71c764b32038886a274382d6241d550",
+    "magnets.py": "145a9a08da7a894874ee238a08e3bdb2585d2d355ff6b90fae80acb00d7283f4",
+    "pilot_handoff.json": "409f2ae043c74f483b033c619a52b326f5940af3c8cc881c449af3d5ec489207",
+    "guide_float.py": "190cc252e16426d73eaad3afc0abdd3ee4af39b18648b8160419cbe208786fd8"
+  }
+}

@@ -1,0 +1,3 @@
+peer_clock_deg,roll_error_deg,face_gap_mm,enclosure_clearance_mm,rotor_intersection_mm3
+60.0,0.0,0.15,0.013999799999405788,0.0
+120.0,60.0,0.15,-0.10400020000048973,0.1028188943102892

@@ -1,0 +1,18 @@
+{
+  "measured_minimum_mm": 0.074,
+  "tested_radii_mm": [
+    4.82,
+    4.95,
+    5.09,
+    5.23,
+    5.36
+  ],
+  "lift_mm": 0.8299353515625,
+  "step_mm": 0.0005,
+  "inputs": {
+    "rotor.step": "ed262096fea91755d0c878f54dfd620337b02d984c17ee38cacd6ca3bf1b4b0c",
+    "cap.step": "6aaddf0cb7fa3963cd7f74e5b786dc9d3472e8a559b3b175a2dc7e3b8ef0e5fc",
+    "stop_0.json": "86f630e96230b330c9da952ce6deea31e39b0fd8ddc6e413e704e5fb02c8a5be",
+    "key_engagement_at_stop.py": "59a373c8b0738a28688a77aee053cc73dca269c4f478d9c374090689e668b428"
+  }
+}

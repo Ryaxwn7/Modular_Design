@@ -1,0 +1,47 @@
+{
+  "model": "D:\\Modular_robot_SolidWorks\\solidworks\\MagneticDock\\Loads\\Qualification\\BroadFit\\RT28AU\\model.json",
+  "output": "solidworks\\MagneticDock\\Loads\\Qualification\\BroadFit\\RT28AU\\Refined\\Local023",
+  "mesh": 0.13,
+  "face_mesh": 0.043,
+  "radial_offset": -0.064,
+  "tangential_offset": 0.02,
+  "roll": 0.16,
+  "active_site": 240.0,
+  "passive_site": 240.0,
+  "load": 64.0,
+  "radial_cells": 5,
+  "arc_cells": 15,
+  "extra_bow": [],
+  "land_step": 0.0,
+  "key_depths": [
+    0.08,
+    0.0445
+  ],
+  "crown": 0.0,
+  "beta_cap": true,
+  "rotor_alloy": "D:\\Modular_robot_SolidWorks\\solidworks\\MagneticDock\\Loads\\rotor_alloy_comparison.json",
+  "rotor_nu": null,
+  "receiver_local_mesh": [
+    5.726,
+    1.611,
+    53.075,
+    0.13,
+    0.023
+  ],
+  "receiver_surface_algorithm": null,
+  "mesh_only": false,
+  "vertex_stress": true,
+  "response_from": null,
+  "reuse_mesh": "D:\\Modular_robot_SolidWorks\\solidworks\\MagneticDock\\Loads\\Qualification\\BroadFit\\RT28AU\\Refined\\Local023\\pressure_mesh.npz",
+  "sizing_response": null,
+  "distributed_stops": true,
+  "master_side": "receiver",
+  "shear_xy": [
+    5.4,
+    0.0
+  ],
+  "design_face": false,
+  "design_stress_face": false,
+  "face_profile": null,
+  "formed_rotor": "D:\\Modular_robot_SolidWorks\\solidworks\\MagneticDock\\Loads\\Qualification\\BroadFit\\RT28AS\\mesh_limit.step"
+}

@@ -1,0 +1,46 @@
+{
+  "rotor": "Qualification/BroadFit/broadfitworst26_lift_rotor.step",
+  "cap": "Qualification/BroadFit/Mouth_R160_T050_Carrier_Clear_Slot/Clock33_MP/Radial08/RootTangent/ReceiverR090/Blank/receiver_plate.step",
+  "back": "Qualification/BroadFit/broadfitworst26_back_body.step",
+  "hub_gap_mm": 0.0275,
+  "patch_radius_mm": 5.686,
+  "patch_width_mm": 0.095,
+  "patch_length_mm": 1.76,
+  "bearing_mesh_mm": 0.055,
+  "flat_tip_outer_radius_min_mm": 5.788,
+  "receiver_edge_max_mm": 5.605,
+  "mating_radial_offset_mm": 0.02,
+  "weld_radii_mm": [
+    6.37,
+    6.61
+  ],
+  "lateral_proof_N": 5.37,
+  "tension_proof_N": 64.0,
+  "lip_thickness_mm": 0.384,
+  "formed_receiver": true,
+  "face_dimensions": {
+    "clock_deg": [
+      33.0,
+      153.0,
+      273.0
+    ],
+    "coefficients": [
+      0.00036598210529267816,
+      0.005748187948786713,
+      -0.0011580364706732862,
+      0.031917255635726505,
+      -0.002163898760660982,
+      0.0015289554871772658
+    ],
+    "crown_mm": 0.0145,
+    "radial_fade_mm": [
+      5.84,
+      5.88
+    ],
+    "uniform_allowance_mm": 0.014692711702880163,
+    "removed_mm3": 0.044159053574745144
+  },
+  "receiver_underside_fillet_mm": 0.09,
+  "receiver_fillet_wall_radius_mm": 5.953,
+  "added_receiver_volume_mm3": 0.04146833761287638
+}

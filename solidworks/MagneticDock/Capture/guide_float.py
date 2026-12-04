@@ -2,8 +2,11 @@
 
 import argparse
 import csv
+import hashlib
+import json
 from concurrent.futures import ProcessPoolExecutor
 from math import ceil
+from pathlib import Path
 
 import numpy as np
 from guide_insertion import R, ROOT, simulate, stiffness
@@ -40,7 +43,7 @@ def test_case(task):
     return result
 
 
-def run(all_cases,workers):
+def run(all_cases,workers,tip=None,output=None,handoff=None):
     accepted = [r for r in read(ROOT/"guide_insertion.csv") if float(r["magnet_position_mm"])==.010]
     # Replay the most displaced and most heavily loaded case at each mating clock,
     # and preserve every centered trajectory in the all-case clearance bound.
@@ -54,10 +57,18 @@ def run(all_cases,workers):
             cases[(clk,row["magnetic_trial"],row["dynamic_error_axis"],row["location_error_phase_deg"])] = row
     poles = {(int(float(r["clock_deg"])),r["trial"]):r for r in read(ROOT/"pole_tolerance.csv")
              if float(r["single_pattern_radial_error_mm"])==.010 and float(r["gap_mm"])==.01}
-    endpoint = ceil(1000*max(float(r["pin_mismatch_mm"]) for r in read(ROOT/"capture_to_pilots.csv")
-                              if r["status"]=="pilot_handoff"))/1000
-    tip = float(next(r["nominal_margin"] for r in read(ROOT.parent/"Geometry/tolerance_stack.csv")
-                     if r["feature"]=="Retracted head below face"))
+    if handoff and handoff.suffix.lower()==".json":
+        summary=json.loads(handoff.read_bytes())
+        if not summary["tested"] or summary["handoffs"]!=summary["tested"]:
+            raise ValueError("Candidate handoff failed in the requested capture envelope")
+        mismatch=summary["worst_mismatch_mm"]
+    else:
+        mismatch=max(float(r["pin_mismatch_mm"]) for r in read(handoff or ROOT/"capture_to_pilots.csv")
+                     if r["status"]=="pilot_handoff")
+    endpoint=ceil(1000*mismatch)/1000
+    if tip is None:
+        tip = float(next(r["nominal_margin"] for r in read(ROOT.parent/"Geometry/tolerance_stack.csv")
+                         if r["feature"]=="Retracted head below face"))
     k = stiffness(.15)
     # The .005 mm alignment error is already included in the tray-to-cover limit.
     # Native travel of a pilot inside its own guide is .025 mm at minimum size.
@@ -70,8 +81,15 @@ def run(all_cases,workers):
         tasks.append((clk,trial,mode,phase,eq,k,tip))
     with ProcessPoolExecutor(max_workers=workers) as pool:
         result=[row for block in pool.map(test_case,tasks,chunksize=4) for row in block]
-    with (ROOT/"guide_float.csv").open("w",newline="") as f:
+    table=output or ROOT/"guide_float.csv"
+    with table.open("w",newline="") as f:
         writer=csv.DictWriter(f,fieldnames=result[0]);writer.writeheader();writer.writerows(result)
+    if output:
+        sources=[ROOT/n for n in ("guide_insertion.csv","pole_tolerance.csv","guide_insertion.py","magnets.py")]
+        sources.extend((handoff or ROOT/"capture_to_pilots.csv",Path(__file__)))
+        table.with_suffix(".json").write_text(json.dumps(dict(trajectories=len(result),all_cases=all_cases,
+            tip_recess_mm=tip,initial_mismatch_bound_mm=mismatch,
+            sources={p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in sources}),indent=2))
     all_centered=max(np.hypot(float(r["final_x_mm"]),float(r["final_y_mm"])) for r in accepted)
     print(len(result),"trajectories, max guide force",max(r["max_guide_force_N"] for r in result),
           "min candidate clearance",min(r["candidate_outer_neck_clearance_mm"] for r in result),
@@ -83,5 +101,8 @@ if __name__=="__main__":
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--all-cases",action="store_true")
     parser.add_argument("--workers",type=int,default=2)
+    parser.add_argument("--tip-recess",type=float,help="Signed distance below the mating face, mm")
+    parser.add_argument("--output",type=Path)
+    parser.add_argument("--handoff",type=Path)
     args=parser.parse_args()
-    run(args.all_cases,args.workers)
+    run(args.all_cases,args.workers,args.tip_recess,args.output,args.handoff)

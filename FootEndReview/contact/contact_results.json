@@ -1,0 +1,79 @@
+{
+  "source_spine_sha256": "868efd87d87ece7c10969744256f68f02a8a70e16658ae5e1a5a04f1b6e3ff09",
+  "original_AU_rotor_Z_mm": 53.678000100000226,
+  "original_receiver_Z_mm": 53.56000010000035,
+  "unprotected_tip_protrusion_mm": 0.1179999999998742,
+  "pad_disks_pitch_frame_center_radius_area": [
+    [
+      [
+        9.0,
+        -2.7405738524202782e-17,
+        53.96
+      ],
+      1.3,
+      5.309291584566756
+    ],
+    [
+      [
+        -4.5,
+        7.7942286340599995,
+        53.96
+      ],
+      1.3,
+      5.309291584566756
+    ],
+    [
+      [
+        -4.5,
+        -7.7942286340599995,
+        53.96
+      ],
+      1.3,
+      5.309291584566756
+    ]
+  ],
+  "support_hull_inradius_mm": 5.8,
+  "new_normal_gap_mm": 0.28199989999977504,
+  "tilt_range_continuous_deg": [
+    0,
+    3
+  ],
+  "nominal_min_plane_margin_mm": 0.19344722765122424,
+  "tolerance_and_service_allocations": {
+    "AU_axial_mm": 0.008,
+    "machined_pad_heights_mm": 0.03,
+    "allowed_loaded_recession_mm": 0.07,
+    "floor_flatness_debris_mm": 0.03,
+    "measurement_uncertainty_mm": 0.01
+  },
+  "worst_design_gap_after_allowances_mm": 0.04544722765122425,
+  "single_land_proof_N": 8.825985,
+  "single_land_lever_mm": 3.7800000000000455,
+  "root_moment_Nmm": 33.3622233000004,
+  "root_transverse_peak_MPa": 8.779162798408487,
+  "beam_bending_MPa": 228.86369226196194,
+  "elastic_assumptions_E_MPa": 110000.0,
+  "fixed_root_beam_tip_displacement_mm": 0.034817092333978505,
+  "old_AU_cam_drive_case_maxima": {
+    "eject": {
+      "max_required_Nmm": 5.68645922673537,
+      "available_model_Nmm": 10.353000000000002,
+      "reaction_arm_mm": 12.6
+    },
+    "insert_turn": {
+      "max_required_Nmm": 8.761893284222642,
+      "available_model_Nmm": 10.353000000000002,
+      "reaction_arm_mm": 12.6
+    },
+    "unseat_after_load": {
+      "max_required_Nmm": 8.034321000167822,
+      "available_model_Nmm": 10.353000000000002,
+      "reaction_arm_mm": 12.6
+    },
+    "unturn_retract": {
+      "max_required_Nmm": 8.761893284222642,
+      "available_model_Nmm": 10.353000000000002,
+      "reaction_arm_mm": 12.6
+    }
+  }
+}

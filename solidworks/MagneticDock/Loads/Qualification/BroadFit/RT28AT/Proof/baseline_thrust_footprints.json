@@ -1,0 +1,17 @@
+{
+  "inputs": {
+    "solidworks\\MagneticDock\\Loads\\Qualification\\BroadFit\\RT28AN\\mesh_limit.step": "45a1be73f51503f27c22e93e47bac57c40cd427e6b52464a0cb4d42b50709975",
+    "solidworks\\MagneticDock\\Loads\\Qualification\\BroadFit\\RT28AS\\mesh_limit.step": "95788517e07e72b8258a56aca6d44e4748153c2e808abacdec68fd8cc3af67ba",
+    "D:\\Modular_robot_SolidWorks\\solidworks\\MagneticDock\\Loads\\compare_thrust_footprints.py": "c20bc3d25a99bd45927bf142d83e3b9b585fcaeb2a95b6c98f4304665844798d",
+    "solidworks\\MagneticDock\\Loads\\Qualification\\BroadFit\\RT28AO\\Joint\\ElasticSeats\\engaged_thrust_seats.csv": "eab4001a8e57bd3cd3279a7f630a5c76615828a31929d068b12711a0bf387738",
+    "solidworks\\MagneticDock\\Loads\\Qualification\\BroadFit\\RT28AO\\Joint\\ElasticSeats\\Form\\crown_minus\\engaged_thrust_seats.csv": "cf69a54d1657db20c0a6d5e4c302c710c0ff52cffa8864c530d1230c1088ddbd",
+    "solidworks\\MagneticDock\\Loads\\Qualification\\BroadFit\\RT28AO\\Joint\\ElasticSeats\\Form\\crown_plus\\engaged_thrust_seats.csv": "f91967a724cf405e7226700fe3334435c547313fecc74d288e9c9b71b5f2cc57",
+    "solidworks\\MagneticDock\\Loads\\Qualification\\BroadFit\\RT28AO\\Joint\\ElasticSeats\\Form\\hollow_minus\\engaged_thrust_seats.csv": "135129b2ced7b6fd6e4ba4f3cabfa2e626defac14ef20025e2c3ab7b9a9b1bde",
+    "solidworks\\MagneticDock\\Loads\\Qualification\\BroadFit\\RT28AO\\Joint\\ElasticSeats\\Form\\hollow_plus\\engaged_thrust_seats.csv": "3f01433f225bf0d656c702ac99e8243f8c139f3a15b8473bb7c07d30a75befdb",
+    "solidworks\\MagneticDock\\Loads\\Qualification\\BroadFit\\RT28AO\\Joint\\ElasticSeats\\Form\\radial_minus\\engaged_thrust_seats.csv": "0ca58c0a993756e5762a3f4faf8a139e3bffc24e8d0cf8016046a1c13683088f",
+    "solidworks\\MagneticDock\\Loads\\Qualification\\BroadFit\\RT28AO\\Joint\\ElasticSeats\\Form\\radial_plus\\engaged_thrust_seats.csv": "1296c0373e0c0c868705c762c5a8379ea6ce5d74368ef07f278f5f37ff827676",
+    "solidworks\\MagneticDock\\Loads\\Qualification\\BroadFit\\RT28AO\\Joint\\ElasticSeats\\Form\\tangent_minus\\engaged_thrust_seats.csv": "b2b9477629f581c3a94029f2732096fa306e9c9be6e505f4d8e31b2e00fa517a",
+    "solidworks\\MagneticDock\\Loads\\Qualification\\BroadFit\\RT28AO\\Joint\\ElasticSeats\\Form\\tangent_plus\\engaged_thrust_seats.csv": "24d8f21188465713ea85bec279c239385f7ee0a6781d2a7419d1b7c59dc26cd6"
+  },
+  "scope": "Original positive thrust samples projected onto both exact pre-lift solids. Forces are baseline weights, not the trial rotor's redistributed reactions."
+}
